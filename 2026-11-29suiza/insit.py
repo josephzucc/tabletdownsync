@@ -34,11 +34,12 @@ import threading
 import time
 import unicodedata
 import xml.etree.ElementTree as ET
+import zlib
 from html.parser import HTMLParser
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib import error, parse, request
 
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 # Puerto provisional: comprobar en puertos.txt que esta libre (empsui usa 8774).
 PUERTO_DEFECTO = int(os.environ.get("INSIT_PUERTO", "8791"))
 ANCHO = 121
@@ -49,10 +50,8 @@ SITEMAP_INDICE = BASE + "/sitemap.xml"
 DIR = os.environ.get("INSIT_DIR") or os.path.join(os.path.expanduser("~"), "insit")
 RUTA_DB = os.path.join(DIR, "insit.db")
 DIR_LOGS = os.path.join(DIR, "logs")
-_DESCARGAS = os.path.join(os.path.expanduser("~"), "storage", "downloads")
-DIR_SALIDA = (os.environ.get("INSIT_SALIDA")
-              or (os.path.join(_DESCARGAS, "insit") if os.path.isdir(_DESCARGAS)
-                  else os.path.join(DIR, "salidas")))
+# Las salidas (.txt de informes, paquetes, diagnostico) se guardan junto a insit.py.
+DIR_SALIDA = os.environ.get("INSIT_SALIDA") or os.path.dirname(os.path.abspath(__file__))
 
 MARCAS_MURO = ("Lesen Sie den vollständigen Artikel", "Abo auswählen und weiterlesen",
                "Lesen Sie den vollst&auml;ndigen Artikel")
@@ -238,6 +237,10 @@ def abre_db():
     CREATE INDEX IF NOT EXISTS i_estado ON articulos(estado);
     CREATE TABLE IF NOT EXISTS sitemaps (url TEXT PRIMARY KEY, n INTEGER, bajado TEXT);
     """)
+    cols = {r[1] for r in db.execute("PRAGMA table_info(articulos)")}
+    if "html_z" not in cols:
+        db.execute("ALTER TABLE articulos ADD COLUMN html_z BLOB")
+        db.commit()
     return db
 
 
@@ -484,7 +487,53 @@ def _next_data_cuerpo(html_txt):
     return _corta_muro(mejor)
 
 
+def _insideit_datos(html_txt):
+    """Inside IT (Next.js): el articulo completo esta en __NEXT_DATA__ ->
+    props.pageProps.post.post.managed.published.elements[*].data.rawState.blocks (formato Draft.js)."""
+    m = re.search(r'<script[^>]+id="__NEXT_DATA__"[^>]*>(.*?)</script>', html_txt, re.S)
+    if not m:
+        return None
+    try:
+        post = json.loads(m.group(1))["props"]["pageProps"]["post"]["post"]
+        pub = post["managed"]["published"]
+    except (ValueError, KeyError, TypeError):
+        return None
+    partes = []
+    for el in pub.get("elements") or []:
+        bloques = ((el.get("data") or {}).get("rawState") or {}).get("blocks") or []
+        for b in bloques:
+            txt = (b.get("text") or "").strip()
+            tipo = b.get("type") or ""
+            if not txt or tipo == "atomic":
+                continue
+            if tipo.startswith("header"):
+                partes.append("## " + txt)
+            elif tipo in ("unordered-list-item", "ordered-list-item"):
+                partes.append("- " + txt)
+            elif tipo == "blockquote":
+                partes.append("> " + txt)
+            else:
+                partes.append(txt)
+    meta = post.get("meta") or {}
+    autores = ", ".join(a.get("name", "") for a in meta.get("authors") or [] if a.get("name"))
+    etiquetas = [t.get("val") for t in pub.get("tags") or [] if t.get("ns") == "userTag" and t.get("val")]
+    pago = any(t.get("ns") == "paywall" and t.get("val") == "true" for t in pub.get("tags") or [])
+    return {"titulo": (pub.get("postInfo") or {}).get("title", ""),
+            "lead": (pub.get("article") or {}).get("leadText", ""),
+            "autor": autores, "fecha": (meta.get("first-published-at") or "")[:10],
+            "cuerpo": "\n\n".join(partes), "etiquetas": ", ".join(etiquetas), "de_pago": pago}
+
+
 def analiza_articulo(html_txt, id_):
+    ii = _insideit_datos(html_txt)
+    if ii and len(ii["cuerpo"]) >= 80:
+        return {"titulo": ii["titulo"] or "", "lead": ii["lead"], "autor": ii["autor"], "fecha": ii["fecha"],
+                "cuerpo": ii["cuerpo"], "etiquetas": ii["etiquetas"], "recortado": False,
+                "metodo": "insideit" + ("-abo" if ii["de_pago"] else ""), "muro": ii["de_pago"]}
+    return _analiza_generico(html_txt, id_)
+
+
+def _analiza_generico(html_txt, id_):
     titulo = _meta(html_txt, "og:title")
     if not titulo:
         m = re.search(r"<title[^>]*>(.*?)</title>", html_txt, re.S | re.I)
@@ -639,16 +688,22 @@ def descarga_uno(db, f, a):
         html_txt = r.get("text", "")
         datos = analiza_articulo(html_txt, f["id"])
         datos["modo"] = m
-        if not datos["recortado"] and len(datos["cuerpo"]) >= 200:
+        if not datos["recortado"] and (len(datos["cuerpo"]) >= 200 or datos["metodo"].startswith("insideit")):
             break
+    estado = guarda_analisis(db, f["id"], datos, f"modo={datos['modo']}")
+    db.execute("UPDATE articulos SET html_z=? WHERE id=?", (zlib.compress(html_txt.encode("utf-8"), 9), f["id"]))
+    db.commit()
+    return estado, datos
+
+
+def guarda_analisis(db, id_, datos, nota_extra=""):
     estado = "recortado" if datos["recortado"] else "completo"
     db.execute("""UPDATE articulos SET titulo=?, autor=?, lead=?, cuerpo=?, etiquetas=?, estado=?, bajado=?,
                   chars=?, nota=?, fecha=COALESCE(NULLIF(?, ''), fecha) WHERE id=?""",
                (datos["titulo"], datos["autor"], datos["lead"], datos["cuerpo"], datos["etiquetas"], estado,
-                sello(), len(datos["cuerpo"]), f"modo={datos['modo']} metodo={datos['metodo']}",
-                datos["fecha"], f["id"]))
-    db.commit()
-    return estado, datos
+                sello(), len(datos["cuerpo"]), f"{nota_extra} metodo={datos['metodo']}".strip(),
+                datos["fecha"], id_))
+    return estado
 
 
 def cmd_bajar(a):
@@ -788,7 +843,50 @@ def cmd_ver(a):
     f = db.execute("SELECT * FROM articulos WHERE id=? OR id LIKE ?", (id_, f"%{id_}%")).fetchone()
     if not f:
         raise RuntimeError("No encontrado")
-    out(bloque_articulo(f))
+    texto = bloque_articulo(f)
+    if a.txt:
+        os.makedirs(DIR_SALIDA, exist_ok=True)
+        ruta = os.path.join(DIR_SALIDA, f"{sello()}insitArticulo_{f['id'][:60]}.txt")
+        with open(ruta, "w", encoding="utf-8") as fh:
+            fh.write(texto)
+        log(f"Guardado: {ruta}")
+    else:
+        out(texto)
+    return 0
+
+
+def cmd_reprocesar(a):
+    """Vuelve a analizar el HTML guardado (sin red) con el lector actual."""
+    db = abre_db()
+    filas = db.execute("SELECT id, html_z FROM articulos WHERE html_z IS NOT NULL").fetchall()
+    sin = db.execute("SELECT COUNT(*) FROM articulos WHERE estado IN ('completo','recortado') AND html_z IS NULL")
+    n_sin = sin.fetchone()[0]
+    for f in filas:
+        d = analiza_articulo(zlib.decompress(f["html_z"]).decode("utf-8"), f["id"])
+        guarda_analisis(db, f["id"], d, "reprocesado")
+    db.commit()
+    log(f"Reprocesados {len(filas)} articulos con el HTML guardado.")
+    if n_sin:
+        log(f"{n_sin} articulos bajados con la version 1.0.x no tienen HTML guardado: usa 'rebajar'.")
+    return 0
+
+
+def cmd_rebajar(a):
+    """Vuelve a descargar los articulos ya bajados (para corregir los de versiones anteriores)."""
+    db = abre_db()
+    sql = "SELECT * FROM articulos WHERE estado IN ('completo','recortado')"
+    if not a.todos:
+        sql += " AND html_z IS NULL"
+    filas = db.execute(sql + " ORDER BY fecha DESC").fetchall()[:a.max]
+    log(f"A volver a descargar: {len(filas)} articulos")
+    for i, f in enumerate(filas, 1):
+        try:
+            est, d = descarga_uno(db, f, a)
+            log(f"  [{i}/{len(filas)}] {est:9} {len(d['cuerpo']):>6} car.  {f['fecha']} {d['titulo'][:70]}")
+        except RuntimeError as e:
+            err(f"  [{i}/{len(filas)}] error {f['id']}: {e}")
+        if i < len(filas):
+            time.sleep(a.pausa)
     return 0
 
 
@@ -890,7 +988,13 @@ def cmd_volcar(a):
     with open(ruta, "w", encoding="utf-8") as fh:
         fh.write(r.get("text", ""))
     d = analiza_articulo(r.get("text", ""), id_)
+    ruta_txt = ruta[:-5] + ".txt"
+    with open(ruta_txt, "w", encoding="utf-8") as fh:
+        fh.write("\n".join([envolver(d["titulo"].upper()), envolver(f"Fecha: {d['fecha']}   Autor: {d['autor']}"),
+                            envolver(f"Etiquetas: {d['etiquetas']}"), "-" * ANCHO, envolver(d["lead"]), "",
+                            envolver(d["cuerpo"])]) + "\n")
     log(f"HTTP {r.get('status')}  {len(r.get('text', ''))} car. de HTML -> {ruta}")
+    log(f"Texto extraido -> {ruta_txt}")
     log(f"Analisis: titulo='{d['titulo'][:80]}' cuerpo={len(d['cuerpo'])} car. metodo={d['metodo']} "
         f"muro_visible={d['muro']} recortado={d['recortado']}")
     return 0
@@ -1223,7 +1327,15 @@ def main(argv=None):
 
     v = sub.add_parser("ver", parents=[comun], help="Mostrar un articulo guardado")
     v.add_argument("id")
+    v.add_argument("--txt", action="store_true", help="Guardarlo en un .txt (p. ej. para traducir.py)")
     v.set_defaults(func=cmd_ver)
+
+    rp = sub.add_parser("reprocesar", parents=[comun], help="Volver a leer el HTML guardado (sin red)")
+    rp.set_defaults(func=cmd_reprocesar)
+
+    rb = sub.add_parser("rebajar", parents=[comun, descarga], help="Volver a descargar los ya bajados")
+    rb.add_argument("--todos", action="store_true", help="Tambien los que ya tienen HTML guardado")
+    rb.set_defaults(func=cmd_rebajar)
 
     vo = sub.add_parser("volcar", parents=[comun], help="Guardar el HTML de una pagina (diagnostico)")
     vo.add_argument("url")
