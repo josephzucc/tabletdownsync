@@ -67,7 +67,7 @@ CUENTAS = {
         "smtp_server": "smtp.gmail.com",
         "smtp_port": 587,
         "user": "josez.laadrada@gmail.com",
-        "password": "Pituti2026",
+        "password": "zmmwdegwhytiqosg",
         "folder": "INBOX",
     },
     "josech": {

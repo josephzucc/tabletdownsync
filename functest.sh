@@ -765,7 +765,7 @@ to_epoch2() { diff=$(( $(to_epoch "$2") - $(to_epoch "$1") ));(( diff < 0 )) && 
 busqsc () {
 if (( $# > 1 ));then horai="${1}";texto="${2}";horaf="${1}";(( $# == 3 )) && horaf="${3}";fi;
 oggi=$(date +"%Y%m%d");
-while (( "${horai}" <= "${horaf}" ));do
+while (( "10#${horai}" <= "10#${horaf}" ));do
   echo "Buscando ${oggi}_${horai}....";
   find $shar -type f -iname "*${oggi}_${horai}*" 2>/dev/null | grep -v "MEGA" | while read -r file;do
     d=$(chscreen "$file" "${texto}");
@@ -778,7 +778,7 @@ done
 
 busqsc2 () {
 if (( $# > 1 ));then horai="${1}";texto="${2}";horaf="${1}";(( $# >= 3 )) && day=${3};(( $# == 4 )) && horaf="${4}";fi;
-while (( ${horai} <= ${horaf} ));do
+while (( "10#${horai}" <= "10#${horaf}" ));do
   echo "Buscando ${day}_${horai}....";
   find $shar -type f -iname "*${day}_${horai}*" 2>/dev/null | grep -v "MEGA" | while read -r file;do
     d=$(chscreen "$file" "${texto}");
