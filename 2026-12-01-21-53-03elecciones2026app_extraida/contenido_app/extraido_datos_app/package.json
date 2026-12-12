@@ -1,0 +1,11 @@
+;
+{
+  "name": "@ppee-indra/difusion-electron",
+  "version": "2026.11.30",
+  "description": "29N. Elecciones generales Noviembre 2026: resultados sin conexión",
+  "license": "ISC",
+  "type": "module",
+  "main": "package-dist/main.js",
+  "author": {
+    "name": "Ministerio del Interior"
+  }

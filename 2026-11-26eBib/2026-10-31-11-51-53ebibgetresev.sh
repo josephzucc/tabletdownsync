@@ -26,13 +26,17 @@ dre | while read -r line;do
            item="${txt:14:34}";item=$(echo "$item" | sed "s/[[:space:]]*$//g" );
            estado="${txt:50:11}";estado=$(echo "$estado" | sed "s/[[:space:]]*$//g" );
            pos="${txt:62:6}";pos=$(echo "$pos" | sed "s/[[:space:]]*$//g" );
+           if [[ $pos =~ ^[0-9]+$ ]];then if (( pos <= 2 ));then ( termux-dialog confirm -t "ALERTA" -i "$item posicion $pos" ) & fi;fi;
            x="${txt:68:18}";x=$(echo "$x" | sed "s/[[:space:]]*$//g" );
            if [[ "${estado}" == "DISPONIBLE" ]];then
              y="${txt:95:10}";y=$(echo "$y" | sed "s/[[:space:]]*$//g" );
              y2=$(echo $y | sed "s/m//g" );
              # crear bbdd con items que se tiene que ir actualizando, y ahi poner campo ultimo aviso, sigte aviso
              # avisar con termux-dialog confirm -t "ALERTA" -i "Ejemplar El Pais a pedir en prestamo en 15 minutos";
-             if (( y2 > 7 ));then y3=$(( y2 - 5 ));ex2="${ex2}dpwait ${y3} \"${item}\" \"${acc}\";";else ex2="${ex2}dp \"${item}\" \"${acc}\";";fi;
+             # "El Mundo", "El País"
+             if [[ "${item:0:8}" == "El Mundo" ]];then item2="elmundo";elif [[ "${item:0:7}" == "El País" ]];then item2="elpais";else item2="${item}";fi;
+             if (( y2 > 7 ));then y3=$(( y2 - 5 ));ex2="${ex2}dpwait ${y3} \"${item2}\";";else ex2="${ex2}dp \"${item2}\";";fi;
+             echo "y2 $y2 > 7 y3 $y3 ex2 $ex2"
              sig=$(date -d +${y}inutes +"%H:%M");estado="ANTES ${sig}";
            else y="${txt:86:9}";y=$(echo "$y" | sed "s/[[:space:]]*$//g" );
            fi;

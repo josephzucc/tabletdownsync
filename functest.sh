@@ -1,8 +1,33 @@
 
-delhome () { if (( $# > 0 ));then echo "$1" | sed "s/\/data\/data\/com.termux\/files\/home\///g";elif [[ ! -t 0 ]];then txt=$(cat);echo "$txt" | sed "s/\/data\/data\/com.termux\/files\/home\///g";fi;}
-[[ "$functest" == "" ]] && echo "functest verif" && export functest=$(realpath -- "${BASH_SOURCE[0]}") && echo "functest;${functest}" >>${histvar} && echo -e "\tfunctest\t\t$(delhome $functest)";
+echon () {
+  n=$(date +"%Y-%m-%d-%H-%M-%S");
+  if (( $# == 1 ));then
+    b=$(basename -- "${BASH_SOURCE[0]}");b="${n}: ${b}: ";q=${#b};r=$(( 121-q ));
+    t="${1}";
+    while read -r line;do
+      # u=${#line};
+      line2=$(echo -e "$line" | expand -t 8);
+      u=${#line2};
+      if (( r < u ));then
+        u2=u;
+        while (( u2 > r ));do
+          echo -e "${b}${line:0: ${r}}";line="${line: ${r}}";u2=$((u2-r));
+        done;
+      fi;
+      echo -e "${b}${line}";
+    done < <( echo -e "${t}" );
+    #echo -e "${b}:${t}";
+  fi;
+}
+echon "Leyendo functest.sh"
 
+delhome () { if (( $# > 0 ));then echo "$1" | sed "s/\/data\/data\/com.termux\/files\/home\///g";elif [[ ! -t 0 ]];then txt=$(cat);echo "$txt" | sed "s/\/data\/data\/com.termux\/files\/home\///g";fi;}
+echon "variable \$functest"
+[[ "$functest" == "" ]] && echo "functest verif" && export functest=$(realpath -- "${BASH_SOURCE[0]}") && echo "functest;${functest}" >>${histvar} && echo -e "\tfunctest\t\t$(delhome $functest)" || echon "functest ${functest}";
+
+echon "function sea1"
 sea1 () { local opt;OPTIND=1;while getopts "h" opt; do case "$opt" in h) getv="a_value=$OPTARG";echo -e "help sea1\nBusca Archivos en .\nTermino1: texto a buscar\nTermino2 (opcional): Carpeta a buscar";return 0;;esac;done;shift "$((OPTIND - 1))";case $# in 1) busq=${1};base=".";; 2) busq=${1};base=${2};;esac;ex="find ${base} -type f -iname \"*${busq}*\" 2>/dev/null | sort -r ";echo "command: $ex";eval "$ex"; }
+
 dest1 () { gn;if (( $# == 1 ));then d="${now}${1}";else d="${now}log.log";fi; }
 seemasters () { find $ds -type f -iname "*maestro*" -printf "%f\n" 2>/dev/null | grep -v -i -E "(pedir|A4)" | sort -r;  }
 seemasters2 () { find $ds -type f -iname "*maestro*" 2>/dev/null | grep -v -i -E "(pedir|A4)" | sort -r;  }
@@ -10,7 +35,7 @@ cr () { now=$(date +"%Y-%m-%d-%H-%M-%S");d="${now}text.txt";if (( $# > 0 ));then
 lsi () { shopt -s nocaseglob;find . -maxdepth 1 -type f -iname "*${1}*.*" 2>/dev/null | sort -r;shopt -u nocaseglob; }
 openurl () { if (( $# == 1 ));then am start -a android.intent.action.VIEW -d "${1}";else echo "No has especificado url";fi; }
 enviow () ( if (( $# == 2 ));then nro=${1};text="${2}";text2=$(python3 -c "import urllib.parse, sys; print(urllib.parse.quote(sys.stdin.read()))" < ${text});url="https://wa.me/${nro}?text=${text2}";am start -a android.intent.action.VIEW -d "${url}";else echo "No ha especificado nro y texto";fi; )
-dpwait () { if (( $# == 2 ));then ( m=${1};ejemp="${2}";if (( $# == 3 ));then cuenta="${3}";else cuenta="madrid";fi;t=$((m*60));sig=$(date -d +${m}minutes +"%Y-%m-%d-%H-%M");echo "Pedir ${ejemp} en ${sig}";sleep $t;wait;dp ${ejemp} ${cuenta};termux-dialog confirm -t "PEDIR $ejemp" -i "${ejemp} pedido"; ) & fi }
+dpwait () { if (( $# == 2 ));then ( m=${1};ejemp="${2}";if (( $# == 3 ));then cuenta="${3}";else cuenta="todas";fi;t=$((m*60));sig=$(date -d +${m}minutes +"%Y-%m-%d-%H-%M");echo "Pedir ${ejemp} en ${sig}";sleep $t;wait;dp ${ejemp} ${cuenta};termux-dialog confirm -t "PEDIR $ejemp" -i "${ejemp} pedido"; ) & fi }
 fd () { if (( $# > 0 ));then l=" | head -n ${1}";busq="*${2}*";else l="";busq="*";fi;ex="find . -maxdepth 1 -type f -iname \"${busq}\" 2>/dev/null | sort -r${l}";eval "$ex"; }
 fdt () { gn;if (( $# > 0 ));then l=" | head -n ${1}";busq="${today}*${2}*";else l="";busq="${today}*";fi;ex="find . -maxdepth 1 -type f -iname \"${busq}\" 2>/dev/null | sort -r${l}";eval "$ex"; }
 ff () { if (( $# > 0 ));then l=" | head -n ${1}";busq="*${2}";else l="";busq="*.*";fi;ex="find . -maxdepth 1 -type f -iname \"${busq}\" 2>/dev/null | sort -r${l}";eval "$ex"; }
@@ -48,106 +73,121 @@ of () {
 
 of2 () { if (( $# > 0 ));then days=${1};case $# in 1) busq="*";l="";; 2) l="";busq="*${2}";; 3) l=" | head -n ${3}";busq="*${2}";;esac;                        else                                                                                                                       l="";days=0;busq="*.*";                                                                                                fi;                                                                                                                      i=0;                                                                                                                     while ((i <= days ));do                                                                                                    fecha=$(date -d -${i}days +"%Y-%m-%d");busq2="${fecha}${busq}";ex="find . -type f -iname \"${busq2}\" -printf '%f\n' 2>/dev/null | sort -r${l}";echo -e "\n${busq2}";eval "$ex";i=$((i+1));done; }
 
+echon "function checkpend"
 checkpend () { b () { while read -r file;do c1=$(basename $file);c2=$(basename $(dirname $file));echo "$c1 (${c2})";done  };find $ds -type f -iname "*pendiente*.txt" 2>/dev/null | b | sort; }
 checkpend2 () { b () { while read -r file;do c1=$(basename $file);echo "$c1";done };find $ds -type f -iname "*pendiente*.txt" 2>/dev/null | b | sort; }
 seesome () { if (( $# > 0 ));then d=$(mktemp);while read -r file;do echo "echo -e \"\\n\\n\\n=====================\\n$file\";less -M \"$file\";" >>$d;done < <(find . -maxdepth 1 -type f -iname "*${1}*" 2>/dev/null | sort -r );bash "$d";rm $d;fi  }
 
 init () {
-  echo "ejecutando functest init";
-  now=$(date +"%Y-%m-%d-%H-%M-%S");
+  echon "ejecutando functest init";
+  export now=$(date +"%Y-%m-%d-%H-%M-%S");
   export today=$(date +"%Y-%m-%d");
-  echo -e "now\t\t${now}\ntoday\t\t${today}"
+  echon "now\t\t${now}"
+  echon "today\t\t${today}"
   export base="/data/data/com.termux/files/home/storage/shared/Download/DownloadSync/";
   export shar="/data/data/com.termux/files/home/storage/shared/";
-  echo -e "base\t\t$(delhome ${ds})\nshar\t\t$(delhome $ds)";
+  echon "base\t\t$(delhome ${ds})"
+  echon "shar\t\t$(delhome $ds)";
 
-  if [[ "$ebib" != "" ]];then echo -e "\tebib\t\t\tEstablecido desde $(basename ${histvar})";
+  if [[ "$ebib" != "" ]];then echon "\tebib\t\t\tEstablecido desde $(basename ${histvar})";
   elif [[ "$ds" != "" ]] then
-    export ebib=$(find $ds -type f -iname "ebib.py" 2>/dev/null | grep -v "MEGA" | sort | tail -n 1);
+    echon "Buscando ebib.py en 2 niveles desde ${ds}"
+    export ebib=$(find $ds -maxdepth 2 -type f -iname "ebib.py" 2>/dev/null | grep -v "MEGA" | sort | tail -n 1);
     export ebibf=$(dirname "$ebib");
     echo "ebib;${ebib}" >>${histvar};
     echo "ebibf;${ebibf}" >>${histvar};
-    echo -e "\tebib\t\t\t$(basename ${ebib})";
-  else echo -e "\tshar vacio.\t\t\tNo puedo establecer ebib\n";
+    echon "\tebib\t\t\t$(basename ${ebib})";
+  else echon "\tshar vacio.\t\t\tNo puedo establecer ebib";
   fi;
-  if [[ "$mailapp" != "" ]];then echo -e "\tmailapp\t\t\tEstablecido desde $(basename ${histvar})";
+  if [[ "$mailapp" != "" ]];then echon "\tmailapp\t\t\tEstablecido desde $(basename ${histvar})";
   elif [[ "$ds" != "" ]] then
-    export mailapp=$(find $ds -type f -iname "correo.py" 2>/dev/null | grep -v "MEGA" | sort | tail -n 1);
+    echon "Buscando correo.py en 1 nivel desde ${ds}"
+    export mailapp=$(find $ds -maxdepth 1 -type f -iname "correo.py" 2>/dev/null | grep -v "MEGA" | sort | tail -n 1);
     echo "mailapp;${mailapp}" >>${histvar};
-    echo -e "\tmailapp\t\t\t$(basename ${mailapp})";
-  else echo -e "\tshar vacio.\t\t\tNo puedo establecer mailapp\n";
+    echon "\tmailapp\t\t\t$(basename ${mailapp})";
+  else echon "\tshar vacio.\t\t\tNo puedo establecer mailapp\n";
   fi;
 
-  if [[ "$fbapp" != "" ]];then echo -e "\tfbapp\t\t\tEstablecido desde $(basename ${histvar})";
+  if [[ "$fbapp" != "" ]];then echon "\tfbapp\t\t\tEstablecido desde $(basename ${histvar})";
   elif [[ "$ds" != "" ]] then
-    export fbapp=$(find $ds -type f -iname "fb.py" 2>/dev/null | grep -v "MEGA" | sort | tail -n 1);
+    echon "Buscando fb.py en 2 niveles desde ${ds}"
+    export fbapp=$(find $ds -maxdepth 2 -type f -iname "fb.py" 2>/dev/null | grep -v "MEGA" | sort | tail -n 1);
     echo "fbapp;${fbapp}" >>${histvar};
-    echo -e "\tfbapp\t\t\t$(basename ${fbapp})";
-  else echo -e "\tshar vacio.\t\t\tNo puedo establecer fbapp\n";
+    echon "\tfbapp\t\t\t$(basename ${fbapp})";
+  else echon "\tshar vacio.\t\t\tNo puedo establecer fbapp\n";
   fi;
 
-  if [[ "$carruselapp" != "" ]];then echo -e "\tcarruselapp\t\t\tEstablecido desde $(basename ${histvar})";
+  if [[ "$carruselapp" != "" ]];then echon "\tcarruselapp\t\t\tEstablecido desde $(basename ${histvar})";
   elif [[ "$ds" != "" ]] then
-    export carruselapp=$(find $ds -type f -iname "carrusel.py" 2>/dev/null | grep -v "MEGA" | sort | tail -n 1);
+    echon "Buscando carrusel.py en 2 niveles desde ${ds}"
+    export carruselapp=$(find $ds -maxdepth 2 -type f -iname "carrusel.py" 2>/dev/null | grep -v "MEGA" | sort | tail -n 1);
     echo "carruselapp;${carruselapp}" >>${histvar};
-    echo -e "\tcarruselapp\t\t\t$(basename ${carruselapp})";
-  else echo -e "\tshar vacio.\t\t\tNo puedo establecer carruselapp\n";
+    echon "\tcarruselapp\t\t\t$(basename ${carruselapp})";
+  else echon "\tshar vacio.\t\t\tNo puedo establecer carruselapp\n";
   fi;
 
   export fbda="/data/data/com.termux/files/home/fb_datos";
-  echo -e "fbda\t\t$(delhome $fbda)";
+  echon "fbda\t\t$(delhome $fbda)";
   export fbdi="/data/data/com.termux/files/home/storage/shared/Download/FBVigia/diagnosticos/"
-  echo -e "fbdi\t\t$(delhome $fbdi)";
+  echon "fbdi\t\t$(delhome $fbdi)";
   export mesa=$(date +"%Y-%m");
   export mess=$(date -d +30days +"%Y-%m");
-  echo -e "mesa\t\t$(delhome $mesa)\nmess\t\t$(delhome $mess)";
+  echon "mesa\t\t$(delhome $mesa)"
+  echon "mess\t\t$(delhome $mess)";
 
-  if [[ "$gastosm" != "" ]];then echo -e "\tgastosm\t\t\tEstablecido desde $(basename ${histvar})";
+  if [[ "$gastosm" != "" ]];then echon "\tgastosm\t\t\tEstablecido desde $(basename ${histvar})";
   elif [[ "$ds" != "" ]] then
-    export gastosm=$(find $ds -type f -iname "${mesa}*gastos.txt" 2>/dev/null | grep -v "MEGA" | sort | tail -n 1);
+    echon "Buscando ${mesa}*gastos.txt en 1 nivel desde ${ds}"
+    export gastosm=$(find $ds -maxdepth 1 -type f -iname "${mesa}*gastos.txt" 2>/dev/null | grep -v "MEGA" | sort | tail -n 1);
     if [[ "$gastosm" != "" ]];then
       echo "gastosm;${gastosm}" >>${histvar};
-      echo -e "\tgastosm\t\t\t$(basename ${gastosm})";
-    else echo "No se ha encontrado gastosm ${mesa}*gastos.tx";
+      echon "\tgastosm\t\t\t$(basename ${gastosm})";
+    else echon "No se ha encontrado gastosm ${mesa}*gastos.tx";
     fi;
-  else echo -e "\tshar vacio.\t\t\tNo puedo establecer gastosm\n";
+  else echon "\tshar vacio.\t\t\tNo puedo establecer gastosm\n";
   fi;
-  if [[ "$gastoss" != "" ]];then echo -e "\tgastoss\t\t\tEstablecido desde $(basename ${histvar})";
+  if [[ "$gastoss" != "" ]];then echon "\tgastoss\t\t\tEstablecido desde $(basename ${histvar})";
   elif [[ "$ds" != "" ]] then
-    export gastoss=$(find $ds -type f -iname "${mess}*gastos.txt" 2>/dev/null | grep -v "MEGA" | sort | tail -n 1);
-    echo "${gastoss}"
+    echon "Buscando ${mess}*gastos.txt en 1 nivel desde ${ds}"
+    export gastoss=$(find $ds -maxdepth 1 -type f -iname "${mess}*gastos.txt" 2>/dev/null | grep -v "MEGA" | sort | tail -n 1);
+    echon "${gastoss}"
     if [[ "$gastoss" != "" ]];then
       echo "gastoss;${gastoss}" >>${histvar};
-      echo -e "\tgastoss\t\t\t$(basename ${gastoss})";
-    else echo "No se ha encontrado gastoss ${mess}*gastos.tx";
+      echon "\tgastoss\t\t\t$(basename ${gastoss})";
+    else echon "No se ha encontrado gastoss ${mess}*gastos.tx";
     fi;
-  else echo -e "\tshar vacio.\t\t\tNo puedo establecer gastoss\n";
+  else echon "\tshar vacio.\t\t\tNo puedo establecer gastoss\n";
   fi;
   checksh="${ds}/2026-11-05-14-08-11checkmail.sh";
+  echon "$checksh ${checksh}"
 }
 
+echon "function agastosm"
 agastosm () {
   mesa=$(date +"%Y-%m");echo "$mesa $mess";export gastosm=$(find $ds -maxdepth 1 -type f -iname "${mesa}*gastos.txt" 2>/dev/null | sort | tail -n 1 );echo -e "gastosm ${gastosm}\ngastoss ${gastoss}"; 
 }
 
-gn () { getNow >/dev/null; }
+gn () { getNow; }
 
 getNow () {
-  now=$(date +"%Y-%m-%d-%H-%M-%S");
+  export now=$(date +"%Y-%m-%d-%H-%M-%S");
   base="/data/data/com.termux/files/home/storage/shared/Download/DownloadSync/";
-  echo -e "Variable \$now establecida en ${now}";
-  echo -e "Variable \$ds establecida en ${ds}";
+  echon "Variable \$now establecida en ${now}";
+  echon "Variable \$ds establecida en ${ds}";
   if [[ "$ebib" == "" ]];then
-    export ebib=$(find ${base} -type f -iname "ebib.py" | grep -v "MEGA" | tail -n 1);
-    echo -e "Variable \$ebib establecida en ${ebib}";
+    echon "Buscando ebib.py en 2 niveles desde ${base}"
+    export ebib=$(find ${base} -maxdepth 2 -type f -iname "ebib.py" | grep -v "MEGA" | tail -n 1);
+    echon "Variable \$ebib establecida en ${ebib}";
   fi;
   if [[ "$mailapp" == "" ]];then
-    export mailapp=$(find $ds -type f -iname "correo.py" 2>/dev/null | grep -v "MEGA" | head -n 1 );
-    echo -e "Variable \$mailapp establecida en ${mailapp}";
+    echon "Buscando correo.py en 1 niveles desde ${ds}"
+    export mailapp=$(find $ds -maxdepth 1 -type f -iname "correo.py" 2>/dev/null | grep -v "MEGA" | head -n 1 );
+    echon "Variable \$mailapp establecida en ${mailapp}";
   fi;
   if [[ "$carruselapp" == "" ]];then
-    export carruselapp=$(find ${base} -type f -iname "carrusel.py" 2>/dev/null | grep -v "MEGA" | head -n 1 );
-    echo -e "Variable \$carruselapp establecida en ${carruselapp}";
+    echon "Buscando carrusel.py en 1 niveles desde ${base}"
+    export carruselapp=$(find ${base} -maxdepth 1 -type f -iname "carrusel.py" 2>/dev/null | grep -v "MEGA" | head -n 1 );
+    echon "Variable \$carruselapp establecida en ${carruselapp}";
   fi;
  }
 
@@ -156,22 +196,26 @@ getn () {
   getToday >/dev/null;
 }
 
+echon "function getToday"
 getToday () {
-  today=$(date +"%Y-%m-%d");
-  echo -e "Variable \$today establecida en ${today}";
+  export today=$(date +"%Y-%m-%d");
+  echon "Variable \$today establecida en ${today}";
   base="/data/data/com.termux/files/home/storage/shared/Download/DownloadSync/";
-  echo -e "Variable \$ds establecida en ${ds}";
+  echon "Variable \$ds establecida en ${ds}";
   if [[ "$ebib" == "" ]];then
-    ebib=$(find ${base} -type f -iname "ebib.py" | grep -v "MEGA" | tail -n 1);
-    echo -e "Variable \$ebib establecida en ${ebib}";
+    echon "Buscando ebib.py en 2 niveles desde ${base}"
+    export ebib=$(find ${base} -maxdepth 2 -type f -iname "ebib.py" | grep -v "MEGA" | tail -n 1);
+    echon "Variable \$ebib establecida en ${ebib}";
   fi;
   if [[ "$mailapp" == "" ]];then
-    mailapp=$(find $ds -type f -iname "correo.py" 2>/dev/null | grep -v "MEGA" | head -n 1 );
-    echo -e "Variable \$mailapp establecida en ${mailapp}";
+    echon "Buscando correo.py en 1 nivel desde ${ds}"
+    export mailapp=$(find $ds -maxdepth 1 -type f -iname "correo.py" 2>/dev/null | grep -v "MEGA" | head -n 1 );
+    echon "Variable \$mailapp establecida en ${mailapp}";
   fi;
   if [[ "$carruselapp" == "" ]];then
-    carruselapp=$(find ${ds} -type f -iname "carrusel.py" 2>/dev/null | grep -v "MEGA" | head -n 1 );
-    echo -e "Variable \$carruselapp establecida en ${carruselapp}";
+    echon "Buscando carrusel.py en 1 nivel desde ${ds}"
+    export carruselapp=$(find ${ds} -maxdepth 1 -type f -iname "carrusel.py" 2>/dev/null | grep -v "MEGA" | head -n 1 );
+    echon "Variable \$carruselapp establecida en ${carruselapp}";
   fi;
  }
 
@@ -187,10 +231,15 @@ gd () {
   init >${out};
 }
 
+echon "function checkmail"
 checkmail () {
-  source "$functest" >/dev/null;gn;if (( $# > 0 ));then imail=${1};fi;
+  #source "$functest";
+  gn;
+  if (( $# > 0 ));then imail=${1};fi;
   stop="${today}mailstop.txt";stopf=$(pwd);
-  echo -e "Si deseas parar\ncrea archivo ${stop} en\n${stopf}";
+  echon "Si deseas parar";
+  echon "crea archivo ${stop} en";
+  echon "${stopf}";
   todas="yahoo gmx consdigg busqp rbrtmichun josech jjzu12 ciberseguridadconsultor ciberseguridadmadridnorte govsif2";
   a=$(pwd);b=$(dirname "$mailapp");cd "$b";
   case $imail in
@@ -200,10 +249,14 @@ checkmail () {
   ex="python3 ${mailapp} -acc ${cuentas} -solo-nuevos -ver";eval "$ex";cd "$a";
 }
 
-m () { while read -r file;do cat "$file" | more ;done; }
+echon "function m"
+m () { while read -r file;do cat "$file" | more;rm $file;done; }
+echon "function lastmail"
 lastmail () { ls ${today}*correos.txt | sort | tail -n 1 | m; }
+echon "function chkm"
 chkm () { if (( $# > 0 ));then type=${1};else type=1;fi;gn;d="${now}correos.txt";checkmail ${type} >>${d};lastmail; }
 
+echon "function mailg"
 mailg () {
   local qty=10;
   init >/dev/null;
@@ -238,6 +291,7 @@ a_value="";d_value="";b_value="";
 
 }
 
+echon "function mailgtxt"
 mailgtxt () {
   if (( $# == 1 ));then
     id=${1};
@@ -251,33 +305,40 @@ mailgtxt () {
   fi;
 }
 
-mailgy () { local qty=10;init >/dev/null;base="/data/data/com.termux/files/home/storage/shared/Download/DownloadSync/";correopy=$(find $ds -type f -iname "correo.py" 2>/dev/null | grep -v "MEGA" | head -n 1);if (( $# > 0 ));then qty=${1};fi;clear;python3 ${correopy} -acc gmx yahoo -last $qty -ver-lista; }
-mailall () { local qty=10;init >/dev/null;base="/data/data/com.termux/files/home/storage/shared/Download/DownloadSync/";correopy=$(find $ds -type f -iname "correo.py" 2>/dev/null | grep -v "MEGA" | head -n 1);if (( $# > 0 ));then qty=${1};fi;clear;python3 ${correopy} -acc todas -last $qty -ver-lista; }
-mailch () { local qty=10;init >/dev/null;acc="josech";base="/data/data/com.termux/files/home/storage/shared/Download/DownloadSync/";correopy=$(find $ds -type f -iname "correo.py" 2>/dev/null | grep -v "MEGA" | head -n 1);if (( $# > 0 ));then qty=${1};fi;clear;python3 ${correopy} -acc ${acc} -last $qty -ver-lista; }
-mailpi () { local qty=10;init >/dev/null;acc="busqp";base="/data/data/com.termux/files/home/storage/shared/Download/DownloadSync/";correopy=$(find $ds -type f -iname "correo.py" 2>/dev/null | grep -v "MEGA" | head -n 1);if (( $# > 0 ));then qty=${1};fi;clear;python3 ${correopy} -acc ${acc} -last $qty -ver-lista; }
+mailgy () { local qty=10;init;base="/data/data/com.termux/files/home/storage/shared/Download/DownloadSync/";correopy=$(find $ds -maxdepth 1 -type f -iname "correo.py" 2>/dev/null | grep -v "MEGA" | head -n 1);if (( $# > 0 ));then qty=${1};fi;clear;python3 ${correopy} -acc gmx yahoo -last $qty -ver-lista; }
+mailall () { local qty=10;init;base="/data/data/com.termux/files/home/storage/shared/Download/DownloadSync/";correopy=$(find $ds -maxdepth 1 -type f -iname "correo.py" 2>/dev/null | grep -v "MEGA" | head -n 1);if (( $# > 0 ));then qty=${1};fi;clear;python3 ${correopy} -acc todas -last $qty -ver-lista; }
+mailch () { local qty=10;init;acc="josech";base="/data/data/com.termux/files/home/storage/shared/Download/DownloadSync/";correopy=$(find $ds -maxdepth 1 -type f -iname "correo.py" 2>/dev/null | grep -v "MEGA" | head -n 1);if (( $# > 0 ));then qty=${1};fi;clear;python3 ${correopy} -acc ${acc} -last $qty -ver-lista; }
+mailpi () { local qty=10;init;acc="busqp";base="/data/data/com.termux/files/home/storage/shared/Download/DownloadSync/";correopy=$(find $ds -maxdepth 1 -type f -iname "correo.py" 2>/dev/null | grep -v "MEGA" | head -n 1);if (( $# > 0 ));then qty=${1};fi;clear;python3 ${correopy} -acc ${acc} -last $qty -ver-lista; }
 
 logfcha2 () {
   log="";
-  getNow >/dev/null;getToday >/dev/null;base="/data/data/com.termux/files/home/storage/shared/Download/DownloadSync/";
-  echo -e "Variable \$now establecida en ${now}\nVariable \$today establecida en ${today}\nVariable \$ds establecida en ${ds}";
-  ayer=0;echo -e "Actualizacion fecha logcambios";actual=$(pwd);
-  echo "Folder actual ${actual}";
+  export now=$(date +"%Y-%m-%d-%H-%M-%S");
+  export today=$(date +"%Y-%m-%d");
+  base="/data/data/com.termux/files/home/storage/shared/Download/DownloadSync/";
+  echon "Variable \$now establecida en ${now}"
+  echon "Variable \$today establecida en ${today}"
+  echon "Variable \$ds establecida en ${ds}";
+  ayer=0;
+  echon "Actualizacion fecha logcambios";actual=$(pwd);
+  echon "Folder actual ${actual}";
   busq="logcambios";findfile="";
   while [[ "$findfile" == "" ]];do
-    fecha=$(date -d -${ayer}days +"%Y-%m-%d");echo "Buscando ${busq} en ${fecha}";
-    findfile=$(find $ds -type f -iname "${fecha}*${busq}*" 2>/dev/null | grep -v "MEGA" | sort | tail -n 1 );
+    fecha=$(date -d -${ayer}days +"%Y-%m-%d");
+    echon "Buscando ${busq} en ${fecha}";
+    findfile=$(find $ds -maxdepth 1 -type f -iname "${fecha}*${busq}*" 2>/dev/null | grep -v "MEGA" | sort | tail -n 1 );
     if [[ "$findfile" == "" ]];then
-      echo "No encontrado ${busq} en ${fecha}....";
+      echon "No encontrado ${busq} en ${fecha}....";
     else
-      log="${findfile}"
-      echo "\$findfile ${findfile}"
+      export log="${findfile}"
+      echon "\$findfile ${findfile}"
       folder=$(dirname ${findfile});findfile=$(basename ${findfile});
-      echo -e "Encontrado ${busq} en ${fecha}\nCambio Fecha de ${findfile} a ${today}${findfile:10}";
+      echon "Encontrado ${busq} en ${fecha}"
+      echon "Cambio Fecha de ${findfile} a ${today}${findfile:10}";
       if [[ "${findfile:0:10}" != "${today}" ]];then
-        echo "cambiar \"${findfile:0:10}\" \"${today}\""
+        echon "cambiar \"${findfile:0:10}\" \"${today}\""
         cd ${folder};mv ${findfile} ${today}${findfile:10};cd ${actual};
-        log=$(echo ${log} | sed "s/${findfile}/${today}${findfile:10}/g" );
-      else echo "logcambios ya es actual";
+        export log=$(echo ${log} | sed "s/${findfile}/${today}${findfile:10}/g" );
+      else echon "logcambios ya es actual";
       fi;
       break;
     fi;
@@ -285,31 +346,34 @@ logfcha2 () {
   done;
 }
 
-logfcha2 >/dev/null;
+echon "ejecuto logfcha2"
+logfcha2;
 
+echon "function logfcha"
 logfcha () {
   getNow;getToday;clear;ayer=0;
-  echo -e "Actualizacion fecha logcambios";actual=$(pwd);
+  echon "Actualizacion fecha logcambios";actual=$(pwd);
   log="";
-  echo "Folder actual ${actual}";
+  echon "Folder actual ${actual}";
   base="/data/data/com.termux/files/home/storage/shared/Download/DownloadSync/";
   busq="logcambios";findfile="";
   while [[ "$findfile" == "" ]];do
     fecha=$(date -d -${ayer}days +"%Y-%m-%d");
-    echo "Buscando ${busq} en ${fecha}";
-    findfile=$(find $ds -type f -iname "${fecha}*${busq}*" 2>/dev/null | grep -v "MEGA" | sort | tail -n 1 );
+    echon "Buscando ${busq} en ${fecha}";
+    findfile=$(find $ds -maxdepth 1 -type f -iname "${fecha}*${busq}*" 2>/dev/null | grep -v "MEGA" | sort | tail -n 1 );
     if [[ "$findfile" == "" ]];then
-      echo "No encontrado ${busq} en ${fecha}....";
+      echon "No encontrado ${busq} en ${fecha}....";
     else
-      log="${findfile}";echo "\$findfile ${findfile}";
+      export log="${findfile}";echo "\$findfile ${findfile}";
       folder=$(dirname ${findfile});
       findfile=$(basename ${findfile});
-      echo -e "Encontrado ${busq} en ${fecha}\nCambio Fecha de ${findfile} a ${today}${findfile:10}";
+      echon "Encontrado ${busq} en ${fecha}"
+      echon "Cambio Fecha de ${findfile} a ${today}${findfile:10}";
       if [[ "${findfile:0:10}" != "${today}" ]];then
-        echo "cambiar \"${findfile:0:10}\" \"${today}\""
+        echon "cambiar \"${findfile:0:10}\" \"${today}\""
         cd ${folder};mv ${findfile} ${today}${findfile:10};cd ${actual};
-        log=$(echo ${log} | sed "s/${findfile}/${today}${findfile:10}/g" );
-      else echo "logcambios ya es actual";fi;
+        export log=$(echo ${log} | sed "s/${findfile}/${today}${findfile:10}/g" );
+      else echon "logcambios ya es actual";fi;
       break;
     fi;
     ayer=$(( ayer + 1 ));
@@ -368,14 +432,16 @@ choy () {
   rm $lista1;
 }
 
+echon "function cact"
 cact () {
   #!/usr/bin/env bash
   # -d 1:		Nivel 1 de busqueda ( solo aqui )
   # -a a:		Sin nivel de busqueda (todo)
   # -p "texto"		Elejimos solo las carpetas indicadas en texto.
   #			Si da como resultad solo 1 carpeta, cambiamos automaticamente a esa.
-  getNow >/dev/null;getToday >/dev/null;
-  echo "$now $today";
+  getNow;
+  getToday;
+  echon "$now $today";
   maxdepth="-maxdepth 1";
   busq="${today}"
   while getopts ":d:p" opt; do
@@ -388,23 +454,27 @@ cact () {
     1) busq="${busq}*${1}";;
   esac
   cacthist="${ds}/${today}cacthist.txt";
-  [[ -f "$cacthist" ]] && ( echo "Creo historico cact $(basename ${cacthist})..." ) || echo "Historico acact existe $(basename ${cacthist})...";
+  [[ -f "$cacthist" ]] && ( echon "Creo historico cact $(basename ${cacthist})..." ) || echon "Historico acact existe $(basename ${cacthist})...";
   base="/data/data/com.termux/files/home/storage/shared/Download/DownloadSync/";
-  echo -e "Carpeta Actual Hoy - (R) Jose Zuccoli";
-  logcambios=$(find ${base} -maxdepth 1 -type f -iname "*logcambios*" 2>/dev/null | grep -v "MEGA" | sort | tail -n 1 );
-  echo "Logcambios: $(basename ${logcambios})";
+  echon "Carpeta Actual Hoy - (R) Jose Zuccoli";
+  echon "Busco logcambios en nivel 1 de ${ds}"
+  export logcambios=$(find ${base} -maxdepth 1 -maxdepth 1 -type f -iname "*logcambios*" 2>/dev/null | grep -v "MEGA" | sort | tail -n 1 );
+  echon "Logcambios: $(basename ${logcambios})";
   rm -- "*lista1.txt" 2>/dev/null;lista="${now}lista1.txt";i=1;
+  echon "Busco cantidad en ${maxdepth} de $(pwd)"
   cant=$(find . ${maxdepth} -type d -iname "${busq}*" 2>/dev/null | grep -v "MEGA" | wc -l);
   case $cant in
   1)
+     echon "Busco carpeta \"${busq}*\" en ${maxdepth} de $(pwd)"
      c=$(find . ${maxdepth} -type d -iname "${busq}*" 2>/dev/null | grep -v "MEGA");
-     echo "Solo existe 1 carpeta ${busq}. Cambio a ella ${c:2}";
+     echon "Solo existe 1 carpeta ${busq}. Cambio a ella ${c:2}";
      cd "${c:2}";
      # Agrego a historico
      gn;echo "${now};${busq};${c:2}" >>${cacthist};
      ;;
-  0) echo "No existen carpetas Actuales ${busq}";;
+  0) echon "No existen carpetas Actuales ${busq}";;
   *)
+    echon "Busco carpeta \"${busq}*\" en 1 nivel de $(pwd)"
     while read -r file;do
       j=$(printf "%02d" ${i});
       echo "${j}. ${file:2}" >>${lista};
@@ -452,6 +522,7 @@ printf 'd = %s\ne = %s\n' "$d_value" "$e_value"
 
 confebiblio () { nano /data/data/com.termux/files/home/.config/ebib/cuentas.json; }
 
+echon "function cambIndTareas"
 cambIndTareas () { hoy=$(date +"%Y-%m-%d");
 file=$(find . -type f -iname "${hoy}tareasgenera*" 2>/dev/null | grep -v "MEGA" | sort -r | head -n 1);
 echo "Encontrado $file";
@@ -473,7 +544,8 @@ if (( ind == 1 ));then
 else echo "$line";fi;done;
 }
 
-lastFiles () { 
+echon "function lastFiles"
+lastFiles () {
 getNow;getToday;
 read -p "Dias Antes (0=ninguno) ? " dias;clear;echo -e "Dias ${dias}";d=0;while (( d <= dias ));do ahora=$(date +"%Y-%m-%d-%H-%M-%S");destino1="${ahora}destino1.txt";fecha=$(date -d -${d}days +"%Y-%m-%d");
 echo -e "Buscando archivos en $fecha";while read -r line;do file=$(basename ${line});folder=$(dirname ${line});folder2=$(basename ${folder});echo -e "$file ($folder2)" >>${destino1};done < <(find . -type f -iname "${fecha}*" 2>/dev/null | grep -v "MEGA" | sort -r);cat $destino1 2>/dev/null | sort -r;rm ${destino1} 2>/dev/null;d=$(( d + 1 ));done; 
@@ -613,6 +685,7 @@ h="${g:0:4}-${g:4:2}-${g:6:2}-${g:8:2}-${g:10:2}-${g:12:2}${txt}"
 echo "$h"
 }
 
+echon "function wlog"
 wlog () {
 
  if (( $# > 0 ));then
@@ -675,6 +748,7 @@ carr1 () {
 
 carrstop () { init >/dev/null;python3 $carruselapp --stop; }
 
+echon "function form5"
 form5 () {
 
 #set -u;set -x;export PS4='+ ${BASH_SOURCE}:${LINENO}: ';set -e;
@@ -762,6 +836,7 @@ to_epoch() { date -d "${1:0:10} ${1:11:2}:${1:14:2}:${1:17:2}" +%s; }
 #to_epoch2 resta fechas d1="2026-10-19-16-05-04";d2="2026-10-19-15-57-29": devuelve cantidad de segundos
 to_epoch2() { diff=$(( $(to_epoch "$2") - $(to_epoch "$1") ));(( diff < 0 )) && diff=$(( -diff ));echo $diff; }
 
+echon "function busqsc"
 busqsc () {
 if (( $# > 1 ));then horai="${1}";texto="${2}";horaf="${1}";(( $# == 3 )) && horaf="${3}";fi;
 oggi=$(date +"%Y%m%d");
@@ -820,3 +895,5 @@ while read -r file;do
   eval "${t}";
 done;
 }
+
+echon "functest.sh saliendo"

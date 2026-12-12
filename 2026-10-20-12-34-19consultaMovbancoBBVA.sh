@@ -1,3 +1,16 @@
+echon () {
+  n=$(date +"%Y-%m-%d-%H-%M-%S");
+  if (( $# == 1 ));then
+      b=$(basename -- "${BASH_SOURCE[0]}");b="${n}: ${b}: ";q=${#b};r=$(( 121-q ));t="${1}";u=${#t};
+      if (( r < u ));then
+      u2=u;
+      while (( u2 > r ));do echo -e "${b}${t:0: ${r}}";t="${t: ${r}}";u2=$((u2-r));done;
+      fi;
+      while read -r line;do echo "${b}${line}";done < <( echo -e "${t}" );
+      #echo -e "${b}:${t}";
+  fi;
+}
+
 f="${BASH_SOURCE[0]}";
 echo -e "\n\n\t$(basename ${f})\n\tfunciones:\n\tgmv:\t\t\t\t\tlista movimientos BBVA.\n\tgap:\t\t\t\t\tlista movimientos Apartados BBVA.\n\tvvar:\t\t\t\t\tver variables\n\tggam:\t\t\t\t\tver gastos este mes.\n\tggas:\t\t\t\t\tver gastos mes siguiente.\n\tgre:\t\t\t\t\tver reduccion\n\tgcadap:\t\t\t\t\tver cada apartado separado.";
 [[ "$mbbva" == "" ]] && { tmp=$(mktemp); ( find $ds -type f -iname "*movbancobbva*.csv" 2>/dev/null | sort | tail -n 1 ) >"$tmp" & pid=$!;sec=0;while kill -0 "$pid" 2>/dev/null;do printf '\r\033[K\tFind mbbva %ds' "$sec";sleep 1;((sec++));done;wait "$pid";stat=$?;mbbva=$(<"$tmp");rm -f "$tmp";printf '\r\033[K\tTerminado en %ds (salida %d)' "$sec" "$stat";printf '\r\033[K\tmbbva\t\t\t\t\t%s\n' "$(basename $mbbva)";echo "mbbva;${mbbva}" >>${histvar}; } || { echo -e "\tmbbva\t\t\t\t\tya establecido"; }
