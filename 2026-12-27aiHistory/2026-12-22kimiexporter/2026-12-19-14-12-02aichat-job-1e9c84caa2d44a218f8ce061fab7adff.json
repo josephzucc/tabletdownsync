@@ -1,0 +1,63 @@
+{
+  "format": "aichat-job-v1",
+  "id": "1e9c84caa2d44a218f8ce061fab7adff",
+  "provider": "lumo",
+  "state": "done",
+  "stage": "saved",
+  "started_at": "2026-12-19T13:12:02.954944+00:00",
+  "chat_id": "81bfde74-581c-4b2f-9303-139214d0afcf",
+  "expected_chat_id": "81bfde74-581c-4b2f-9303-139214d0afcf",
+  "test_run_id": "e3583f91443540fda328240bcec6b2c4",
+  "step": "file",
+  "submission_may_have_occurred": true,
+  "report": "2026-12-19-14-12-36lumo-answer-1e9c84caa2d44a218f8ce061fab7adff.json",
+  "tab_close": "kept",
+  "updated_at": "2026-12-19T13:12:36.092911+00:00",
+  "transitions": [
+    {
+      "at": "2026-12-19T13:12:02.954972+00:00",
+      "state": "waiting",
+      "stage": "awaiting-browser"
+    },
+    {
+      "at": "2026-12-19T13:12:08.937820+00:00",
+      "state": "claimed",
+      "stage": "editor"
+    },
+    {
+      "at": "2026-12-19T13:12:09.287281+00:00",
+      "state": "claimed",
+      "stage": "baseline"
+    },
+    {
+      "at": "2026-12-19T13:12:09.397442+00:00",
+      "state": "armed",
+      "stage": "awaiting-chat"
+    },
+    {
+      "at": "2026-12-19T13:12:11.728385+00:00",
+      "state": "armed",
+      "stage": "waiting-for-send-button"
+    },
+    {
+      "at": "2026-12-19T13:12:12.205737+00:00",
+      "state": "armed",
+      "stage": "reading-answer"
+    },
+    {
+      "at": "2026-12-19T13:12:27.235212+00:00",
+      "state": "armed",
+      "stage": "manual-confirmation"
+    },
+    {
+      "at": "2026-12-19T13:12:36.024599+00:00",
+      "state": "armed",
+      "stage": "saving-attachments"
+    },
+    {
+      "at": "2026-12-19T13:12:36.092911+00:00",
+      "state": "done",
+      "stage": "saved"
+    }
+  ]
+}

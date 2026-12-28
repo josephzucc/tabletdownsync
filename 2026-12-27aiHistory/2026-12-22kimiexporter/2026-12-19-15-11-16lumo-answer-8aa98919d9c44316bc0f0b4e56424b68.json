@@ -1,0 +1,42 @@
+{
+  "format": "aichat-answer-v1",
+  "id": "8aa98919d9c44316bc0f0b4e56424b68",
+  "provider": "lumo",
+  "chat_id": "b5384989-59d7-46b6-a24a-979a896df2d0",
+  "message_id": "local-8aa98919d9c44316bc0f0b4e56424b68-assistant",
+  "evidence": "ui-stop-to-idle",
+  "answer_file": "2026-12-19-15-11-16respuesta-lumo-8aa98919d9c4.md",
+  "capture_source": "dom",
+  "baseline_mode": null,
+  "continued": false,
+  "structure": {
+    "editor_matches": 1,
+    "send_matches": 0,
+    "user_matches": 1,
+    "answer_matches": 1,
+    "stop_matches": 0,
+    "download_anchors": 0,
+    "lumo_generation_seen": 1,
+    "artifact_cards": 1,
+    "route_chat_id": 1,
+    "editable_candidates": 1,
+    "assistant_testid_candidates": 0,
+    "user_testid_candidates": 0
+  },
+  "sha256": "65ca4b2fe9c53c9b850e7ae2b1eccd183f334bb1492a3617b6f89d5cc2fe6931",
+  "attachments": [
+    {
+      "name": "aichat_lumo_130e0e36.txt",
+      "status": "unsupported_url",
+      "reference_type": "artifact",
+      "native_requested_at": 1797689476.204,
+      "preview_text_sha256": "dd74e89fde614233a327868dd62146b1b6d395df1a6163ad0b0571cb3097212c",
+      "preview_file": "2026-12-19-15-11-16respuesta-lumo-8aa98919d9c4-preview-1-aichat_lumo_130e0e36.txt"
+    }
+  ],
+  "attachment_coverage": "recognized references only; unknown formats may be missing",
+  "content_warning": true,
+  "step": "file",
+  "test_run_id": "130e0e363fe045e6a8f26495d3ae42fb",
+  "created_at": "2026-12-19T14:11:16.316002+00:00"
+}

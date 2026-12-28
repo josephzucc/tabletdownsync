@@ -1,0 +1,22 @@
+{
+  "format": "aichat-integrity-v1",
+  "chat_id": "1a0b3905-a232-8444-8000-0975d43683dd",
+  "title": "AI inversión y Capex",
+  "captured_at": "2026-12-22T17:10:44.938540+00:00",
+  "integrity": {
+    "api_messages": 11,
+    "normalized_messages": 10,
+    "excluded_messages": 1,
+    "pagination_ended": true,
+    "pagination_end_reason": "no-next-token",
+    "pagination_pages": 1
+  },
+  "raw_snapshot": "2026-12-22-18-03-02kimi-raw-31e14e721cf666a5-ca5bf643daf489f6.json",
+  "attachments": [],
+  "warnings": [
+    "Additional block interpretation uncertain; preserved in raw snapshot: multiStage",
+    "Additional block interpretation uncertain; preserved in raw snapshot: stage",
+    "Additional block interpretation uncertain; preserved in raw snapshot: tool"
+  ],
+  "export_complete": false
+}

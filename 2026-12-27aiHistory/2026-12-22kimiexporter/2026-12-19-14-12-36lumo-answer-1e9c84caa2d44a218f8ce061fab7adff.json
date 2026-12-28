@@ -1,0 +1,31 @@
+{
+  "format": "aichat-answer-v1",
+  "id": "1e9c84caa2d44a218f8ce061fab7adff",
+  "provider": "lumo",
+  "chat_id": "81bfde74-581c-4b2f-9303-139214d0afcf",
+  "message_id": "local-1e9c84caa2d44a218f8ce061fab7adff-assistant",
+  "evidence": "user-confirmed",
+  "answer_file": "2026-12-19-14-12-36respuesta-lumo-1e9c84caa2d4.md",
+  "capture_source": "dom",
+  "baseline_mode": "dom-count",
+  "continued": true,
+  "structure": {
+    "editor_matches": 1,
+    "send_matches": 0,
+    "user_matches": 3,
+    "answer_matches": 3,
+    "stop_matches": 0,
+    "download_anchors": 0,
+    "route_chat_id": 1,
+    "editable_candidates": 1,
+    "assistant_testid_candidates": 0,
+    "user_testid_candidates": 0
+  },
+  "sha256": "1234d0ddf0d0cdfed023ab88a35b6077ff0a76e29796ca4887d1bc35ce3f189d",
+  "attachments": [],
+  "attachment_coverage": "recognized references only; unknown formats may be missing",
+  "content_warning": true,
+  "step": "file",
+  "test_run_id": "e3583f91443540fda328240bcec6b2c4",
+  "created_at": "2026-12-19T13:12:36.077378+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "format": "aichat-native-file-v1",
+  "id": "9cd1cde81035420d9901497049da66e0",
+  "provider": "gemini",
+  "attachment": {
+    "name": "aichat_gemini_1797780185.md",
+    "status": "downloaded",
+    "source": "browser-download-expected-name",
+    "local_file": "2026-12-20-16-23-57gemini-9cd1cde81035420d9901497049da66e0-aichat_gemini_1797780185.md",
+    "bytes": 21,
+    "sha256": "5a7c40e1f3f11b304cd6270667d382c89ebf083fecbe3b3aabe896d2782fb850",
+    "downloaded_name": "aichat_gemini_1797780185_md.md",
+    "recovered_at": "2026-12-20T15:23:57.390811+00:00"
+  }
+}

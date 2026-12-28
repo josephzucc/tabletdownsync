@@ -1,0 +1,2 @@
+echo $fileadd;
+eval $exadd

@@ -1,0 +1,500 @@
+{
+ "consulta": {
+  "descripcion": "busqueda: \"adaptación del puesto\" Y \"artículo 15.1.d\"",
+  "filtros": {
+   "texto": "\"adaptación del puesto\" Y \"artículo 15.1.d\""
+  },
+  "fecha": "13/12/2026 12:20",
+  "aplicados_en_web": {}
+ },
+ "resultados": [
+  {
+   "ref": "11931471",
+   "db": "AN",
+   "fecha": "20261029",
+   "titulo": "STSJ Cataluña, a 29 de octubre de 2026 - ROJ: STSJ CAT 9153/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/1a0868f9122618bfa0a8778d75e36f0d/20261119",
+   "roj": "STSJ CAT 9153/2026",
+   "ecli": "ECLI:ES:TSJCAT:2026:9153",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "5769/2026",
+    "Municipio": "Barcelona",
+    "Ponente": "FRANCISCO JAVIER SANZ MARCOS",
+    "Nº Recurso": "6217/2025"
+   },
+   "resumen": "a un nivel de protección adecuado y eficaz frente a los riesgos derivados del trabajo, y los empresarios el correlativo deber de garantizarlo, con una atención y protección específicas. En principio de adaptación del puesto de trabajo a la persona impone, en definitiva, al empresario la obligación de tener en cuenta la especial sensibilidad que ciertas personas trabajadoras tienen. De este modo, a la hora de fijar o establecer medidas de prevención, estas habrán de ser especialmente intensas en tales casos; por lo que habrá de considerarse que el deber de prevención no se agota en la adopción de medidas previstas en las normas generales o especiales de prevención, sino que puede extenderse más allá, siempre dentro del principio de proporcionalidad; en los términos que expresa el articulo 15.1.d de la LPRL que recoge entre los principios generales que regulan la",
+   "info": []
+  },
+  {
+   "ref": "11678947",
+   "db": "AN",
+   "fecha": "20260319",
+   "titulo": "STSJ Cantabria, a 19 de marzo de 2026 - ROJ: STSJ CANT 376/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/b6d1939db7846f5ea0a8778d75e36f0d/20260408",
+   "roj": "STSJ CANT 376/2026",
+   "ecli": "ECLI:ES:TSJCANT:2026:376",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "254/2026",
+    "Municipio": "Santander",
+    "Ponente": "ELENA PEREZ PEREZ",
+    "Nº Recurso": "27/2026"
+   },
+   "resumen": "el uso exclusivo o prevalente de medios y sistemas informáticos, telemáticos y de telecomunicación ( art. 2 de la Ley 10/21), puede ser una medida de adaptación del puesto de trabajo, entendida como método de trabajo y producción, en los términos del artículo 15.1.d) LPRL. Por tanto, en los supuestos en los que la concreta situación de la persona especialmente sensible aconseje su adopción, no existe inconveniente u obstáculo legal para proceder a tal adaptación del puesto, dado que, como decimos, la especial sensibilidad a determinados riesgos, puede determinar la necesidad de adoptar medidas preventivas de adaptación más intensas que las derivadas de la aplicación las normas generales, el plan general de prevención en la empresa o los protocolos sanitarios específicos. En este caso, además, es claro que la adopción de la medida propuesta",
+   "info": []
+  },
+  {
+   "ref": "11277166",
+   "db": "AN",
+   "fecha": "20250313",
+   "titulo": "STSJ Castilla-La Mancha, a 13 de marzo de 2025 - ROJ: STSJ CLM 560/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/106fc11d4d857c6aa0a8778d75e36f0d/20250422",
+   "roj": "STSJ CLM 560/2025",
+   "ecli": "ECLI:ES:TSJCLM:2025:560",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "401/2025",
+    "Municipio": "Albacete",
+    "Ponente": "ETHEL HONRUBIA GOMEZ",
+    "Nº Recurso": "576/2024"
+   },
+   "resumen": "RECLAMACIÓN CANTIDAD",
+   "info": []
+  },
+  {
+   "ref": "11030479",
+   "db": "AN",
+   "fecha": "20240627",
+   "titulo": "STSJ Castilla-La Mancha, a 27 de junio de 2024 - ROJ: STSJ CLM 2031/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/1606213d89f0b9fda0a8778d75e36f0d/20240913",
+   "roj": "STSJ CLM 2031/2024",
+   "ecli": "ECLI:ES:TSJCLM:2024:2031",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1133/2024",
+    "Municipio": "Albacete",
+    "Ponente": "ETHEL HONRUBIA GOMEZ",
+    "Nº Recurso": "660/2023"
+   },
+   "resumen": "MOVILIDAD GEOGRAFICA",
+   "info": []
+  },
+  {
+   "ref": "11022411",
+   "db": "AN",
+   "fecha": "20240626",
+   "titulo": "STSJ Galicia, a 26 de junio de 2024 - ROJ: STSJ GAL 4842/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/9e48070f1efc0f21a0a8778d75e36f0d/20240905",
+   "roj": "STSJ GAL 4842/2024",
+   "ecli": "ECLI:ES:TSJGAL:2024:4842",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "500/2024",
+    "Municipio": "Coruña (A)",
+    "Ponente": "FERNANDO SEOANE PESQUEIRA",
+    "Nº Recurso": "202/2024"
+   },
+   "resumen": "FUNCION PUBLICA",
+   "info": []
+  },
+  {
+   "ref": "10952092",
+   "db": "AN",
+   "fecha": "20240520",
+   "titulo": "STSJ Galicia, a 20 de mayo de 2024 - ROJ: STSJ GAL 3512/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/199efc31eeed7702a0a8778d75e36f0d/20240702",
+   "roj": "STSJ GAL 3512/2024",
+   "ecli": "ECLI:ES:TSJGAL:2024:3512",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2398/2024",
+    "Municipio": "Coruña (A)",
+    "Ponente": "BEATRIZ RAMA INSUA",
+    "Nº Recurso": "1310/2024"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "10917824",
+   "db": "AN",
+   "fecha": "20240411",
+   "titulo": "STSJ Galicia, a 11 de abril de 2024 - ROJ: STSJ GAL 2591/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/b8e28adddc6f28cea0a8778d75e36f0d/20240604",
+   "roj": "STSJ GAL 2591/2024",
+   "ecli": "ECLI:ES:TSJGAL:2024:2591",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1758/2024",
+    "Municipio": "Coruña (A)",
+    "Ponente": "JOSE FERNANDO LOUSADA AROCHENA",
+    "Nº Recurso": "375/2024"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "10263547",
+   "db": "AN",
+   "fecha": "20230109",
+   "titulo": "STSJ Castilla y León, a 09 de enero de 2023 - ROJ: STSJ CL 197/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/a1942b2f898a4e69a0a8778d75e36f0d/20230202",
+   "roj": "STSJ CL 197/2023",
+   "ecli": "ECLI:ES:TSJCL:2023:197",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "10/2023",
+    "Municipio": "Valladolid",
+    "Ponente": "MARIA DE LA ENCARNACION LUCAS LUCAS",
+    "Nº Recurso": "248/2022"
+   },
+   "resumen": "FUNCION PUBLICA",
+   "info": []
+  },
+  {
+   "ref": "10235828",
+   "db": "AN",
+   "fecha": "20221215",
+   "titulo": "STSJ Cataluña, a 15 de diciembre de 2022 - ROJ: STSJ CAT 11472/2022",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/ad2e6f87a49828daa0a8778d75e36f0d/20230117",
+   "roj": "STSJ CAT 11472/2022",
+   "ecli": "ECLI:ES:TSJCAT:2022:11472",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "6682/2022",
+    "Municipio": "Barcelona",
+    "Ponente": "FELIX VICENTE AZON VILAS",
+    "Nº Recurso": "5119/2022"
+   },
+   "resumen": "Recargo de prestaciones, accidente de trabajo, infracción de medidas de seguridad o de prevención de riesgos, responsabilidad empresarial",
+   "info": []
+  },
+  {
+   "ref": "10385759",
+   "db": "AN",
+   "fecha": "20221125",
+   "titulo": "STSJ Comunidad Valenciana, a 25 de noviembre de 2022 - ROJ: STSJ CV 7152/2022",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/d0afeea0c55327a8a0a8778d75e36f0d/20230320",
+   "roj": "STSJ CV 7152/2022",
+   "ecli": "ECLI:ES:TSJCV:2022:7152",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "3610/2022",
+    "Municipio": "Valencia",
+    "Ponente": "MARIA DEL CARMEN TORREGROSA MAICAS",
+    "Nº Recurso": "910/2022"
+   },
+   "resumen": "201 de la Ley General de la Seguridad Social ( Ley 8/2015, de 30 de octubre ) en relación con el 194 apartados 1º y 2º de la misma norma , así como la Orden ESS/66/2013,de 28 de enero y la Jurisprudencia del Tribunal Supremo relativa a la delimitación de << profesión habitual >> en relación con el artículo 15.1.d) de la Ley 31/1995, de 8 de noviembre al sostener, en síntesis, que la sentencia de instancia yerra al atender a las concretas tareas que el señor realizaba en vez de a los requerimientos generales del puesto de peón prensista afirmando que, en relación a la misma, no presenta merma para más de una tercera parte de las funciones o actividades. Tal y como dispone el artículo 193 LGSS, \"la incapacidad permanente es la situación del trabajador que, después de haber estado sometido al tratamiento prescrito, presenta reducciones",
+   "info": []
+  },
+  {
+   "ref": "10199980",
+   "db": "AN",
+   "fecha": "20221104",
+   "titulo": "SJSO A Coruña, a 04 de noviembre de 2022 - ROJ: SJSO 3071/2022",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/6d1c4390c8359c14a0a8778d75e36f0d/20221220",
+   "roj": "SJSO 3071/2022",
+   "ecli": "ECLI:ES:JSO:2022:3071",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "291/2022",
+    "Municipio": "Santiago de Compostela",
+    "Ponente": "PAULA MENDEZ DOMINGUEZ",
+    "Nº Recurso": "262/2022"
+   },
+   "resumen": "DESPIDO",
+   "info": []
+  },
+  {
+   "ref": "10135712",
+   "db": "AN",
+   "fecha": "20220921",
+   "titulo": "STSJ Madrid, a 21 de septiembre de 2022 - ROJ: STSJ M 10568/2022",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/bdb9368a9431364ba0a8778d75e36f0d/20221020",
+   "roj": "STSJ M 10568/2022",
+   "ecli": "ECLI:ES:TSJM:2022:10568",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "830/2022",
+    "Municipio": "Madrid",
+    "Ponente": "MARIA VIRGINIA GARCIA ALARCON",
+    "Nº Recurso": "608/2022"
+   },
+   "resumen": "tarde y noche. QUINTO.- El artículo 15.1.d) de la Ley de Prevención de Riesgos Laborales, impone al empresario la obligación de adaptar el puesto de trabajo para proteger a los trabajadores de los riesgos del mismo, y el 25.1 de la misma ley establece que ha de garantizar la protección de los trabajadores teniendo en cuenta su estado biológico, de manera que si, conforme al informe de prevención de riesgos, el trabajador no puede realizar tareas que impliquen levantar cargas, mantener los brazos por encima del nivel de los hombros y/o posturas forzadas de columna cervical y debe mantener un turno estable que respete sus horarios de comidas, sin nocturnidad, la empresa tiene el deber de adaptar el puesto de trabajo a sus limitaciones, salvo que acredite que ello es absolutamente imposible. Se declaran probado en el ordinal 12 las tareas",
+   "info": []
+  },
+  {
+   "ref": "10013519",
+   "db": "AN",
+   "fecha": "20220519",
+   "titulo": "STSJ Madrid, a 19 de mayo de 2022 - ROJ: STSJ M 6639/2022",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/f2c6a40408d1aefaa0a8778d75e36f0d/20220620",
+   "roj": "STSJ M 6639/2022",
+   "ecli": "ECLI:ES:TSJM:2022:6639",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "281/2022",
+    "Municipio": "Madrid",
+    "Ponente": "MARIA BEGOÑA GARCIA ALVAREZ",
+    "Nº Recurso": "232/2022"
+   },
+   "resumen": "denuncia la infracción de lo dispuesto en el art. 52 a) del ET, y jurisprudencia que lo interpreta; art. 37.3 c) del Real Decreto 39/1997 de 17 de enero que aprueba el Reglamento de los Servicios de Prevención de Riesgos laborales; artículos 15, 22 y 25 de la Ley 31/1995 de 8 de noviembre, de prevención de riesgos laborales; artículo 7 del Código Civil; art. 4.2 c) y d) del ET, art. 217 de la LEC y art. 24 CE; postulando en atención a los preceptos invocados la declaración de improcedencia del despido. Sostiene que la actora fue calificada APTA con limitaciones en Informes del Servicio de prevención de 21-12-18 y 27-02-19; y que la empresa llevó a cabo una adaptación del puesto a tales limitaciones; pero que el Informe posterior del Servicio de Prevención",
+   "info": []
+  },
+  {
+   "ref": "9866125",
+   "db": "AN",
+   "fecha": "20220113",
+   "titulo": "STSJ Galicia, a 13 de enero de 2022 - ROJ: STSJ GAL 389/2022",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/dae31a64dd99a0eb/20220221",
+   "roj": "STSJ GAL 389/2022",
+   "ecli": "ECLI:ES:TSJGAL:2022:389",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "80/2022",
+    "Municipio": "Coruña (A)",
+    "Ponente": "RICARDO PEDRO RON LATAS",
+    "Nº Recurso": "5153/2021"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "9791094",
+   "db": "AN",
+   "fecha": "20211029",
+   "titulo": "STSJ Galicia, a 29 de octubre de 2021 - ROJ: STSJ GAL 6306/2021",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/3c6a18c125b044e3/20220103",
+   "roj": "STSJ GAL 6306/2021",
+   "ecli": "ECLI:ES:TSJGAL:2021:6306",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "4113/2021",
+    "Municipio": "Coruña (A)",
+    "Ponente": "LUIS FERNANDO DE CASTRO MEJUTO",
+    "Nº Recurso": "3516/2021"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "9163743",
+   "db": "AN",
+   "fecha": "20200514",
+   "titulo": "STSJ Galicia, a 14 de mayo de 2020 - ROJ: STSJ GAL 2119/2020",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/548a7f8097900dc6/20200623",
+   "roj": "STSJ GAL 2119/2020",
+   "ecli": "ECLI:ES:TSJGAL:2020:2119",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1433/2020",
+    "Municipio": "Coruña (A)",
+    "Ponente": "RICARDO PEDRO RON LATAS",
+    "Nº Recurso": "146/2020"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "9090051",
+   "db": "AN",
+   "fecha": "20191105",
+   "titulo": "SJSO Guadalajara, a 05 de noviembre de 2019 - ROJ: SJSO 6225/2019",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/2db30a6048616821/20200423",
+   "roj": "SJSO 6225/2019",
+   "ecli": "ECLI:ES:JSO:2019:6225",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "420/2019",
+    "Municipio": "Guadalajara",
+    "Ponente": "JULIO CESAR DE LA PEÑA MUÑOZ",
+    "Nº Recurso": "376/2019"
+   },
+   "resumen": "DESPIDO",
+   "info": []
+  },
+  {
+   "ref": "8215263",
+   "db": "AN",
+   "fecha": "20171016",
+   "titulo": "STSJ Galicia, a 16 de octubre de 2017 - ROJ: STSJ GAL 6591/2017",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/300b74d36b1b8170/20171124",
+   "roj": "STSJ GAL 6591/2017",
+   "ecli": "ECLI:ES:TSJGAL:2017:6591",
+   "sala": "",
+   "datos": {
+    "Municipio": "Coruña (A)",
+    "Ponente": "JOSE FERNANDO LOUSADA AROCHENA",
+    "Nº Recurso": "3168/2017"
+   },
+   "resumen": "Extinción del contrato de trabajo por ineptitud sobrevenida. Conductor de camión declarado apto con restricciones. Obligación empresarial de adaptación del puesto. Improcedencia: indemnización: acorde a la modalidad contractual.",
+   "info": []
+  },
+  {
+   "ref": "8201140",
+   "db": "AN",
+   "fecha": "20171006",
+   "titulo": "STSJ Madrid, a 06 de octubre de 2017 - ROJ: STSJ M 9874/2017",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/d0ce7a2d02defa89/20171109",
+   "roj": "STSJ M 9874/2017",
+   "ecli": "ECLI:ES:TSJM:2017:9874",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "861/2017",
+    "Municipio": "Madrid",
+    "Ponente": "IGNACIO MORENO GONZALEZ-ALLER",
+    "Nº Recurso": "631/2017"
+   },
+   "resumen": "artículo 15.1.d) LPRL , la adaptación del trabajo a la persona, en particular en lo que respecta a la concepción de los puestos de trabajo, así como a la elección de los equipos y los métodos de trabajo y de producción, con miras, en particular, a atenuar el trabajo monótono y repetitivo y a reducir los efectos del mismo en la salud. Pero en el caso presente existen dos informes, uno de un especialista en medicina del trabajo, y otro emitido por la Sociedad de Prevención Fremap, que acreditan el actor tiene aptitud para desempeñar su puesto de trabajo de envasador en el centro de San Sebastián de los Reyes, al que se le trasladó como consecuencia del expediente de regulación de empleo aprobado por la Dirección General de Trabajo el 16-5- 11 y no acogerse a las dos otras medidas alternativas de suspensión temporal por dos años o extinción indemnizada del contrato. Cierto es",
+   "info": []
+  },
+  {
+   "ref": "7862117",
+   "db": "AN",
+   "fecha": "20160721",
+   "titulo": "STSJ Comunidad Valenciana, a 21 de julio de 2016 - ROJ: STSJ CV 3950/2016",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/852856085d8172ab/20161110",
+   "roj": "STSJ CV 3950/2016",
+   "ecli": "ECLI:ES:TSJCV:2016:3950",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1652/2016",
+    "Municipio": "Valencia",
+    "Ponente": "FRANCISCO JAVIER LLUCH CORELL",
+    "Nº Recurso": "3082/2015"
+   },
+   "resumen": "Incapacidad permanente: requisitos. Incompatibilidad con ambiente: sensibilidad a sustancias o agentes. Asbesto.",
+   "info": []
+  },
+  {
+   "ref": "7602951",
+   "db": "AN",
+   "fecha": "20160122",
+   "titulo": "STSJ Murcia, a 22 de enero de 2016 - ROJ: STSJ MU 65/2016",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/39caaf0d77bbdaa2/20160219",
+   "roj": "STSJ MU 65/2016",
+   "ecli": "ECLI:ES:TSJMU:2016:65",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "24/2016",
+    "Municipio": "Murcia",
+    "Ponente": "JOSE MARIA PEREZ-CRESPO PAYA",
+    "Nº Recurso": "13/2014"
+   },
+   "resumen": "Resolución por la que se deniega la adaptación del puesto de trabajo solicitada por minusvalía de la recurrente, médico del centro penitenciario.",
+   "info": []
+  },
+  {
+   "ref": "7159300",
+   "db": "AN",
+   "fecha": "20140708",
+   "titulo": "STSJ Cantabria, a 08 de julio de 2014 - ROJ: STSJ CANT 699/2014",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/e194ce9726f6eacc/20140911",
+   "roj": "STSJ CANT 699/2014",
+   "ecli": "ECLI:ES:TSJCANT:2014:699",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "285/2014",
+    "Municipio": "Santander",
+    "Ponente": "CLARA PENIN ALEGRE",
+    "Nº Recurso": "57/2014"
+   },
+   "resumen": "Pretensión de un policía local de que se le permita sustituir el sistema de porte reglamentario de dotación (cinturón) por otro que permita dicho porte sin causar los padecimientos físicos que sufre.",
+   "info": []
+  },
+  {
+   "ref": "7104755",
+   "db": "AN",
+   "fecha": "20140305",
+   "titulo": "STSJ Andalucía, a 05 de marzo de 2014 - ROJ: STSJ AND 3025/2014",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/d54393b0fb2017a1/20140624",
+   "roj": "STSJ AND 3025/2014",
+   "ecli": "ECLI:ES:TSJAND:2014:3025",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "441/2014",
+    "Municipio": "Granada",
+    "Ponente": "JORGE LUIS FERRER GONZALEZ",
+    "Nº Recurso": "66/2014"
+   },
+   "resumen": "basa sin citar los preceptivos folios, lo que sería suficiente motivo para su rechazo, en el informe de la Inspección de Trabajo, y se dice que es fundamental al complementar necesariamente lo objetivado por la Juzgadora. Dicho informe y denuncia, que obra a los folios 158 a 163 fue emitido con motivo de la adaptación del puesto de trabajo al trabajador, tras el accidente laboral sufrido, no es relevante, dado que su contenido no va referido a la categoría profesional del actor al tiempo del accidente, y por ende, a las limitaciones derivadas para su profesión a dicha fecha, sino a las ulteriores modificaciones con motivo de la aplicación de la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales, adaptando el trabajo a la persona, y no al revés, según se desprende del artículo 15.1.d) y 25 de dicha Ley. En todo caso, de dicho informe no se desprende lo que",
+   "info": []
+  },
+  {
+   "ref": "6931281",
+   "db": "AN",
+   "fecha": "20131204",
+   "titulo": "STSJ Castilla-La Mancha, a 04 de diciembre de 2013 - ROJ: STSJ CLM 3531/2013",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/771e19b4e8314444/20140117",
+   "roj": "STSJ CLM 3531/2013",
+   "ecli": "ECLI:ES:TSJCLM:2013:3531",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "10300/2013",
+    "Municipio": "Albacete",
+    "Ponente": "MIGUEL ANGEL PEREZ YUSTE",
+    "Nº Recurso": "308/2012"
+   },
+   "resumen": "Recurso de apelación contra sentencia que declara la nulidad de la resolución impugnada, reconociendo el derecho de la actora a la adaptación solicitada respecto de la exención del turno de noche.",
+   "info": []
+  },
+  {
+   "ref": "6468993",
+   "db": "AN",
+   "fecha": "20120713",
+   "titulo": "STSJ Aragón, a 13 de julio de 2012 - ROJ: STSJ AR 945/2012",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/4280ca9c9fd82933/20120820",
+   "roj": "STSJ AR 945/2012",
+   "ecli": "ECLI:ES:TSJAR:2012:945",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "435/2012",
+    "Municipio": "Zaragoza",
+    "Ponente": "CARLOS BERMUDEZ RODRIGUEZ",
+    "Nº Recurso": "421/2012"
+   },
+   "resumen": "Adaptación de puesto de trabajo para trabajadora de la Administración, para adecuarlo a sus limitaciones físicas y psíquicas, conforme a lo informado por el Servicio de prevención. Congruencia de la sentencia.",
+   "info": []
+  },
+  {
+   "ref": "6416749",
+   "db": "AN",
+   "fecha": "20120420",
+   "titulo": "STSJ Cataluña, a 20 de abril de 2012 - ROJ: STSJ CAT 4279/2012",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/32aedc13cf990d70/20120626",
+   "roj": "STSJ CAT 4279/2012",
+   "ecli": "ECLI:ES:TSJCAT:2012:4279",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2994/2012",
+    "Municipio": "Barcelona",
+    "Ponente": "MARIA MACARENA MARTINEZ MIRANDA",
+    "Nº Recurso": "2987/2011"
+   },
+   "resumen": "Responsabilidad empresarial por daños derivados de accidente de trabajo. Protección de la salud. Adaptación del puesto de trabajo. Negativa a someterse a reconocimiento médico. Indemnización. Variación sustancial. Cuantificación, criterios. Intereses.",
+   "info": []
+  },
+  {
+   "ref": "6417808",
+   "db": "AN",
+   "fecha": "20120216",
+   "titulo": "STSJ Comunidad Valenciana, a 16 de febrero de 2012 - ROJ: STSJ CV 1044/2012",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/449091bef6d14285/20120626",
+   "roj": "STSJ CV 1044/2012",
+   "ecli": "ECLI:ES:TSJCV:2012:1044",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "496/2012",
+    "Municipio": "Valencia",
+    "Ponente": "INMACULADA CONCEPCION LINARES BOSCH",
+    "Nº Recurso": "2228/2011"
+   },
+   "resumen": "o incapacidades de los trabajadores/as en relación a su puesto de trabajo, de manera temporal o definitiva, sin que medie declaración de Incapacidad Permanente Total o Parcial para la profesión habitual por parte de la Seguridad Social, que se reflejan en la cláusula 43 del XI Convenio Colectivo Interprovincial de FGV. La actuación preferente en estos casos será la de adaptación del puesto, tal y como se contempla en la citada cláusula convencional y en el artículo 15.1.d) de la Ley de Prevención de Riesgos Laborales . En caso de no ser posible la adaptación, se aplicará la movilidad funcional y la consecuente reubicación de trabajador/a afectado. 1.- PROCEDIMIENTO DE ADAPTACIÓN Este procedimiento se inicia en todo caso por el Servicio Médico de FGV mediante informe de aptitud con restricciones, cuando conozca una incompatibilidad de las condiciones psicofísicas de",
+   "info": []
+  }
+ ],
+ "extra": {
+  "total_web": "27 resultados paginas: 3"
+ }
+}

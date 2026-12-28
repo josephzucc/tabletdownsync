@@ -1,0 +1,81 @@
+{
+  "format": "aichat-multi-v1",
+  "id": "90653f8fdf154c1783da427984043549",
+  "execution": "sequential-foreground",
+  "question_mode": "per-provider",
+  "providers": [
+    {
+      "provider": "lumo",
+      "state": "done",
+      "question_file": "lumo.txt",
+      "prompt_sha256": "24c81dc2032a060e1f2a9e77e3700a37d879d4d99649c07941254197ba0de3db",
+      "job_id": "aa72cc67bd5949578279832d56b96b1d",
+      "return_code": 2,
+      "chat_id": "b3d0269e-1a70-4b88-bb3c-49b1683f8478",
+      "report": "2026-12-19-16-12-27lumo-answer-aa72cc67bd5949578279832d56b96b1d.json",
+      "evidence": "ui-stop-to-idle",
+      "attachments": [],
+      "content_warning": true,
+      "complete": false
+    },
+    {
+      "provider": "chatgpt",
+      "state": "done",
+      "question_file": "chatgpt.txt",
+      "prompt_sha256": "2812955837ca0879b9ca7679a820826db6e3a11c540f304e366d01219d14f896",
+      "job_id": "9726240a54c54b5f8f2d27ff86c9fd5d",
+      "return_code": 2,
+      "chat_id": "6b269ee5-17fc-83eb-b8fc-10f34e6f8b68",
+      "report": "2026-12-19-16-12-53chatgpt-answer-9726240a54c54b5f8f2d27ff86c9fd5d.json",
+      "evidence": "dom-terminal",
+      "attachments": [],
+      "content_warning": true,
+      "complete": false
+    },
+    {
+      "provider": "gemini",
+      "state": "done",
+      "question_file": "gemini.txt",
+      "prompt_sha256": "57affbf5253b0965a2e9f5f731c2bea217e8563ffdb127547fb38c5db64afc87",
+      "job_id": "6c60005173304aa5a9d4b6815673cbc4",
+      "return_code": 2,
+      "chat_id": "23fffda76d3a8609",
+      "report": "2026-12-19-16-13-26gemini-answer-6c60005173304aa5a9d4b6815673cbc4.json",
+      "evidence": "dom-terminal",
+      "attachments": [],
+      "content_warning": true,
+      "complete": false
+    },
+    {
+      "provider": "claude",
+      "state": "done",
+      "question_file": "claude.txt",
+      "prompt_sha256": "abc612d3631c3b37884eb023d9c4f768d785d82f0a897ebdbe27a85037da2a9f",
+      "job_id": "0468f06d601f48a2aab7034837bb5813",
+      "return_code": 2,
+      "chat_id": "4b5d68cb-3ce1-3a26-b88a-8855f899d46e",
+      "report": "2026-12-19-16-13-43claude-answer-0468f06d601f48a2aab7034837bb5813.json",
+      "evidence": "dom-terminal",
+      "attachments": [],
+      "content_warning": true,
+      "complete": false
+    },
+    {
+      "provider": "kimi",
+      "state": "done",
+      "question_file": "kimi.txt",
+      "prompt_sha256": "c6ceb7b70ba5e5bda0512993625714f8bd8ddca2ce7095c91e3b37a60191490d",
+      "job_id": "5cf6046fcda844d0b4cb4964ce81218d",
+      "return_code": 2,
+      "chat_id": "1a28eddd-5c92-8120-8000-0975b1b7b2ab",
+      "report": "2026-12-19-16-14-06kimi-answer-5cf6046fcda844d0b4cb4964ce81218d.json",
+      "evidence": "api-terminal",
+      "attachments": [],
+      "content_warning": true,
+      "complete": false
+    }
+  ],
+  "answer_file": "2026-12-19-16-12-08respuesta-multi-90653f8fdf15.md",
+  "sha256": "53a67e34d2e6a7f1faaaa0b5c6f20a47d8356d5842436ad34e3ec326eb25d89b",
+  "interrupted": false
+}

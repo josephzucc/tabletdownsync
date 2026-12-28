@@ -1,0 +1,26 @@
+{
+  "format": "aichat-provider-test-v1",
+  "id": "ad397e1e03514e11bbda31856d861812",
+  "execution": "sequential-foreground-by-phase",
+  "providers": [
+    {
+      "provider": "kimi",
+      "steps": [
+        {
+          "job_id": "b0d8fc5cb19c49d5b379cde035fd69a2",
+          "state": "done",
+          "return_code": 2,
+          "chat_id": "1a28e47d-6ab2-8de9-8000-0975666209f0",
+          "capture": "api",
+          "completion": "api-terminal",
+          "answer_sha256_ok": true,
+          "report": "2026-12-19-13-30-34kimi-answer-b0d8fc5cb19c49d5b379cde035fd69a2.json",
+          "step": "file",
+          "expected_filename": "aichat_kimi_ad397e1e.txt",
+          "expected_text": "AICHAT_KIMI_AD397E1E_FILE",
+          "passed": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "format": "aichat-job-v1",
+  "id": "273b7e6592f94bdaa34d6c98c699bc85",
+  "provider": "chatgpt",
+  "state": "done",
+  "stage": "saved",
+  "started_at": "2026-12-19T13:12:41.163431+00:00",
+  "chat_id": "6b268223-0a20-83eb-977c-7b2c6ba6f765",
+  "expected_chat_id": "6b268223-0a20-83eb-977c-7b2c6ba6f765",
+  "test_run_id": "e3583f91443540fda328240bcec6b2c4",
+  "step": "file",
+  "submission_may_have_occurred": true,
+  "report": "2026-12-19-14-13-09chatgpt-answer-273b7e6592f94bdaa34d6c98c699bc85.json",
+  "tab_close": "kept",
+  "updated_at": "2026-12-19T13:13:09.768431+00:00",
+  "transitions": [
+    {
+      "at": "2026-12-19T13:12:41.163457+00:00",
+      "state": "waiting",
+      "stage": "awaiting-browser"
+    },
+    {
+      "at": "2026-12-19T13:12:42.099422+00:00",
+      "state": "claimed",
+      "stage": "editor"
+    },
+    {
+      "at": "2026-12-19T13:12:42.576254+00:00",
+      "state": "claimed",
+      "stage": "baseline"
+    },
+    {
+      "at": "2026-12-19T13:12:42.828819+00:00",
+      "state": "armed",
+      "stage": "awaiting-chat"
+    },
+    {
+      "at": "2026-12-19T13:12:43.550944+00:00",
+      "state": "armed",
+      "stage": "draft-ready"
+    },
+    {
+      "at": "2026-12-19T13:12:45.698537+00:00",
+      "state": "armed",
+      "stage": "generating"
+    },
+    {
+      "at": "2026-12-19T13:13:03.595933+00:00",
+      "state": "armed",
+      "stage": "manual-confirmation"
+    },
+    {
+      "at": "2026-12-19T13:13:09.598573+00:00",
+      "state": "armed",
+      "stage": "saving-attachments"
+    },
+    {
+      "at": "2026-12-19T13:13:09.768431+00:00",
+      "state": "done",
+      "stage": "saved"
+    }
+  ]
+}

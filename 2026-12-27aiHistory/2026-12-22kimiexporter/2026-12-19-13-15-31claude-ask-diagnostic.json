@@ -1,0 +1,48 @@
+{
+  "format": "aichat-ask-diagnostic-v1",
+  "version": "1.1.23",
+  "trace": [
+    {
+      "state": "waiting",
+      "stage": "awaiting-browser"
+    },
+    {
+      "state": "claimed",
+      "stage": "editor"
+    },
+    {
+      "state": "armed",
+      "stage": "awaiting-chat"
+    },
+    {
+      "state": "armed",
+      "stage": "reading-answer"
+    },
+    {
+      "state": "done",
+      "stage": "saved"
+    }
+  ],
+  "submission_may_have_occurred": true,
+  "completion_evidence": "user-confirmed",
+  "provider": "claude",
+  "structure": {
+    "editor_matches": 1,
+    "send_matches": 0,
+    "user_matches": 1,
+    "answer_matches": 0,
+    "stop_matches": 0,
+    "download_anchors": 0,
+    "route_chat_id": 1,
+    "editable_candidates": 1,
+    "assistant_testid_candidates": 1,
+    "user_testid_candidates": 4
+  },
+  "attachment_states": {
+    "downloaded": 0,
+    "unsupported_url": 0,
+    "download_failed": 0,
+    "not_requested": 0,
+    "unavailable": 0
+  }
+}

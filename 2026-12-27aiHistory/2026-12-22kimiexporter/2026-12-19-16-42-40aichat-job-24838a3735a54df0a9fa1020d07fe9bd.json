@@ -1,0 +1,54 @@
+{
+  "format": "aichat-job-v1",
+  "id": "24838a3735a54df0a9fa1020d07fe9bd",
+  "provider": "claude",
+  "state": "cancelled",
+  "stage": "generating",
+  "started_at": "2026-12-19T15:42:40.317414+00:00",
+  "chat_id": null,
+  "expected_chat_id": null,
+  "test_run_id": "076c825badf24d05939aeb97fee8f0cc",
+  "step": "ask",
+  "submission_may_have_occurred": true,
+  "report": null,
+  "tab_close": "kept",
+  "failure_code": null,
+  "updated_at": "2026-12-19T16:01:01.808671+00:00",
+  "transitions": [
+    {
+      "at": "2026-12-19T15:42:40.317467+00:00",
+      "state": "waiting",
+      "stage": "awaiting-browser"
+    },
+    {
+      "at": "2026-12-19T15:42:41.395822+00:00",
+      "state": "claimed",
+      "stage": "editor"
+    },
+    {
+      "at": "2026-12-19T15:42:43.612020+00:00",
+      "state": "claimed",
+      "stage": "baseline"
+    },
+    {
+      "at": "2026-12-19T15:42:43.833848+00:00",
+      "state": "armed",
+      "stage": "awaiting-chat"
+    },
+    {
+      "at": "2026-12-19T15:42:44.414701+00:00",
+      "state": "armed",
+      "stage": "draft-ready"
+    },
+    {
+      "at": "2026-12-19T15:42:47.216764+00:00",
+      "state": "armed",
+      "stage": "generating"
+    },
+    {
+      "at": "2026-12-19T16:01:01.808671+00:00",
+      "state": "cancelled",
+      "stage": "generating"
+    }
+  ]
+}

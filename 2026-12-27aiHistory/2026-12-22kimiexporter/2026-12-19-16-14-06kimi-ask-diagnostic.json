@@ -1,0 +1,58 @@
+{
+  "format": "aichat-ask-diagnostic-v1",
+  "version": "1.1.27",
+  "trace": [
+    {
+      "state": "waiting",
+      "stage": "awaiting-browser"
+    },
+    {
+      "state": "claimed",
+      "stage": "editor"
+    },
+    {
+      "state": "claimed",
+      "stage": "draft-ready"
+    },
+    {
+      "state": "armed",
+      "stage": "awaiting-chat"
+    },
+    {
+      "state": "armed",
+      "stage": "awaiting-completion-proof"
+    },
+    {
+      "state": "done",
+      "stage": "saved"
+    }
+  ],
+  "job_id": "5cf6046fcda844d0b4cb4964ce81218d",
+  "failure_code": null,
+  "state": "done",
+  "stage": "saved",
+  "chat_id": "1a28eddd-5c92-8120-8000-0975b1b7b2ab",
+  "test_run_id": "90653f8fdf154c1783da427984043549",
+  "step": "ask",
+  "submission_may_have_occurred": true,
+  "completion_evidence": "api-terminal",
+  "provider": "kimi",
+  "structure": {
+    "editor_matches": 1,
+    "composer_candidates": 1,
+    "placeholder_matches": 0,
+    "multiStage": 1,
+    "stage": 1,
+    "think": 1,
+    "text": 1,
+    "sandbox_refs": 0,
+    "download_anchors": 0
+  },
+  "attachment_states": {
+    "downloaded": 0,
+    "unsupported_url": 0,
+    "download_failed": 0,
+    "not_requested": 0,
+    "unavailable": 0
+  }
+}

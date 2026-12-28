@@ -1,0 +1,42 @@
+{
+  "format": "aichat-answer-v1",
+  "id": "b0d8fc5cb19c49d5b379cde035fd69a2",
+  "provider": "kimi",
+  "chat_id": "1a28e47d-6ab2-8de9-8000-0975666209f0",
+  "message_id": "1a28e47d-6ad2-80dc-8000-0a751c3b1ea1",
+  "evidence": "api-terminal",
+  "answer_file": "2026-12-19-13-30-34respuesta-kimi-b0d8fc5cb19c.md",
+  "capture_source": "api",
+  "baseline_mode": null,
+  "continued": false,
+  "structure": {
+    "editor_matches": 1,
+    "composer_candidates": 1,
+    "placeholder_matches": 0,
+    "multiStage": 1,
+    "stage": 1,
+    "think": 2,
+    "tool": 2,
+    "text": 1,
+    "sandbox_refs": 1,
+    "missing_url": 4,
+    "download_anchors": 0,
+    "preview_cards": 1,
+    "preview_opened": 1,
+    "native_downloads": 1
+  },
+  "sha256": "0ebc70b38b4b4126b7103e1f45ad82f97de6c69cabcc1d27a532cd9c2047556e",
+  "attachments": [
+    {
+      "name": "aichat_kimi_ad397e1e.txt",
+      "status": "unsupported_url",
+      "reference_type": "sandbox",
+      "native_requested_at": 1797683434.541,
+      "preview_text_sha256": "ebc43eeb2010498dc2cf041ff6b0a0ef27cde6df16e6237feb8875326e3d80c8",
+      "preview_file": "2026-12-19-13-30-34respuesta-kimi-b0d8fc5cb19c-preview-1-aichat_kimi_ad397e1e.txt"
+    }
+  ],
+  "attachment_coverage": "recognized references only; unknown formats may be missing",
+  "content_warning": true,
+  "created_at": "2026-12-19T12:30:34.989886+00:00"
+}

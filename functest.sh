@@ -259,9 +259,9 @@ chkm () { if (( $# > 0 ));then type=${1};else type=1;fi;gn;d="${now}correos.txt"
 echon "function mailg"
 mailg () {
   local qty=10;
-  init >/dev/null;
-  base="/data/data/com.termux/files/home/storage/shared/Download/DownloadSync/";
-  correopy=$(find $ds -type f -iname "correo.py" 2>/dev/null | grep -v "MEGA" | head -n 1);
+  #init;
+  ds="/data/data/com.termux/files/home/storage/shared/Download/DownloadSync/";
+  correopy=$(find $ds -maxdepth 1 -type f -iname "correo.py" 2>/dev/null | grep -v "MEGA" | head -n 1);
   if (( $# > 0 ));then qty=${1};fi;
   clear;python3 ${mailapp} -acc gmx -last $qty -ver-lista;
  }
@@ -476,17 +476,13 @@ cact () {
   *)
     echon "Busco carpeta \"${busq}*\" en 1 nivel de $(pwd)"
     while read -r file;do
-      j=$(printf "%02d" ${i});
-      echo "${j}. ${file:2}" >>${lista};
-      i=$(( i + 1 ));
+      j=$(printf "%02d" ${i});echo "${j}. ${file:2}" >>${lista};i=$(( i + 1 ));
     done < <(find . -maxdepth 1 -type d -iname "${busq}*" 2>/dev/null | grep -v "MEGA" | sort -r );
     cat "${lista}";
     read -p "Numero ? " nro;
     # si escribe 0 (cero) salimos
-    if (( nro != 0 ));then 
-      nro2=$( printf "%02d" ${nro} );
-      file=$(cat ${lista} | grep "^${nro2}\.");
-      file=${file:4};
+    if (( nro != 0 ));then
+      nro2=$( printf "%02d" ${nro} );file=$(cat ${lista} | grep "^${nro2}\.");file=${file:4};
       # Agrego a historico
       gn;echo "${now};${busq};${file}" >>${cacthist};
       echo "${now}:cd $file" >>${logcambios};
@@ -497,6 +493,51 @@ cact () {
     fi;
     ;;
   esac;
+}
+
+cyes () {
+if (( $# > 0 ));then
+  getYes ${1};fecha=$yes;echo "Elijo el dia $fecha";
+else
+  getYes 1;fecha=$yes;echo "Elijo el dia de ayer $fecha";
+fi;
+cant=$( find . -maxdepth 1 -type d -iname "${fecha}*" 2>/dev/null | wc -l );
+if (( cant == 1 ));then
+  folder=$( find . -maxdepth 1 -type d -iname "${fecha}*" 2>/dev/null | head -n 1 );
+  cd "$folder";
+else
+  echo "Listo las carpetas y permito elejir";i=1;d=$(mktemp);
+  while read -r folder;do
+    j=$(printf "%02d" ${i});echo "${j}. ${folder:2}" >>${d};i=$(( i + 1 ));
+  done < <(find . -maxdepth 1 -type d -iname "${fecha}*" 2>/dev/null);
+  cat "$d";
+  read -p "Numero ? " nro;
+  if (( nro != 0 ));then
+    nro2=$( printf "%02d" ${nro} );folder=$(cat ${d} | grep "^${nro2}\.");folder=${folder:4};
+    cd -- "$folder";
+  else echo "Saliendo sin eleccion...";
+  fi
+fi;
+}
+
+cyes2 ()
+{
+if (( $# > 0 ));then
+  busq="${1}";
+  i=0;
+  fecha=$(date -d -${i}days +"%Y-%m-%d");
+  echo -n "Busco carpeta ${fecha}*${busq} ...";
+  while (( $(find . -maxdepth 1 -type d -iname "${fecha}*${busq}*" 2>/dev/null | wc -l ) == 0 ));do
+    echo "No encontrado";
+    i=$((i+1));
+    fecha=$(date -d -${i}days +"%Y-%m-%d");
+    echo -n "Busco carpeta ${fecha}*${busq} ...";
+  done
+  folder=$(find . -maxdepth 1 -type d -iname "${fecha}*${busq}*" -printf "%f\n" 2>/dev/null);
+  echo "Encontrado $folder en \$d";
+  d=${folder};
+else echo "No existe carpeta elejida";
+fi;
 }
 
 readflags () {

@@ -1,0 +1,55 @@
+{
+  "format": "aichat-answer-v1",
+  "id": "8ac8b7c0002142df8b664062e2f8d568",
+  "provider": "claude",
+  "chat_id": "6986c5e2-ec1e-3adf-8cec-1d6a1d169e71",
+  "message_id": "local-8ac8b7c0002142df8b664062e2f8d568-assistant",
+  "evidence": "dom-terminal",
+  "answer_file": "2026-12-19-19-40-41respuesta-claude-8ac8b7c00021.md",
+  "capture_source": "dom",
+  "prompt_attribution": "observed-user",
+  "expected_files": [
+    "aichat_claude_2026-12-19-19-20-33.md"
+  ],
+  "baseline_mode": null,
+  "continued": false,
+  "structure": {
+    "editor_matches": 1,
+    "send_matches": 0,
+    "user_matches": 1,
+    "answer_matches": 1,
+    "stop_matches": 0,
+    "download_anchors": 0,
+    "lumo_generation_seen": 0,
+    "artifact_cards": 1,
+    "route_chat_id": 1,
+    "draft_chars": 314,
+    "prompt_chars": 312,
+    "draft_verified": 1,
+    "user_echo_verified": 1,
+    "terminal_matches": 1,
+    "editable_candidates": 1,
+    "assistant_testid_candidates": 1,
+    "user_testid_candidates": 4
+  },
+  "sha256": "883cb9d8cb7bd86c697d80a9564417aa89a7e230242d13fb966e513ab1cfd945",
+  "prompt_sha256": "5f01bf0cffd75c21717b53d085082a18f3b0f648355222b264e91fddfb21cd6d",
+  "attachments": [
+    {
+      "name": "aichat_claude_2026-12-19-19-20-33.md",
+      "status": "downloaded",
+      "reference_type": "expected",
+      "source": "browser-download-expected-name",
+      "local_file": "2026-12-19-19-43-06claude-8ac8b7c0002142df8b664062e2f8d568-aichat_claude_2026-12-19-19-20-33.md",
+      "bytes": 38,
+      "sha256": "9e9494e7dca35bc4a87b4ed33d14fb7940abf047fedbc59ae3c1949bc833aa65",
+      "downloaded_name": "aichat_claude_2026-12-19-19-20-33.md",
+      "recovered_at": "2026-12-19T18:43:06.315323+00:00"
+    }
+  ],
+  "attachment_coverage": "recognized references only; unknown formats may be missing",
+  "content_warning": false,
+  "step": "ask",
+  "test_run_id": "31f631104af04a09bb9a1575381da70d",
+  "created_at": "2026-12-19T18:40:41.966295+00:00"
+}

@@ -1,0 +1,99 @@
+{
+  "manifest_version": 2,
+  "name": "aichat",
+  "version": "1.1.31",
+  "description": "Local Termux bridge: Kimi history, read-only browser-visible histories, and questions for five AI providers.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "buscarai-connector@local.jose",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": [
+          "personalCommunications",
+          "websiteContent",
+          "authenticationInfo"
+        ]
+      }
+    },
+    "gecko_android": {
+      "strict_min_version": "142.0"
+    }
+  },
+  "permissions": [
+    "storage",
+    "https://www.kimi.com/*",
+    "https://kimi.com/*",
+    "http://127.0.0.1/*",
+    "https://kimi.ai/*",
+    "https://www.kimi.ai/*",
+    "https://gemini.google.com/*",
+    "https://lumo.proton.me/*",
+    "https://chatgpt.com/*",
+    "https://claude.ai/*"
+  ],
+  "background": {
+    "scripts": [
+      "background.js"
+    ],
+    "persistent": false
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.kimi.com/*",
+        "https://kimi.com/*",
+        "https://kimi.ai/*",
+        "https://www.kimi.ai/*"
+      ],
+      "js": [
+        "adapters/kimi.js",
+        "content.js",
+        "command.js",
+        "ask.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "http://127.0.0.1/pair"
+      ],
+      "js": [
+        "pair.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": false
+    },
+    {
+      "matches": [
+        "http://127.0.0.1/ask-launch"
+      ],
+      "js": [
+        "launch.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": false
+    },
+    {
+      "matches": [
+        "https://gemini.google.com/*",
+        "https://lumo.proton.me/*",
+        "https://chatgpt.com/*",
+        "https://claude.ai/*"
+      ],
+      "js": [
+        "webask.js",
+        "webhistory.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ],
+  "browser_action": {
+    "default_title": "aichat settings",
+    "default_popup": "options.html"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  }
+}

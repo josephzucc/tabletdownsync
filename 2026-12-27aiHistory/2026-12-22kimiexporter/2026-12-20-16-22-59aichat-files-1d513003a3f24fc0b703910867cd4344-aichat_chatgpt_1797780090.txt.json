@@ -1,0 +1,15 @@
+{
+  "format": "aichat-native-file-v1",
+  "id": "1d513003a3f24fc0b703910867cd4344",
+  "provider": "chatgpt",
+  "attachment": {
+    "name": "aichat_chatgpt_1797780090.txt",
+    "status": "downloaded",
+    "source": "browser-download-expected-name",
+    "local_file": "2026-12-20-16-22-59chatgpt-1d513003a3f24fc0b703910867cd4344-aichat_chatgpt_1797780090.txt",
+    "bytes": 22,
+    "sha256": "d07969d360e750518ff5f28f539f0f44afa387e68809bbb71e0ded8a7174c77a",
+    "downloaded_name": "aichat_chatgpt_1797780090.txt",
+    "recovered_at": "2026-12-20T15:22:59.639036+00:00"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "format": "aichat-integrity-v1",
+  "chat_id": "19fffdf8-bfa2-8c5f-8000-0975d337fb2e",
+  "title": "Pueblos Ávila: Alquiler",
+  "captured_at": "2026-12-22T17:03:06.030935+00:00",
+  "integrity": {
+    "api_messages": 11,
+    "normalized_messages": 10,
+    "excluded_messages": 1,
+    "pagination_ended": true,
+    "pagination_end_reason": "no-next-token",
+    "pagination_pages": 1
+  },
+  "raw_snapshot": "2026-12-22-18-03-05kimi-raw-c1f91cb260518104-5b1630a942729e11.json",
+  "attachments": [],
+  "warnings": [
+    "Alternative message branches detected; ordering/branch coverage uncertain",
+    "Additional block interpretation uncertain; preserved in raw snapshot: multiStage",
+    "Additional block interpretation uncertain; preserved in raw snapshot: stage",
+    "Additional block interpretation uncertain; preserved in raw snapshot: tool",
+    "Unexported non-text block: parentId,messageId,exception"
+  ],
+  "export_complete": false
+}

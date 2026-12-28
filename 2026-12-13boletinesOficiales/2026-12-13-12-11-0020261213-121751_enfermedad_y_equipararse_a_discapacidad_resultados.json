@@ -1,0 +1,3612 @@
+{
+ "consulta": {
+  "descripcion": "busqueda: \"enfermedad\" Y \"equipararse a discapacidad\"",
+  "filtros": {
+   "texto": "\"enfermedad\" Y \"equipararse a discapacidad\""
+  },
+  "fecha": "13/12/2026 12:17",
+  "aplicados_en_web": {}
+ },
+ "resultados": [
+  {
+   "ref": "11944052",
+   "db": "AN",
+   "fecha": "20261103",
+   "titulo": "STSJ Murcia, a 03 de noviembre de 2026 - ROJ: STSJ MU 2018/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/3c1573839ecaaad9a0a8778d75e36f0d/20261130",
+   "roj": "STSJ MU 2018/2026",
+   "ecli": "ECLI:ES:TSJMU:2026:2018",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "910/2026",
+    "Municipio": "Murcia",
+    "Ponente": "MARIA DOLORES NOGUEROLES PEÑA",
+    "Nº Recurso": "688/2026"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11867452",
+   "db": "AN",
+   "fecha": "20260922",
+   "titulo": "STSJ País Vasco, a 22 de septiembre de 2026 - ROJ: STSJ PV 2961/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/3d5cf75b1d3a4c01a0a8778d75e36f0d/20260929",
+   "roj": "STSJ PV 2961/2026",
+   "ecli": "ECLI:ES:TSJPV:2026:2961",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2015/2026",
+    "Municipio": "Bilbao",
+    "Ponente": "MAITE ALEJANDRO ARANZAMENDI",
+    "Nº Recurso": "1022/2026"
+   },
+   "resumen": "Despido disciplinario no improcedente sino nulo por discriminación por razón de enfermedad y garantía de indemnidad. Trabajo durante incapacidad temporal profesional y compatibilidad (lesión en ojo). Revisión hechos. Indemnización daños morales (10.000€)",
+   "info": []
+  },
+  {
+   "ref": "11918532",
+   "db": "AN",
+   "fecha": "20260917",
+   "titulo": "STSJ Canarias, a 17 de septiembre de 2026 - ROJ: STSJ ICAN 3601/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/7ca814d4251706eba0a8778d75e36f0d/20261109",
+   "roj": "STSJ ICAN 3601/2026",
+   "ecli": "ECLI:ES:TSJICAN:2026:3601",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1200/2026",
+    "Municipio": "Palmas de Gran Canaria (Las)",
+    "Ponente": "MARIA ROSARIO ARELLANO MARTINEZ",
+    "Nº Recurso": "646/2026"
+   },
+   "resumen": "de 11 julio 2006, Chacón Navas, C-13/05, anterior a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta sentencia, el TJUE utilizará",
+   "info": []
+  },
+  {
+   "ref": "11817836",
+   "db": "AN",
+   "fecha": "20260720",
+   "titulo": "STSJ Murcia, a 20 de julio de 2026 - ROJ: STSJ MU 1427/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/6f59c4a19ab45553a0a8778d75e36f0d/20260810",
+   "roj": "STSJ MU 1427/2026",
+   "ecli": "ECLI:ES:TSJMU:2026:1427",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "692/2026",
+    "Municipio": "Murcia",
+    "Ponente": "MARIA DOLORES NOGUEROLES PEÑA",
+    "Nº Recurso": "331/2026"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11839692",
+   "db": "AN",
+   "fecha": "20260716",
+   "titulo": "STSJ Andalucía, a 16 de julio de 2026 - ROJ: STSJ AND 11535/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/8d8d68ab1e9f138ea0a8778d75e36f0d/20260904",
+   "roj": "STSJ AND 11535/2026",
+   "ecli": "ECLI:ES:TSJAND:2026:11535",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2313/2026",
+    "Municipio": "Sevilla",
+    "Ponente": "AURORA BARRERO RODRIGUEZ",
+    "Nº Recurso": "2442/2024"
+   },
+   "resumen": "puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta sentencia, el TJUE utilizará ya siempre el concepto de discapacidad que surge de la Convención. Así lo ha hecho en las STJUE de 18 marzo 2014, Z, C-363/12 ; 18 diciembre 2014, FOA, C-354/13; 1 diciembre 2016 , Daouidi,",
+   "info": []
+  },
+  {
+   "ref": "11884969",
+   "db": "AN",
+   "fecha": "20260709",
+   "titulo": "STIS Guadalajara, a 09 de julio de 2026 - ROJ: STIS 2751/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/254ba7f37449eb61a0a8778d75e36f0d/20261014",
+   "roj": "STIS 2751/2026",
+   "ecli": "ECLI:ES:TIS:2026:2751",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "279/2026",
+    "Municipio": "Guadalajara",
+    "Ponente": "ARACELI CRESPO PASCUAL",
+    "Nº Recurso": "349/2026"
+   },
+   "resumen": "TUTELA DCHOS.FUND",
+   "info": []
+  },
+  {
+   "ref": "11819706",
+   "db": "AN",
+   "fecha": "20260626",
+   "titulo": "STIS Cantabria, a 26 de junio de 2026 - ROJ: STIS 1996/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/a66352fb6021ea14a0a8778d75e36f0d/20260812",
+   "roj": "STIS 1996/2026",
+   "ecli": "ECLI:ES:TIS:2026:1996",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "219/2026",
+    "Municipio": "Santander",
+    "Ponente": "LORENA LAGÜERA ESTEBANEZ",
+    "Nº Recurso": "888/2025"
+   },
+   "resumen": "dispone lo siguiente: \"las personas con discapacidad incluyen a aquellas que tengan deficiencias físicas, mentales, intelectuales o sensoriales a largo plazo que, al interactuar con diversas barreras, puedan impedir su participación plena y efectiva en la sociedad, en igualdad de condiciones con las demás\". Por consiguiente, laDirectiva 2000/78, que carece de una definición de discapacidad, debe interpretarse en la medida de lo posible de conformidad con dicha Convención. Era ésta una precisión respecto de la delimitación conceptual que había examinado el Tribunal de Justicia en laSTJUE de 11 julio 2006, Chacón Navas, C-13/05 , anterior a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación,",
+   "info": []
+  },
+  {
+   "ref": "11802825",
+   "db": "AN",
+   "fecha": "20260616",
+   "titulo": "STSJ Murcia, a 16 de junio de 2026 - ROJ: STSJ MU 1243/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/4c43672f694cbbf8a0a8778d75e36f0d/20260723",
+   "roj": "STSJ MU 1243/2026",
+   "ecli": "ECLI:ES:TSJMU:2026:1243",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "580/2026",
+    "Municipio": "Murcia",
+    "Ponente": "MARIANO GASCON VALERO",
+    "Nº Recurso": "250/2026"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11787716",
+   "db": "AN",
+   "fecha": "20260615",
+   "titulo": "STSJ Castilla y León, a 15 de junio de 2026 - ROJ: STSJ CL 2338/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/f3426eb155aca277a0a8778d75e36f0d/20260710",
+   "roj": "STSJ CL 2338/2026",
+   "ecli": "ECLI:ES:TSJCL:2026:2338",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "367/2026",
+    "Municipio": "Burgos",
+    "Ponente": "CARLOS JOSE COSME MARTINEZ TORAL",
+    "Nº Recurso": "255/2026"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11788422",
+   "db": "AN",
+   "fecha": "20260611",
+   "titulo": "STSJ Murcia, a 11 de junio de 2026 - ROJ: STSJ MU 1076/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/8f323a8caf07a5b6a0a8778d75e36f0d/20260710",
+   "roj": "STSJ MU 1076/2026",
+   "ecli": "ECLI:ES:TSJMU:2026:1076",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "515/2026",
+    "Municipio": "Murcia",
+    "Ponente": "MARIANO GASCON VALERO",
+    "Nº Recurso": "214/2026"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11796183",
+   "db": "AN",
+   "fecha": "20260609",
+   "titulo": "STSJ Castilla y León, a 09 de junio de 2026 - ROJ: STSJ CL 2557/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/31ebbc68bb506ae1a0a8778d75e36f0d/20260717",
+   "roj": "STSJ CL 2557/2026",
+   "ecli": "ECLI:ES:TSJCL:2026:2557",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "333/2026",
+    "Municipio": "Burgos",
+    "Ponente": "CARLOS JOSE COSME MARTINEZ TORAL",
+    "Nº Recurso": "239/2026"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11767809",
+   "db": "AN",
+   "fecha": "20260602",
+   "titulo": "STSJ País Vasco, a 02 de junio de 2026 - ROJ: STSJ PV 1948/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/4b8f8754509e01cca0a8778d75e36f0d/20260623",
+   "roj": "STSJ PV 1948/2026",
+   "ecli": "ECLI:ES:TSJPV:2026:1948",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1330/2026",
+    "Municipio": "Bilbao",
+    "Ponente": "JOSE FELIX LAJO GONZALEZ",
+    "Nº Recurso": "1087/2026"
+   },
+   "resumen": "Despido disciplinario improcedente, no nulo por enfermedad. Revisión de hechos y grabación (no hábil). Indicios y conflicto real. No discriminación por enfermedad o discapacidad. No indemnización por daños morales.",
+   "info": []
+  },
+  {
+   "ref": "11754539",
+   "db": "AN",
+   "fecha": "20260519",
+   "titulo": "STSJ País Vasco, a 19 de mayo de 2026 - ROJ: STSJ PV 1793/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/68059d8efd8fb058a0a8778d75e36f0d/20260611",
+   "roj": "STSJ PV 1793/2026",
+   "ecli": "ECLI:ES:TSJPV:2026:1793",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1190/2026",
+    "Municipio": "Bilbao",
+    "Ponente": "JOSE FELIX LAJO GONZALEZ",
+    "Nº Recurso": "924/2026"
+   },
+   "resumen": "Despido disciplinario improcedente, no nulo por discriminación por enfermedad (integridad física) o discapacidad. Horas extraordinarias. Decisión empresarial previa a la IT. Indemnización por daños y perjuicios morales (7500€) rechazada",
+   "info": []
+  },
+  {
+   "ref": "11793034",
+   "db": "AN",
+   "fecha": "20260519",
+   "titulo": "STSJ Comunidad Valenciana, a 19 de mayo de 2026 - ROJ: STSJ CV 2555/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/1ce2ea72010d592ea0a8778d75e36f0d/20260715",
+   "roj": "STSJ CV 2555/2026",
+   "ecli": "ECLI:ES:TSJCV:2026:2555",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1477/2026",
+    "Municipio": "Valencia",
+    "Ponente": "MIGUEL ANGEL BELTRAN ALEU",
+    "Nº Recurso": "3451/2025"
+   },
+   "resumen": "Europea (UE) aprobó la Convención de Naciones Unidas sobre los derechos de las personas con discapacidad y que, desde entonces, dicha Convención forma ahora parte integrante del ordenamiento jurídico de la UE. El art. 1 de la Convención dispone los siguiente: «las personas con discapacidad incluyen a aquellas que tengan deficiencias físicas, mentales, intelectuales o sensoriales a largo plazo que, al interactuar con diversas barreras, puedan impedir su participación plena y efectiva en la sociedad, en igualdad de condiciones con las demás». Por consiguiente, la Directiva 2000/78 debe interpretarse en la medida de lo posible de conformidad con dicha Convención. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión",
+   "info": []
+  },
+  {
+   "ref": "11790151",
+   "db": "AN",
+   "fecha": "20260514",
+   "titulo": "STSJ Andalucía, a 14 de mayo de 2026 - ROJ: STSJ AND 7981/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/c4acd7db3e6ce79da0a8778d75e36f0d/20260713",
+   "roj": "STSJ AND 7981/2026",
+   "ecli": "ECLI:ES:TSJAND:2026:7981",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1416/2026",
+    "Municipio": "Sevilla",
+    "Ponente": "VICTOR MERIDA MUÑOZ",
+    "Nº Recurso": "1631/2024"
+   },
+   "resumen": "C-395/15 Daouidi). Desde el momento en que al tiempo del despido objeto de nuestra consideración no solo no consta acreditado que el trabajador se encontrara en situación de enfermedad por el solo hecho de que hubiera estado en situación de IT del 18-01-19 al 10-07-20, sino también y sobre todo porque la misma, de existir, no podía equipararse a \"discapacidad\" según la Directiva 2000/78; ninguna obligación pesaba sobre la empresa, ni siquiera acudiendo a la STC nº 51/2021 de 15 de marzo, de agotar los medios a su disposición para adoptar \"ajustes razonables\" en el puesto de trabajo del actor antes de acometer dicho despido. Tercero, el solo dato acreditado (Hecho Probado Primero) de que el trabajador tuviera reconocido un grado de discapacidad del 65% mediante Resolución del la Consejería de Igualdad y Bienestar Social desde",
+   "info": []
+  },
+  {
+   "ref": "11790152",
+   "db": "AN",
+   "fecha": "20260514",
+   "titulo": "STSJ Andalucía, a 14 de mayo de 2026 - ROJ: STSJ AND 7982/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/c1f204fd3fcc6d1aa0a8778d75e36f0d/20260713",
+   "roj": "STSJ AND 7982/2026",
+   "ecli": "ECLI:ES:TSJAND:2026:7982",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1430/2026",
+    "Municipio": "Sevilla",
+    "Ponente": "MARIA INMACULADA LIÑAN ROJO",
+    "Nº Recurso": "1580/2026"
+   },
+   "resumen": "Tutela del derecho de libertad sindical.",
+   "info": []
+  },
+  {
+   "ref": "11790089",
+   "db": "AN",
+   "fecha": "20260507",
+   "titulo": "STSJ Andalucía, a 07 de mayo de 2026 - ROJ: STSJ AND 7899/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/18a4dd902c88e892a0a8778d75e36f0d/20260713",
+   "roj": "STSJ AND 7899/2026",
+   "ecli": "ECLI:ES:TSJAND:2026:7899",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1388/2026",
+    "Municipio": "Sevilla",
+    "Ponente": "CARLOS MANCHO SANCHEZ",
+    "Nº Recurso": "1589/2024"
+   },
+   "resumen": "con discapacidad incluyen a aquellas que tengan deficiencias físicas, mentales, intelectuales o sensoriales a largo plazo que, al interactuar con diversas barreras, puedan impedir su participación plena y efectiva en la sociedad, en igualdad de condiciones con las demás\". Por consiguiente, la Directiva 2000/78, que carece de una definición de discapacidad, debe interpretarse en la medida de lo posible de conformidad con dicha Convención. Era ésta una precisión respecto de la delimitación conceptual que había examinado el Tribunal de Justicia en la STJUE de 11 julio 2006, Chacón Navas, C-13/05, anterior a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración.",
+   "info": []
+  },
+  {
+   "ref": "11752637",
+   "db": "AN",
+   "fecha": "20260505",
+   "titulo": "STSJ Murcia, a 05 de mayo de 2026 - ROJ: STSJ MU 900/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/0a2ebb648339b1f2a0a8778d75e36f0d/20260610",
+   "roj": "STSJ MU 900/2026",
+   "ecli": "ECLI:ES:TSJMU:2026:900",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "394/2026",
+    "Municipio": "Murcia",
+    "Ponente": "MARIANO GASCON VALERO",
+    "Nº Recurso": "175/2026"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11801548",
+   "db": "AN",
+   "fecha": "20260423",
+   "titulo": "STSJ Canarias, a 23 de abril de 2026 - ROJ: STSJ ICAN 965/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/84c70a4779e04cbaa0a8778d75e36f0d/20260722",
+   "roj": "STSJ ICAN 965/2026",
+   "ecli": "ECLI:ES:TSJICAN:2026:965",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "563/2026",
+    "Municipio": "Palmas de Gran Canaria (Las)",
+    "Ponente": "MARIA JESUS GARCIA HERNANDEZ",
+    "Nº Recurso": "1172/2025"
+   },
+   "resumen": "febrero de 2018, rec. 160/2016, entre otras: \"La enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración \"; \"el concepto de discapacidad comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración \". La demandante, afecta de IPT, goza de la consideración de persona con discapacidad. Constatación de situación de discapacidad Para su análisis sí adquieren",
+   "info": []
+  },
+  {
+   "ref": "11728202",
+   "db": "AN",
+   "fecha": "20260409",
+   "titulo": "STSJ Andalucía, a 09 de abril de 2026 - ROJ: STSJ AND 5389/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/181f03a5928827afa0a8778d75e36f0d/20260520",
+   "roj": "STSJ AND 5389/2026",
+   "ecli": "ECLI:ES:TSJAND:2026:5389",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1125/2026",
+    "Municipio": "Sevilla",
+    "Ponente": "CARLOS MANCHO SANCHEZ",
+    "Nº Recurso": "1348/2024"
+   },
+   "resumen": "13/05, anterior a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". El Tribunal Supremo asumió la doctrina de la STJUE \"Ring\" en la",
+   "info": []
+  },
+  {
+   "ref": "11708465",
+   "db": "AN",
+   "fecha": "20260326",
+   "titulo": "STSJ Andalucía, a 26 de marzo de 2026 - ROJ: STSJ AND 3821/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/1a7121bea52afb7ca0a8778d75e36f0d/20260505",
+   "roj": "STSJ AND 3821/2026",
+   "ecli": "ECLI:ES:TSJAND:2026:3821",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "793/2026",
+    "Municipio": "Granada",
+    "Ponente": "MARIA DE LAS NIEVES BLANCA SANCHO VILLANOVA",
+    "Nº Recurso": "1824/2025"
+   },
+   "resumen": "de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta sentencia, el TJUE utilizará ya siempre el concepto de discapacidad",
+   "info": []
+  },
+  {
+   "ref": "11708441",
+   "db": "AN",
+   "fecha": "20260326",
+   "titulo": "STSJ Andalucía, a 26 de marzo de 2026 - ROJ: STSJ AND 3797/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/5af7aa470bdba96fa0a8778d75e36f0d/20260505",
+   "roj": "STSJ AND 3797/2026",
+   "ecli": "ECLI:ES:TSJAND:2026:3797",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "809/2026",
+    "Municipio": "Granada",
+    "Ponente": "RAFAELA HORCAS BALLESTEROS",
+    "Nº Recurso": "1098/2025"
+   },
+   "resumen": "sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta sentencia, el TJUE utilizará ya siempre el concepto de discapacidad que surge de la Convención. Así lo ha hecho en las STJUE de 18 marzo 2014, Z, C-363/12; 18 diciembre 2014,",
+   "info": []
+  },
+  {
+   "ref": "11678947",
+   "db": "AN",
+   "fecha": "20260319",
+   "titulo": "STSJ Cantabria, a 19 de marzo de 2026 - ROJ: STSJ CANT 376/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/b6d1939db7846f5ea0a8778d75e36f0d/20260408",
+   "roj": "STSJ CANT 376/2026",
+   "ecli": "ECLI:ES:TSJCANT:2026:376",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "254/2026",
+    "Municipio": "Santander",
+    "Ponente": "ELENA PEREZ PEREZ",
+    "Nº Recurso": "27/2026"
+   },
+   "resumen": "de 11 julio 2006, Chacón Navas, C-13/05, anterior a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta sentencia, el",
+   "info": []
+  },
+  {
+   "ref": "11690571",
+   "db": "AN",
+   "fecha": "20260312",
+   "titulo": "STSJ Murcia, a 12 de marzo de 2026 - ROJ: STSJ MU 493/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/fdaf9b0b2d58a85aa0a8778d75e36f0d/20260417",
+   "roj": "STSJ MU 493/2026",
+   "ecli": "ECLI:ES:TSJMU:2026:493",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "226/2026",
+    "Municipio": "Murcia",
+    "Ponente": "MARIANO GASCON VALERO",
+    "Nº Recurso": "874/2025"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11673652",
+   "db": "AN",
+   "fecha": "20260226",
+   "titulo": "STSJ Andalucía, a 26 de febrero de 2026 - ROJ: STSJ AND 2973/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/43bcc733bb8addfaa0a8778d75e36f0d/20260331",
+   "roj": "STSJ AND 2973/2026",
+   "ecli": "ECLI:ES:TSJAND:2026:2973",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "640/2026",
+    "Municipio": "Sevilla",
+    "Ponente": "JOSE JOAQUIN PEREZ-BENEYTO ABAD",
+    "Nº Recurso": "793/2024"
+   },
+   "resumen": "a una concreta patología\". Estos criterios interpretativos han sido confirmados en la STJUE 11 de septiembre 2019 (C-397/18), Nobel Plastiques. La STS 22 de mayo 2020 (rec. 2684/2017) ha vuelto a abordar esta cuestión y tras sintetizar la doctrina del TJUE en este caso, y el origen de la misma esto es, la reinterpretación de la Directiva 2000/78 a la luz de la Convención de Naciones Unidas sobre personas con discapacidad) entiende que: \"la situación de IT no puede servir para llevar a considerar al trabajador como afecto de una discapacidad como factor de protección frente a la discriminación\" o, más precisamente, \"la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración\" con lo que los factores que, en esencia, precipitan",
+   "info": []
+  },
+  {
+   "ref": "11661236",
+   "db": "AN",
+   "fecha": "20260224",
+   "titulo": "STSJ Murcia, a 24 de febrero de 2026 - ROJ: STSJ MU 359/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/403e0a72c851dd11a0a8778d75e36f0d/20260320",
+   "roj": "STSJ MU 359/2026",
+   "ecli": "ECLI:ES:TSJMU:2026:359",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "197/2026",
+    "Municipio": "Murcia",
+    "Ponente": "MARIANO GASCON VALERO",
+    "Nº Recurso": "992/2025"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11659599",
+   "db": "AN",
+   "fecha": "20260224",
+   "titulo": "STSJ Murcia, a 24 de febrero de 2026 - ROJ: STSJ MU 309/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/c41aac35b3d9756ba0a8778d75e36f0d/20260318",
+   "roj": "STSJ MU 309/2026",
+   "ecli": "ECLI:ES:TSJMU:2026:309",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "196/2026",
+    "Municipio": "Murcia",
+    "Ponente": "MARIA DOLORES NOGUEROLES PEÑA",
+    "Nº Recurso": "1076/2025"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11632746",
+   "db": "AN",
+   "fecha": "20260212",
+   "titulo": "STSJ Castilla y León, a 12 de febrero de 2026 - ROJ: STSJ CL 390/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/5db89d0c7e9d4e24a0a8778d75e36f0d/20260226",
+   "roj": "STSJ CL 390/2026",
+   "ecli": "ECLI:ES:TSJCL:2026:390",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "63/2026",
+    "Municipio": "Burgos",
+    "Ponente": "CARLOS JOSE COSME MARTINEZ TORAL",
+    "Nº Recurso": "1002/2025"
+   },
+   "resumen": "Despido bajo rendimiento. Trabajador en IT despedido al día siguiente iniciar baja, empresa reconoce improcedencia. Nulidad despido por discriminación, relación con situación de enfermedad trabajador.",
+   "info": []
+  },
+  {
+   "ref": "11630172",
+   "db": "AN",
+   "fecha": "20260128",
+   "titulo": "STSJ Murcia, a 28 de enero de 2026 - ROJ: STSJ MU 104/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/b52f3f226f441ee8a0a8778d75e36f0d/20260224",
+   "roj": "STSJ MU 104/2026",
+   "ecli": "ECLI:ES:TSJMU:2026:104",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "77/2026",
+    "Municipio": "Murcia",
+    "Ponente": "JUANA VERA MARTINEZ",
+    "Nº Recurso": "939/2025"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11630145",
+   "db": "AN",
+   "fecha": "20260120",
+   "titulo": "STSJ Murcia, a 20 de enero de 2026 - ROJ: STSJ MU 77/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/ed990789c51e6ca0a0a8778d75e36f0d/20260224",
+   "roj": "STSJ MU 77/2026",
+   "ecli": "ECLI:ES:TSJMU:2026:77",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "60/2026",
+    "Municipio": "Murcia",
+    "Ponente": "MARIANO GASCON VALERO",
+    "Nº Recurso": "858/2025"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11599845",
+   "db": "AN",
+   "fecha": "20260114",
+   "titulo": "STSJ Cataluña, a 14 de enero de 2026 - ROJ: STSJ CAT 112/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/0477e7d3843bd2bea0a8778d75e36f0d/20260130",
+   "roj": "STSJ CAT 112/2026",
+   "ecli": "ECLI:ES:TSJCAT:2026:112",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "153/2026",
+    "Municipio": "Barcelona",
+    "Ponente": "SARA MARIA POSE VIDAL",
+    "Nº Recurso": "3404/2025"
+   },
+   "resumen": "Despido por ineptitud sobrevenida: nulidad asociada a la enfermedad. Carácter indiciario de la misma y su neutralización probatoria con el Informe de prevención y el resto de los aportados a las actuaciones. La obligación de recolocación: supuestos.",
+   "info": []
+  },
+  {
+   "ref": "11612129",
+   "db": "AN",
+   "fecha": "20260113",
+   "titulo": "STSJ Murcia, a 13 de enero de 2026 - ROJ: STSJ MU 10/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/dab04b3611f343e2a0a8778d75e36f0d/20260210",
+   "roj": "STSJ MU 10/2026",
+   "ecli": "ECLI:ES:TSJMU:2026:10",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "13/2026",
+    "Municipio": "Murcia",
+    "Ponente": "JUANA VERA MARTINEZ",
+    "Nº Recurso": "870/2025"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11593895",
+   "db": "AN",
+   "fecha": "20251217",
+   "titulo": "STSJ Andalucía, a 17 de diciembre de 2025 - ROJ: STSJ AND 20732/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/e848da44ca67904ba0a8778d75e36f0d/20260126",
+   "roj": "STSJ AND 20732/2025",
+   "ecli": "ECLI:ES:TSJAND:2025:20732",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "3714/2025",
+    "Municipio": "Sevilla",
+    "Ponente": "MARIA INMACULADA LIÑAN ROJO",
+    "Nº Recurso": "128/2024"
+   },
+   "resumen": "social reacciona atacando el cese y el juez a quo califica la extinción de la relación laboral como despido improcedente, pues, aun cuando el período de incapacidad temporal era de larga duración, siendo tal dato conocido por la propia empresa en la fecha del despido, argumentaba que la enfermedad del actor no podía equipararse a \"discapacidad\" que justificara la calificación de nulidad del cese. Contra dicha sentencia se alza en suplicación la parte social postulando formalmente un motivo de revisión de Hechos Probados al amparo del apartado b) y otro de censura jurídica del apartado c) del artículo 193 de la Ley Reguladora de la Jurisdicción Social, con el objeto de que se declare la nulidad del despido y se condene a la sociedad empleadora a las consecuencias de tal proclama. Dicho recurso fue impugnado de contrario.",
+   "info": []
+  },
+  {
+   "ref": "11588380",
+   "db": "AN",
+   "fecha": "20251202",
+   "titulo": "STSJ Murcia, a 02 de diciembre de 2025 - ROJ: STSJ MU 2235/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/d12594553a217342a0a8778d75e36f0d/20260121",
+   "roj": "STSJ MU 2235/2025",
+   "ecli": "ECLI:ES:TSJMU:2025:2235",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1184/2025",
+    "Municipio": "Murcia",
+    "Ponente": "JUANA VERA MARTINEZ",
+    "Nº Recurso": "806/2025"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11579735",
+   "db": "AN",
+   "fecha": "20251105",
+   "titulo": "STSJ Murcia, a 05 de noviembre de 2025 - ROJ: STSJ MU 2195/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/f3f7c6602e1bff2ea0a8778d75e36f0d/20260113",
+   "roj": "STSJ MU 2195/2025",
+   "ecli": "ECLI:ES:TSJMU:2025:2195",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1068/2025",
+    "Municipio": "Murcia",
+    "Ponente": "JUANA VERA MARTINEZ",
+    "Nº Recurso": "705/2025"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11523325",
+   "db": "AN",
+   "fecha": "20251030",
+   "titulo": "STSJ Andalucía, a 30 de octubre de 2025 - ROJ: STSJ AND 15861/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/6f36f649de417ab9a0a8778d75e36f0d/20251125",
+   "roj": "STSJ AND 15861/2025",
+   "ecli": "ECLI:ES:TSJAND:2025:15861",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "3149/2025",
+    "Municipio": "Sevilla",
+    "Ponente": "CARLOS MANCHO SANCHEZ",
+    "Nº Recurso": "3284/2025"
+   },
+   "resumen": "integrante del ordenamiento jurídico de la UE. El art. 1 de la Convención dispone lo siguiente: \"las personas con discapacidad incluyen a aquellas que tengan deficiencias físicas, mentales, intelectuales o sensoriales a largo plazo que, al interactuar con diversas barreras, puedan impedir su participación plena y efectiva en la sociedad, en igualdad de condiciones con las demás\". Por consiguiente, la Directiva 2000/78, que carece de una definición de discapacidad [como carece la Ley 15/22 de una definición de enfermedad susceptible de generar discriminación], debe interpretarse en la medida de lo posible de conformidad con dicha Convención. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal",
+   "info": []
+  },
+  {
+   "ref": "11534917",
+   "db": "AN",
+   "fecha": "20251030",
+   "titulo": "STSJ Castilla y León, a 30 de octubre de 2025 - ROJ: STSJ CL 4320/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/d60306742e44410ca0a8778d75e36f0d/20251128",
+   "roj": "STSJ CL 4320/2025",
+   "ecli": "ECLI:ES:TSJCL:2025:4320",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "831/2025",
+    "Municipio": "Burgos",
+    "Ponente": "CARLOS JOSE COSME MARTINEZ TORAL",
+    "Nº Recurso": "645/2025"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11513035",
+   "db": "AN",
+   "fecha": "20251021",
+   "titulo": "STSJ Murcia, a 21 de octubre de 2025 - ROJ: STSJ MU 1852/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/e6f74d61d91b3998a0a8778d75e36f0d/20251120",
+   "roj": "STSJ MU 1852/2025",
+   "ecli": "ECLI:ES:TSJMU:2025:1852",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1017/2025",
+    "Municipio": "Murcia",
+    "Ponente": "JUANA VERA MARTINEZ",
+    "Nº Recurso": "651/2025"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11535642",
+   "db": "AN",
+   "fecha": "20251020",
+   "titulo": "STSJ Andalucía, a 20 de octubre de 2025 - ROJ: STSJ AND 16824/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/195eb744c5d927c5a0a8778d75e36f0d/20251128",
+   "roj": "STSJ AND 16824/2025",
+   "ecli": "ECLI:ES:TSJAND:2025:16824",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2981/2025",
+    "Municipio": "Sevilla",
+    "Ponente": "CARLOS MANCHO SANCHEZ",
+    "Nº Recurso": "2791/2023"
+   },
+   "resumen": "supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". El Tribunal Supremo asumió la doctrina de la STJUE \"Ring\" en la STS/4ª de 3 mayo 2016 (rcud. 3348/2014) y ha acudido a la que se desarrolla en la STJUE Daouidi en ocasiones",
+   "info": []
+  },
+  {
+   "ref": "11541903",
+   "db": "AN",
+   "fecha": "20251016",
+   "titulo": "STSJ Andalucía, a 16 de octubre de 2025 - ROJ: STSJ AND 17212/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/23b502fed0f5ec79a0a8778d75e36f0d/20251202",
+   "roj": "STSJ AND 17212/2025",
+   "ecli": "ECLI:ES:TSJAND:2025:17212",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2250/2025",
+    "Municipio": "Granada",
+    "Ponente": "FRANCISCO JOSE VILLAR DEL MORAL",
+    "Nº Recurso": "2367/2024"
+   },
+   "resumen": "al concepto de discapacidad, se aclara: \"Por consiguiente, la Directiva 2000/78 debe interpretarse en la medida de lo posible de conformidad con dicha Convención. Ello supone que la enfermedad - sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". Por",
+   "info": []
+  },
+  {
+   "ref": "11505153",
+   "db": "AN",
+   "fecha": "20251007",
+   "titulo": "STSJ Extremadura, a 07 de octubre de 2025 - ROJ: STSJ EXT 1079/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/5bd3a9937c35bdc3a0a8778d75e36f0d/20251114",
+   "roj": "STSJ EXT 1079/2025",
+   "ecli": "ECLI:ES:TSJEXT:2025:1079",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "627/2025",
+    "Municipio": "Cáceres",
+    "Ponente": "ALICIA CANO MURILLO",
+    "Nº Recurso": "515/2025"
+   },
+   "resumen": "EXTINCIÓN CONTRATO TEMPORAL",
+   "info": []
+  },
+  {
+   "ref": "11552100",
+   "db": "AN",
+   "fecha": "20251007",
+   "titulo": "STSJ Murcia, a 07 de octubre de 2025 - ROJ: STSJ MU 1988/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/5fa37a7d0fb090e4a0a8778d75e36f0d/20251211",
+   "roj": "STSJ MU 1988/2025",
+   "ecli": "ECLI:ES:TSJMU:2025:1988",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "958/2025",
+    "Municipio": "Murcia",
+    "Ponente": "MARIA DOLORES NOGUEROLES PEÑA",
+    "Nº Recurso": "518/2025"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11505139",
+   "db": "AN",
+   "fecha": "20251001",
+   "titulo": "STSJ Extremadura, a 01 de octubre de 2025 - ROJ: STSJ EXT 1064/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/25315b6c7e3ee06ca0a8778d75e36f0d/20251114",
+   "roj": "STSJ EXT 1064/2025",
+   "ecli": "ECLI:ES:TSJEXT:2025:1064",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "614/2025",
+    "Municipio": "Cáceres",
+    "Ponente": "ALICIA CANO MURILLO",
+    "Nº Recurso": "495/2025"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11505752",
+   "db": "AN",
+   "fecha": "20250930",
+   "titulo": "STSJ Murcia, a 30 de septiembre de 2025 - ROJ: STSJ MU 1682/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/1fdc3fe20e9c7375a0a8778d75e36f0d/20251114",
+   "roj": "STSJ MU 1682/2025",
+   "ecli": "ECLI:ES:TSJMU:2025:1682",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "909/2025",
+    "Municipio": "Murcia",
+    "Ponente": "JUANA VERA MARTINEZ",
+    "Nº Recurso": "618/2025"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11429640",
+   "db": "AN",
+   "fecha": "20250717",
+   "titulo": "STSJ Madrid, a 17 de julio de 2025 - ROJ: STSJ M 9738/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/25156bc03aa3b923a0a8778d75e36f0d/20250905",
+   "roj": "STSJ M 9738/2025",
+   "ecli": "ECLI:ES:TSJM:2025:9738",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "539/2025",
+    "Municipio": "Madrid",
+    "Ponente": "MARIA AURORA DE LA CUEVA ALEU",
+    "Nº Recurso": "355/2025"
+   },
+   "resumen": "a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta sentencia, el TJUE utilizará ya",
+   "info": []
+  },
+  {
+   "ref": "11419126",
+   "db": "AN",
+   "fecha": "20250710",
+   "titulo": "STSJ Murcia, a 10 de julio de 2025 - ROJ: STSJ MU 1384/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/385364b245215a2ba0a8778d75e36f0d/20250828",
+   "roj": "STSJ MU 1384/2025",
+   "ecli": "ECLI:ES:TSJMU:2025:1384",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "777/2025",
+    "Municipio": "Murcia",
+    "Ponente": "JUANA VERA MARTINEZ",
+    "Nº Recurso": "416/2025"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11419144",
+   "db": "AN",
+   "fecha": "20250708",
+   "titulo": "STSJ Murcia, a 08 de julio de 2025 - ROJ: STSJ MU 1402/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/22dd399cd93c40b4a0a8778d75e36f0d/20250828",
+   "roj": "STSJ MU 1402/2025",
+   "ecli": "ECLI:ES:TSJMU:2025:1402",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "738/2025",
+    "Municipio": "Murcia",
+    "Ponente": "MARIANO GASCON VALERO",
+    "Nº Recurso": "118/2025"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11400911",
+   "db": "AN",
+   "fecha": "20250704",
+   "titulo": "STSJ Castilla y León, a 04 de julio de 2025 - ROJ: STSJ CL 2673/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/6196d9fbfbbb9b74a0a8778d75e36f0d/20250808",
+   "roj": "STSJ CL 2673/2025",
+   "ecli": "ECLI:ES:TSJCL:2025:2673",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "579/2025",
+    "Municipio": "Burgos",
+    "Ponente": "CARLOS JOSE COSME MARTINEZ TORAL",
+    "Nº Recurso": "376/2025"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11400926",
+   "db": "AN",
+   "fecha": "20250623",
+   "titulo": "STSJ Extremadura, a 23 de junio de 2025 - ROJ: STSJ EXT 703/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/6701f85f9afaaab9a0a8778d75e36f0d/20250808",
+   "roj": "STSJ EXT 703/2025",
+   "ecli": "ECLI:ES:TSJEXT:2025:703",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "417/2025",
+    "Municipio": "Cáceres",
+    "Ponente": "ALICIA CANO MURILLO",
+    "Nº Recurso": "302/2025"
+   },
+   "resumen": "EXTINCIÓN CONTRATO TEMPORAL",
+   "info": []
+  },
+  {
+   "ref": "11392665",
+   "db": "AN",
+   "fecha": "20250606",
+   "titulo": "STSJ Cataluña, a 06 de junio de 2025 - ROJ: STSJ CAT 3414/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/03e9dbde45fc7657a0a8778d75e36f0d/20250730",
+   "roj": "STSJ CAT 3414/2025",
+   "ecli": "ECLI:ES:TSJCAT:2025:3414",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "3221/2025",
+    "Municipio": "Barcelona",
+    "Ponente": "MARIA DEL PILAR MARTIN ABELLA",
+    "Nº Recurso": "454/2025"
+   },
+   "resumen": "TJUE 11-4-13, C-335/11 y C-337/11). Al respecto se ha interpretado que una limitación es duradera cuando a la fecha del hecho causante discriminatorio, la incapacidad del interesado no presenta una perspectiva delimitada en cuanto a su finalización a corto plazo, o que dicha incapacidad puede prolongarse significativamente antes del restablecimiento de dicha persona ( TJUE 1-12-16, C-395/15). Por el contrario, si el proceso de IT es de duración media, el despido es improcedente ya que para que pueda ser calificado de nulo, por discriminatorio, es preciso que la enfermedad que sufra el trabajador pueda equipararse a discapacidad por acarrear una limitación de larga duración, en los términos establecidos por el TJUE (TSJ Asturias 15-2-22). La STS de 22/05/2020, recurso nº 2684/2017 (EDJ 2020/576606) señala:",
+   "info": []
+  },
+  {
+   "ref": "11406308",
+   "db": "AN",
+   "fecha": "20250605",
+   "titulo": "STSJ Andalucía, a 05 de junio de 2025 - ROJ: STSJ AND 11050/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/ba50aa80d9c9044aa0a8778d75e36f0d/20250813",
+   "roj": "STSJ AND 11050/2025",
+   "ecli": "ECLI:ES:TSJAND:2025:11050",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1779/2025",
+    "Municipio": "Sevilla",
+    "Ponente": "CARLOS MANCHO SANCHEZ",
+    "Nº Recurso": "1600/2023"
+   },
+   "resumen": "supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". El Tribunal Supremo asumió la doctrina de la STJUE \"Ring\" en la STS/4ª de 3 mayo 2016 (rcud. 3348/2014) y ha acudido a la que se desarrolla en la STJUE Daouidi en ocasiones",
+   "info": []
+  },
+  {
+   "ref": "11350878",
+   "db": "AN",
+   "fecha": "20250529",
+   "titulo": "STSJ Madrid, a 29 de mayo de 2025 - ROJ: STSJ M 6908/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/6853a4e7288097b0a0a8778d75e36f0d/20250623",
+   "roj": "STSJ M 6908/2025",
+   "ecli": "ECLI:ES:TSJM:2025:6908",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "422/2025",
+    "Municipio": "Madrid",
+    "Ponente": "MARIA AURORA DE LA CUEVA ALEU",
+    "Nº Recurso": "387/2025"
+   },
+   "resumen": "sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta sentencia, el TJUE utilizará ya siempre el concepto de discapacidad que surge de la Convención. Así lo ha hecho en las STJUE de 18 marzo 2014,",
+   "info": []
+  },
+  {
+   "ref": "11373564",
+   "db": "AN",
+   "fecha": "20250523",
+   "titulo": "STSJ Cataluña, a 23 de mayo de 2025 - ROJ: STSJ CAT 2816/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/621a3a5281830760a0a8778d75e36f0d/20250711",
+   "roj": "STSJ CAT 2816/2025",
+   "ecli": "ECLI:ES:TSJCAT:2025:2816",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2914/2025",
+    "Municipio": "Barcelona",
+    "Ponente": "JAVIER NUÑEZ VARGAS",
+    "Nº Recurso": "7332/2024"
+   },
+   "resumen": "o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta sentencia, el TJUE utilizará ya siempre el concepto de discapacidad que surge de la Convención. Así lo ha hecho en las STJUE de 18 marzo 2014, Z, C-363/12; 18 diciembre 2014, FOA, C-",
+   "info": []
+  },
+  {
+   "ref": "11382935",
+   "db": "AN",
+   "fecha": "20250522",
+   "titulo": "STSJ Andalucía, a 22 de mayo de 2025 - ROJ: STSJ AND 8788/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/b4b27290fd527713a0a8778d75e36f0d/20250718",
+   "roj": "STSJ AND 8788/2025",
+   "ecli": "ECLI:ES:TSJAND:2025:8788",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1618/2025",
+    "Municipio": "Sevilla",
+    "Ponente": "CARLOS MANCHO SANCHEZ",
+    "Nº Recurso": "1338/2023"
+   },
+   "resumen": "respecto de la delimitación conceptual que había examinado el Tribunal de Justicia en la STJUE de 11 julio 2006, Chacón Navas, C-13/05, anterior a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los",
+   "info": []
+  },
+  {
+   "ref": "11382853",
+   "db": "AN",
+   "fecha": "20250514",
+   "titulo": "STSJ Andalucía, a 14 de mayo de 2025 - ROJ: STSJ AND 8704/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/dd8ef013ba00bacba0a8778d75e36f0d/20250718",
+   "roj": "STSJ AND 8704/2025",
+   "ecli": "ECLI:ES:TSJAND:2025:8704",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1500/2025",
+    "Municipio": "Sevilla",
+    "Ponente": "CARLOS MANCHO SANCHEZ",
+    "Nº Recurso": "1253/2023"
+   },
+   "resumen": "la UE. El art. 1 de la Convención dispone lo siguiente: \"las personas con discapacidad incluyen a aquellas que tengan deficiencias físicas, mentales, intelectuales o sensoriales a largo plazo que, al interactuar con diversas barreras, puedan impedir su participación plena y efectiva en la sociedad, en igualdad de condiciones con las demás\". Por consiguiente, la Directiva 2000/78, que carece de una definición de discapacidad, debe interpretarse en la medida de lo posible de conformidad con dicha Convención. Era ésta una precisión respecto de la delimitación conceptual que había examinado el Tribunal de Justicia en la STJUE de 11 julio 2006, Chacón Navas, C-13/05, anterior a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad",
+   "info": []
+  },
+  {
+   "ref": "11322393",
+   "db": "AN",
+   "fecha": "20250415",
+   "titulo": "STSJ Murcia, a 15 de abril de 2025 - ROJ: STSJ MU 738/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/b2ff76ea57a0845aa0a8778d75e36f0d/20250530",
+   "roj": "STSJ MU 738/2025",
+   "ecli": "ECLI:ES:TSJMU:2025:738",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "458/2025",
+    "Municipio": "Murcia",
+    "Ponente": "MARIANO GASCON VALERO",
+    "Nº Recurso": "53/2025"
+   },
+   "resumen": "Despido objetivo por causas económicas se plantea la concurrencia de las causas y si el despido debe de ser declarado nulo por discriminación por razón de enfermedad.",
+   "info": []
+  },
+  {
+   "ref": "11308745",
+   "db": "AN",
+   "fecha": "20250410",
+   "titulo": "STSJ Castilla y León, a 10 de abril de 2025 - ROJ: STSJ CL 1616/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/af395d437e931190a0a8778d75e36f0d/20250520",
+   "roj": "STSJ CL 1616/2025",
+   "ecli": "ECLI:ES:TSJCL:2025:1616",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "333/2025",
+    "Municipio": "Burgos",
+    "Ponente": "CARLOS JOSE COSME MARTINEZ TORAL",
+    "Nº Recurso": "160/2025"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11295800",
+   "db": "AN",
+   "fecha": "20250408",
+   "titulo": "STSJ Cataluña, a 08 de abril de 2025 - ROJ: STSJ CAT 1910/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/d07327b750b4f5fca0a8778d75e36f0d/20250508",
+   "roj": "STSJ CAT 1910/2025",
+   "ecli": "ECLI:ES:TSJCAT:2025:1910",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1993/2025",
+    "Municipio": "Barcelona",
+    "Ponente": "CARLOS ESCRIBANO VINDEL",
+    "Nº Recurso": "5460/2024"
+   },
+   "resumen": "Despido nulo: extinción acordada por ineptitud sobrevenida sin acometer los requeridos ajustes razonables: coctrina jurisprudencial y comunitaria. Eficacia probatoria del certificado de ineptitud. Indemnización por daño moral referenciado a la LISOS.",
+   "info": []
+  },
+  {
+   "ref": "11326820",
+   "db": "AN",
+   "fecha": "20250408",
+   "titulo": "STSJ Murcia, a 08 de abril de 2025 - ROJ: STSJ MU 804/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/85d98217361fea2da0a8778d75e36f0d/20250603",
+   "roj": "STSJ MU 804/2025",
+   "ecli": "ECLI:ES:TSJMU:2025:804",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "411/2025",
+    "Municipio": "Murcia",
+    "Ponente": "JUANA VERA MARTINEZ",
+    "Nº Recurso": "119/2025"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11326778",
+   "db": "AN",
+   "fecha": "20250401",
+   "titulo": "STSJ Murcia, a 01 de abril de 2025 - ROJ: STSJ MU 759/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/f0331157342ce4c4a0a8778d75e36f0d/20250603",
+   "roj": "STSJ MU 759/2025",
+   "ecli": "ECLI:ES:TSJMU:2025:759",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "380/2025",
+    "Municipio": "Murcia",
+    "Ponente": "JUANA VERA MARTINEZ",
+    "Nº Recurso": "50/2025"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11295765",
+   "db": "AN",
+   "fecha": "20250331",
+   "titulo": "STSJ Cataluña, a 31 de marzo de 2025 - ROJ: STSJ CAT 1828/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/10ac0f9c44a5e0fba0a8778d75e36f0d/20250508",
+   "roj": "STSJ CAT 1828/2025",
+   "ecli": "ECLI:ES:TSJCAT:2025:1828",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1770/2025",
+    "Municipio": "Barcelona",
+    "Ponente": "JAVIER NUÑEZ VARGAS",
+    "Nº Recurso": "4811/2024"
+   },
+   "resumen": "trabajadora no puede calificarse como nulo al no constituir un acto discriminatorio por razón de enfermedad. I.- La enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración (así se ha sostenido en las STJUE de 18 marzo 2014, Z, C-363/12; 18 diciembre 2014, FOA, C-354/13; 1 diciembre 2016, Daouidi, C-395/15; 9 marzo 2017, Milkova, C-406/15; 18 enero 2018, Ruiz Conejero, C- 270/16; y 11 septiembre 2019, DW, C-397/18). No obstante, esta Sala coincide con el criterio de la sentencia de instancia cuando señala que las dolencias de la trabajadora despedida no pueden ser definidas como discapacidad, ya que fueron diagnosticadas como una contractura cervical que cursó dos meses de incapacidad temporal. Si bien es cierto que",
+   "info": []
+  },
+  {
+   "ref": "11349381",
+   "db": "AN",
+   "fecha": "20250313",
+   "titulo": "STSJ Andalucía, a 13 de marzo de 2025 - ROJ: STSJ AND 4887/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/4a76d5d251f8d4e9a0a8778d75e36f0d/20250620",
+   "roj": "STSJ AND 4887/2025",
+   "ecli": "ECLI:ES:TSJAND:2025:4887",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "861/2025",
+    "Municipio": "Sevilla",
+    "Ponente": "RAFAEL FERNANDEZ LOPEZ",
+    "Nº Recurso": "545/2023"
+   },
+   "resumen": "supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta sentencia, el TJUE utilizará ya siempre el concepto de discapacidad que surge de la Convención. Así lo ha hecho en las STJUE",
+   "info": []
+  },
+  {
+   "ref": "11279634",
+   "db": "AN",
+   "fecha": "20250311",
+   "titulo": "STSJ Murcia, a 11 de marzo de 2025 - ROJ: STSJ MU 534/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/f8876aa9334c956ea0a8778d75e36f0d/20250423",
+   "roj": "STSJ MU 534/2025",
+   "ecli": "ECLI:ES:TSJMU:2025:534",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "305/2025",
+    "Municipio": "Murcia",
+    "Ponente": "JUANA VERA MARTINEZ",
+    "Nº Recurso": "1118/2024"
+   },
+   "resumen": "Despido disciplinario cuya improcedencia ha sido reconocida por la empresa, se plantea si debe de ser calificado como nulo por discriminación por razón de discapacidad, la trabajadora había estado dada de baja por cervicalgia.",
+   "info": []
+  },
+  {
+   "ref": "11347747",
+   "db": "AN",
+   "fecha": "20250220",
+   "titulo": "STSJ Andalucía, a 20 de febrero de 2025 - ROJ: STSJ AND 4569/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/46b059eafd3e6dcea0a8778d75e36f0d/20250619",
+   "roj": "STSJ AND 4569/2025",
+   "ecli": "ECLI:ES:TSJAND:2025:4569",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "625/2025",
+    "Municipio": "Sevilla",
+    "Ponente": "MARIA DEL CARMEN LUCENDO GONZALEZ",
+    "Nº Recurso": "218/2023"
+   },
+   "resumen": "sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta sentencia, el TJUE utilizará ya siempre el concepto de discapacidad que surge de la Convención. Así lo ha hecho en las STJUE de 18 marzo 2014,",
+   "info": []
+  },
+  {
+   "ref": "11251118",
+   "db": "AN",
+   "fecha": "20250210",
+   "titulo": "STSJ Madrid, a 10 de febrero de 2025 - ROJ: STSJ M 2346/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/d223d9febcdbf300a0a8778d75e36f0d/20250327",
+   "roj": "STSJ M 2346/2025",
+   "ecli": "ECLI:ES:TSJM:2025:2346",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "107/2025",
+    "Municipio": "Madrid",
+    "Ponente": "MARIA AURORA DE LA CUEVA ALEU",
+    "Nº Recurso": "937/2024"
+   },
+   "resumen": "de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta sentencia, el TJUE utilizará ya siempre el concepto",
+   "info": []
+  },
+  {
+   "ref": "11236447",
+   "db": "AN",
+   "fecha": "20250207",
+   "titulo": "STSJ Cataluña, a 07 de febrero de 2025 - ROJ: STSJ CAT 472/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/c6cd46b9ff9b712fa0a8778d75e36f0d/20250317",
+   "roj": "STSJ CAT 472/2025",
+   "ecli": "ECLI:ES:TSJCAT:2025:472",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "482/2025",
+    "Municipio": "Barcelona",
+    "Ponente": "JAVIER NUÑEZ VARGAS",
+    "Nº Recurso": "3687/2024"
+   },
+   "resumen": "Despido: inexistencia. Ajustada extinción contractual por ineptitud sobrevenida y su relación con los principios informadores de la discapacidad. Doctrina jurisprudencial t Comunitaria. Carga de la prueba y eficacia de los Informes de Prevención ajenos.",
+   "info": []
+  },
+  {
+   "ref": "11267064",
+   "db": "AN",
+   "fecha": "20250131",
+   "titulo": "SJSO A Coruña, a 31 de enero de 2025 - ROJ: SJSO 653/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/65653789d87e5461a0a8778d75e36f0d/20250409",
+   "roj": "SJSO 653/2025",
+   "ecli": "ECLI:ES:JSO:2025:653",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "32/2025",
+    "Municipio": "Santiago de Compostela",
+    "Ponente": "PAULA MENDEZ DOMINGUEZ",
+    "Nº Recurso": "222/2024"
+   },
+   "resumen": "MOV.GEOG.Y FUNCIONAL",
+   "info": []
+  },
+  {
+   "ref": "11217930",
+   "db": "AN",
+   "fecha": "20250129",
+   "titulo": "STSJ Galicia, a 29 de enero de 2025 - ROJ: STSJ GAL 532/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/2e4e7ae4a098e3e5a0a8778d75e36f0d/20250228",
+   "roj": "STSJ GAL 532/2025",
+   "ecli": "ECLI:ES:TSJGAL:2025:532",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "415/2025",
+    "Municipio": "Coruña (A)",
+    "Ponente": "LUIS FERNANDO DE CASTRO MEJUTO",
+    "Nº Recurso": "4883/2024"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11216139",
+   "db": "AN",
+   "fecha": "20250124",
+   "titulo": "STSJ Extremadura, a 24 de enero de 2025 - ROJ: STSJ EXT 59/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/30a7600882d968a5a0a8778d75e36f0d/20250227",
+   "roj": "STSJ EXT 59/2025",
+   "ecli": "ECLI:ES:TSJEXT:2025:59",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "46/2025",
+    "Municipio": "Cáceres",
+    "Ponente": "PEDRO BRAVO GUTIERREZ",
+    "Nº Recurso": "747/2024"
+   },
+   "resumen": "El demandante, con un contrato de trabajo temporal por eventuales circunstancias de la producción, impugna la decisión empresarial de darle de baja en la seguridad social, al considerar que su relación laboral lo ha sido en fraude de ley.",
+   "info": []
+  },
+  {
+   "ref": "11203114",
+   "db": "AN",
+   "fecha": "20250108",
+   "titulo": "STSJ Galicia, a 08 de enero de 2025 - ROJ: STSJ GAL 142/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/a9d062ba00d9bc03a0a8778d75e36f0d/20250218",
+   "roj": "STSJ GAL 142/2025",
+   "ecli": "ECLI:ES:TSJGAL:2025:142",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "25/2025",
+    "Municipio": "Coruña (A)",
+    "Ponente": "HUMBERTO MARTIN MARTIN",
+    "Nº Recurso": "5271/2024"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11191400",
+   "db": "AN",
+   "fecha": "20241220",
+   "titulo": "STSJ Murcia, a 20 de diciembre de 2024 - ROJ: STSJ MU 2596/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/47e988a96e797502a0a8778d75e36f0d/20250207",
+   "roj": "STSJ MU 2596/2024",
+   "ecli": "ECLI:ES:TSJMU:2024:2596",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1447/2024",
+    "Municipio": "Murcia",
+    "Ponente": "JUAN MARTINEZ MOYA",
+    "Nº Recurso": "749/2024"
+   },
+   "resumen": "Despido objetivo por causas económicas , se cuestiona si el despido debe de ser declarado nulo por vulneración de derechos fundamentales , derecho a al tutela judicial efectiva, garantía de indemnidad y discriminación por razón de discapacidad",
+   "info": []
+  },
+  {
+   "ref": "11190710",
+   "db": "AN",
+   "fecha": "20241218",
+   "titulo": "STSJ Galicia, a 18 de diciembre de 2024 - ROJ: STSJ GAL 8647/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/efdee1426b00d0d7a0a8778d75e36f0d/20250207",
+   "roj": "STSJ GAL 8647/2024",
+   "ecli": "ECLI:ES:TSJGAL:2024:8647",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "5934/2024",
+    "Municipio": "Coruña (A)",
+    "Ponente": "LUIS FERNANDO DE CASTRO MEJUTO",
+    "Nº Recurso": "4731/2024"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11190660",
+   "db": "AN",
+   "fecha": "20241217",
+   "titulo": "STSJ Galicia, a 17 de diciembre de 2024 - ROJ: STSJ GAL 8596/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/c68ca76dac2e0567a0a8778d75e36f0d/20250207",
+   "roj": "STSJ GAL 8596/2024",
+   "ecli": "ECLI:ES:TSJGAL:2024:8596",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "5919/2024",
+    "Municipio": "Coruña (A)",
+    "Ponente": "LUIS FERNANDO DE CASTRO MEJUTO",
+    "Nº Recurso": "4794/2024"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11194891",
+   "db": "AN",
+   "fecha": "20241212",
+   "titulo": "STSJ Andalucía, a 12 de diciembre de 2024 - ROJ: STSJ AND 19978/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/1051d42485b70183a0a8778d75e36f0d/20250211",
+   "roj": "STSJ AND 19978/2024",
+   "ecli": "ECLI:ES:TSJAND:2024:19978",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "3683/2024",
+    "Municipio": "Sevilla",
+    "Ponente": "MARIA DEL CARMEN PEREZ SIBON",
+    "Nº Recurso": "3887/2022"
+   },
+   "resumen": "que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta sentencia, el TJUE utilizará ya siempre el concepto de discapacidad que surge de la Convención. Así lo ha hecho en las STJUE",
+   "info": []
+  },
+  {
+   "ref": "11190853",
+   "db": "AN",
+   "fecha": "20241210",
+   "titulo": "STSJ Galicia, a 10 de diciembre de 2024 - ROJ: STSJ GAL 8792/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/c3d1a4b0bcbae493a0a8778d75e36f0d/20250207",
+   "roj": "STSJ GAL 8792/2024",
+   "ecli": "ECLI:ES:TSJGAL:2024:8792",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "5721/2024",
+    "Municipio": "Coruña (A)",
+    "Ponente": "JOSE ELIAS LOPEZ PAZ",
+    "Nº Recurso": "4679/2024"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11150527",
+   "db": "AN",
+   "fecha": "20241114",
+   "titulo": "STSJ Extremadura, a 14 de noviembre de 2024 - ROJ: STSJ EXT 1437/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/1685cda20c11b069a0a8778d75e36f0d/20250103",
+   "roj": "STSJ EXT 1437/2024",
+   "ecli": "ECLI:ES:TSJEXT:2024:1437",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "716/2024",
+    "Municipio": "Cáceres",
+    "Ponente": "ALICIA CANO MURILLO",
+    "Nº Recurso": "532/2024"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11132828",
+   "db": "AN",
+   "fecha": "20241106",
+   "titulo": "STSJ Galicia, a 06 de noviembre de 2024 - ROJ: STSJ GAL 7473/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/a671e034572eabbaa0a8778d75e36f0d/20241213",
+   "roj": "STSJ GAL 7473/2024",
+   "ecli": "ECLI:ES:TSJGAL:2024:7473",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "5014/2024",
+    "Municipio": "Coruña (A)",
+    "Ponente": "LUIS FERNANDO DE CASTRO MEJUTO",
+    "Nº Recurso": "3048/2024"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11129042",
+   "db": "AN",
+   "fecha": "20241031",
+   "titulo": "STSJ Andalucía, a 31 de octubre de 2024 - ROJ: STSJ AND 16421/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/d756d5f6d8d6a473a0a8778d75e36f0d/20241211",
+   "roj": "STSJ AND 16421/2024",
+   "ecli": "ECLI:ES:TSJAND:2024:16421",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2202/2024",
+    "Municipio": "Granada",
+    "Ponente": "RAFAELA HORCAS BALLESTEROS",
+    "Nº Recurso": "124/2024"
+   },
+   "resumen": "Despido en baja por IT",
+   "info": []
+  },
+  {
+   "ref": "11117263",
+   "db": "AN",
+   "fecha": "20241024",
+   "titulo": "STSJ Andalucía, a 24 de octubre de 2024 - ROJ: STSJ AND 14353/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/0116e62db352477aa0a8778d75e36f0d/20241128",
+   "roj": "STSJ AND 14353/2024",
+   "ecli": "ECLI:ES:TSJAND:2024:14353",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2127/2024",
+    "Municipio": "Granada",
+    "Ponente": "RAFAELA HORCAS BALLESTEROS",
+    "Nº Recurso": "68/2024"
+   },
+   "resumen": "jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta sentencia, el TJUE utilizará ya siempre el concepto de discapacidad que surge de la Convención. Así lo ha hecho en",
+   "info": []
+  },
+  {
+   "ref": "11101423",
+   "db": "AN",
+   "fecha": "20241008",
+   "titulo": "STSJ Murcia, a 08 de octubre de 2024 - ROJ: STSJ MU 1924/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/49f88a3bdd2f8037a0a8778d75e36f0d/20241114",
+   "roj": "STSJ MU 1924/2024",
+   "ecli": "ECLI:ES:TSJMU:2024:1924",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1037/2024",
+    "Municipio": "Murcia",
+    "Ponente": "JUANA VERA MARTINEZ",
+    "Nº Recurso": "710/2024"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11097295",
+   "db": "AN",
+   "fecha": "20241004",
+   "titulo": "STSJ Cataluña, a 04 de octubre de 2024 - ROJ: STSJ CAT 7420/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/d5fca8076fe01824a0a8778d75e36f0d/20241112",
+   "roj": "STSJ CAT 7420/2024",
+   "ecli": "ECLI:ES:TSJCAT:2024:7420",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "5196/2024",
+    "Municipio": "Barcelona",
+    "Ponente": "RAUL URIA FERNANDEZ",
+    "Nº Recurso": "1196/2024"
+   },
+   "resumen": "917, apartado 53 y 11 de septiembre de 2019, DW, C-397/18). - \"La enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración\"( STS 22/05/2020) - La duración de la situación de la incapacidad temporal posterior al despido, o la ulterior calificación de una eventual incapacidad permanente, no tienen influencia en la calificación de la situación como de discapacidad, dado que debe estarse a la situación concurrente el día del despido, y \"las garantías antidiscriminatorias no están condicionadas a la calificación legal de la capacidad laboral en los términos específicos de la legislación en materia de pensiones de Seguridad Social\".( STS 31/05/2022) Tales criterios impiden considerar que",
+   "info": []
+  },
+  {
+   "ref": "11100551",
+   "db": "AN",
+   "fecha": "20241003",
+   "titulo": "STSJ Cataluña, a 03 de octubre de 2024 - ROJ: STSJ CAT 7599/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/324aa38235f39578a0a8778d75e36f0d/20241114",
+   "roj": "STSJ CAT 7599/2024",
+   "ecli": "ECLI:ES:TSJCAT:2024:7599",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "5138/2024",
+    "Municipio": "Barcelona",
+    "Ponente": "EMILIO GARCIA OLLES",
+    "Nº Recurso": "2487/2024"
+   },
+   "resumen": "de 18 marzo 2014, de 18 diciembre 2014, de 1 diciembre 2016, (\"Daouidi\"), de 9 marzo 2017 (\"Milkova\"), de 18 enero 2018 (\"Ruiz Conejero\"), y de 11 septiembre 2019, declara el Tribunal Supremo, según se venía diciendo, que \"la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración\", que el concepto de discapacidad según el Tribunal de la Unión es el del artículo 1 de la Convención de Naciones Unidas sobre los derechos de las personas con discapacidad, esto es, \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona",
+   "info": []
+  },
+  {
+   "ref": "11096108",
+   "db": "AN",
+   "fecha": "20240919",
+   "titulo": "STSJ Galicia, a 19 de septiembre de 2024 - ROJ: STSJ GAL 6509/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/8df2b943060fce50a0a8778d75e36f0d/20241111",
+   "roj": "STSJ GAL 6509/2024",
+   "ecli": "ECLI:ES:TSJGAL:2024:6509",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "4115/2024",
+    "Municipio": "Coruña (A)",
+    "Ponente": "HUMBERTO MARTIN MARTIN",
+    "Nº Recurso": "2995/2024"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11099743",
+   "db": "AN",
+   "fecha": "20240919",
+   "titulo": "STSJ Madrid, a 19 de septiembre de 2024 - ROJ: STSJ M 11185/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/7ec895a642c1c8c5a0a8778d75e36f0d/20241113",
+   "roj": "STSJ M 11185/2024",
+   "ecli": "ECLI:ES:TSJM:2024:11185",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "609/2024",
+    "Municipio": "Madrid",
+    "Ponente": "SUSANA MARIA MOLINA GUTIERREZ",
+    "Nº Recurso": "84/2024"
+   },
+   "resumen": "Despido disciplinario, se le imputa al trabajador apropiación de recursos de la empresa, transgresión de la buen fe contractual. Se plantea la calificación del despido y la posible nulidad por discriminación por razón de enfermedad.",
+   "info": []
+  },
+  {
+   "ref": "11092186",
+   "db": "AN",
+   "fecha": "20240918",
+   "titulo": "STSJ Andalucía, a 18 de septiembre de 2024 - ROJ: STSJ AND 12786/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/2fa3242fffc58d57a0a8778d75e36f0d/20241106",
+   "roj": "STSJ AND 12786/2024",
+   "ecli": "ECLI:ES:TSJAND:2024:12786",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2533/2024",
+    "Municipio": "Sevilla",
+    "Ponente": "MARIA DEL CARMEN LUCENDO GONZALEZ",
+    "Nº Recurso": "3108/2022"
+   },
+   "resumen": "a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta sentencia, el TJUE utilizará ya",
+   "info": []
+  },
+  {
+   "ref": "11095026",
+   "db": "AN",
+   "fecha": "20240911",
+   "titulo": "STSJ Andalucía, a 11 de septiembre de 2024 - ROJ: STSJ AND 13707/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/c8de98c17369ea5ea0a8778d75e36f0d/20241108",
+   "roj": "STSJ AND 13707/2024",
+   "ecli": "ECLI:ES:TSJAND:2024:13707",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2432/2024",
+    "Municipio": "Sevilla",
+    "Ponente": "RAFAEL FERNANDEZ LOPEZ",
+    "Nº Recurso": "2816/2022"
+   },
+   "resumen": "Tribunal de Justicia en la STJUE de 11 julio 2006, Chacón Navas,C-13/05 , anterior a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores,",
+   "info": []
+  },
+  {
+   "ref": "11030782",
+   "db": "AN",
+   "fecha": "20240723",
+   "titulo": "STSJ Extremadura, a 23 de julio de 2024 - ROJ: STSJ EXT 969/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/b783c32fce87d46fa0a8778d75e36f0d/20240913",
+   "roj": "STSJ EXT 969/2024",
+   "ecli": "ECLI:ES:TSJEXT:2024:969",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "499/2024",
+    "Municipio": "Cáceres",
+    "Ponente": "ALICIA CANO MURILLO",
+    "Nº Recurso": "315/2024"
+   },
+   "resumen": "EXTINCIÓN CONTRATO TEMPORAL",
+   "info": []
+  },
+  {
+   "ref": "11075475",
+   "db": "AN",
+   "fecha": "20240723",
+   "titulo": "STSJ País Vasco, a 23 de julio de 2024 - ROJ: STSJ PV 2683/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/1fb5c1d329c22f10a0a8778d75e36f0d/20241021",
+   "roj": "STSJ PV 2683/2024",
+   "ecli": "ECLI:ES:TSJPV:2024:2683",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1846/2024",
+    "Municipio": "Bilbao",
+    "Ponente": "JOSE FELIX LAJO GONZALEZ",
+    "Nº Recurso": "1607/2024"
+   },
+   "resumen": "Despido objetivo procedente. Causa organizativa. Disminución de necesidades empresariales a cubrir con el puesto del trabajador. Contratación de otros. Asunción de las mismas por otros. Discriminación por enfermedad o por discapacidad. Hechos probados.",
+   "info": []
+  },
+  {
+   "ref": "11011258",
+   "db": "AN",
+   "fecha": "20240712",
+   "titulo": "STSJ Cataluña, a 12 de julio de 2024 - ROJ: STSJ CAT 4803/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/0d82031e66390f21a0a8778d75e36f0d/20240827",
+   "roj": "STSJ CAT 4803/2024",
+   "ecli": "ECLI:ES:TSJCAT:2024:4803",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "4030/2024",
+    "Municipio": "Barcelona",
+    "Ponente": "MARIA DEL PILAR MARTIN ABELLA",
+    "Nº Recurso": "697/2024"
+   },
+   "resumen": "una perspectiva delimitada en cuanto a su finalización a corto plazo, o que dicha incapacidad puede prolongarse significativamente antes del restablecimiento de dicha persona ( TJUE 1-12-16, C-395/15). Por el contrario, si el proceso de IT es de duración media, el despido es improcedente ya que para que pueda ser calificado de nulo, por discriminatorio, es preciso que la enfermedad que sufra el trabajador pueda equipararse a discapacidad por acarrear una limitación de larga duración, en los términos establecidos por el TJUE (TSJ Asturias 15-2-22). La STS de 22/05/2020, recurso nº 2684/2017 (EDJ 2020/576606) señala: \" Pues bien, para analizar si existe o no la discriminación que en este caso se achaca a la empresa, se hace necesario afirmar la condición de discapacitado del trabajador demandante. Y llegados a este punto los únicos",
+   "info": []
+  },
+  {
+   "ref": "11075449",
+   "db": "AN",
+   "fecha": "20240709",
+   "titulo": "STSJ País Vasco, a 09 de julio de 2024 - ROJ: STSJ PV 2657/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/fac522e48a2cf4e8a0a8778d75e36f0d/20241021",
+   "roj": "STSJ PV 2657/2024",
+   "ecli": "ECLI:ES:TSJPV:2024:2657",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1691/2024",
+    "Municipio": "Bilbao",
+    "Ponente": "JOSE FELIX LAJO GONZALEZ",
+    "Nº Recurso": "1408/2024"
+   },
+   "resumen": "de una enfermedad equiparable a una discapacidad, atendiendo a la existencia de casi un año en situación de IT. Como afirma la STS 15 de septiembre de 2020, recurso 3387/2017, haciéndose eco de la doctrina del TJUE: \"Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad",
+   "info": []
+  },
+  {
+   "ref": "11036293",
+   "db": "AN",
+   "fecha": "20240708",
+   "titulo": "STSJ Galicia, a 08 de julio de 2024 - ROJ: STSJ GAL 5590/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/3044400b6c6ea6f8a0a8778d75e36f0d/20240918",
+   "roj": "STSJ GAL 5590/2024",
+   "ecli": "ECLI:ES:TSJGAL:2024:5590",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "3374/2024",
+    "Municipio": "Coruña (A)",
+    "Ponente": "HUMBERTO MARTIN MARTIN",
+    "Nº Recurso": "2776/2024"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "10995003",
+   "db": "AN",
+   "fecha": "20240628",
+   "titulo": "STSJ Cataluña, a 28 de junio de 2024 - ROJ: STSJ CAT 4680/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/e274af00aff511c8a0a8778d75e36f0d/20240809",
+   "roj": "STSJ CAT 4680/2024",
+   "ecli": "ECLI:ES:TSJCAT:2024:4680",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "3715/2024",
+    "Municipio": "Barcelona",
+    "Ponente": "ADOLFO MATIAS COLINO REY",
+    "Nº Recurso": "1416/2024"
+   },
+   "resumen": "curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta sentencia, el TJUE utilizará ya siempre el concepto de discapacidad que surge de la Convención. Así lo ha hecho en las STJUE de 18 marzo 2014, Z,",
+   "info": []
+  },
+  {
+   "ref": "11009726",
+   "db": "AN",
+   "fecha": "20240628",
+   "titulo": "STSJ Cataluña, a 28 de junio de 2024 - ROJ: STSJ CAT 4737/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/9b40aeb1602743a4a0a8778d75e36f0d/20240826",
+   "roj": "STSJ CAT 4737/2024",
+   "ecli": "ECLI:ES:TSJCAT:2024:4737",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "3718/2024",
+    "Municipio": "Barcelona",
+    "Ponente": "JAVIER NUÑEZ VARGAS",
+    "Nº Recurso": "1957/2024"
+   },
+   "resumen": "11 julio 2006, Chacón Navas, C-13/05, anterior a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta sentencia, el TJUE utilizará",
+   "info": []
+  },
+  {
+   "ref": "11009733",
+   "db": "AN",
+   "fecha": "20240627",
+   "titulo": "STSJ Cataluña, a 27 de junio de 2024 - ROJ: STSJ CAT 4744/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/4fc424c04145bf68a0a8778d75e36f0d/20240826",
+   "roj": "STSJ CAT 4744/2024",
+   "ecli": "ECLI:ES:TSJCAT:2024:4744",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "3696/2024",
+    "Municipio": "Barcelona",
+    "Ponente": "GREGORIO RUIZ RUIZ",
+    "Nº Recurso": "127/2024"
+   },
+   "resumen": "plena y efectiva en la sociedad, en igualdad de condiciones con las demás\". Y es en base a dicha consideración que el TJUE ha podido indicar que la Directiva 2000/78 debe interpretarse en la medida de lo posible de conformidad con dicha Convención de forma que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación y que tal limitación sea de larga duración. El Tribunal Supremo se refiere, como no podía ser de otra forma, a dichos criterios interpretativos, haciéndolos propios, bien que, inmediatamente y resaltando extremos de dicha doctrina, para advertir que \"....no se puede equiparar pura y simplemente el concepto discapacidad y enfermedad....(y que) la Directiva no contiene indicación alguna que sugiera que los trabajadores se encuentran protegidos por motivo de discapacidad, tan pronto como aparezca cualquier enfermedad....(y)",
+   "info": []
+  },
+  {
+   "ref": "11045114",
+   "db": "AN",
+   "fecha": "20240605",
+   "titulo": "STSJ Cataluña, a 05 de junio de 2024 - ROJ: STSJ CAT 5919/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/7bf8b10f90674b79a0a8778d75e36f0d/20240925",
+   "roj": "STSJ CAT 5919/2024",
+   "ecli": "ECLI:ES:TSJCAT:2024:5919",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "3273/2024",
+    "Municipio": "Barcelona",
+    "Ponente": "MARIA MACARENA MARTINEZ MIRANDA",
+    "Nº Recurso": "1047/2024"
+   },
+   "resumen": "a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta",
+   "info": []
+  },
+  {
+   "ref": "10971901",
+   "db": "AN",
+   "fecha": "20240604",
+   "titulo": "STSJ Galicia, a 04 de junio de 2024 - ROJ: STSJ GAL 4409/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/31997be210d8983ea0a8778d75e36f0d/20240717",
+   "roj": "STSJ GAL 4409/2024",
+   "ecli": "ECLI:ES:TSJGAL:2024:4409",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2628/2024",
+    "Municipio": "Coruña (A)",
+    "Ponente": "RICARDO PEDRO RON LATAS",
+    "Nº Recurso": "1527/2024"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "10984160",
+   "db": "AN",
+   "fecha": "20240517",
+   "titulo": "STSJ Cataluña, a 17 de mayo de 2024 - ROJ: STSJ CAT 4493/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/b0d3c3078dffbaeda0a8778d75e36f0d/20240730",
+   "roj": "STSJ CAT 4493/2024",
+   "ecli": "ECLI:ES:TSJCAT:2024:4493",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2837/2024",
+    "Municipio": "Barcelona",
+    "Ponente": "EMILIO GARCIA OLLES",
+    "Nº Recurso": "883/2024"
+   },
+   "resumen": "enero 2018 (\"Ruiz Conejero\"), y de 11 septiembre 2019, declara el Tribunal Supremo, según se venía diciendo, que \"la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración\", que el concepto de discapacidad según el Tribunal de la Unión es el del artículo 1 de la Convención de Naciones Unidas sobre los derechos de las personas con discapacidad, esto es, \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta",
+   "info": []
+  },
+  {
+   "ref": "10934680",
+   "db": "AN",
+   "fecha": "20240502",
+   "titulo": "STSJ Galicia, a 02 de mayo de 2024 - ROJ: STSJ GAL 3210/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/7ac6ef95ba8c2296a0a8778d75e36f0d/20240618",
+   "roj": "STSJ GAL 3210/2024",
+   "ecli": "ECLI:ES:TSJGAL:2024:3210",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2022/2024",
+    "Municipio": "Coruña (A)",
+    "Ponente": "LUIS FERNANDO DE CASTRO MEJUTO",
+    "Nº Recurso": "1366/2024"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "10964197",
+   "db": "AN",
+   "fecha": "20240502",
+   "titulo": "STSJ Andalucía, a 02 de mayo de 2024 - ROJ: STSJ AND 3044/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/640c7e44c70a9a52a0a8778d75e36f0d/20240711",
+   "roj": "STSJ AND 3044/2024",
+   "ecli": "ECLI:ES:TSJAND:2024:3044",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1051/2024",
+    "Municipio": "Granada",
+    "Ponente": "FERNANDO OLIET PALA",
+    "Nº Recurso": "1196/2023"
+   },
+   "resumen": "judicial comunitaria de la que es exponente la STS de 15 de marzo de 2018. Y a juicio de la misma ,no obsta a que la enfermedad que comporte una discapacidad a largo plazo ,esta incluida como discapacidad y por tanto protegida por la Directiva . En este sentido la STS 4ª trae a colación la STJUE de 11 de abril de 2013, HK Danmark, C-335/11 y 337/11 \"Ring y Werge\") en la que el Tribunal de la Unión empieza a considerar que la enfermedad, puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración ,con lo que se produce un importante replanteamiento de esta cuestión al equiparar o asimilar ,por tanto la enfermedad de larga duracion con la discapacidad con la consiguiente consecuencia de que en estos casos el despido deba ser calificado como nulo . Y en esta STS de 15 de marzo de 2018",
+   "info": []
+  },
+  {
+   "ref": "10997356",
+   "db": "AN",
+   "fecha": "20240502",
+   "titulo": "STSJ Comunidad Valenciana, a 02 de mayo de 2024 - ROJ: STSJ CV 3688/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/45fd2ee3eab976dea0a8778d75e36f0d/20240812",
+   "roj": "STSJ CV 3688/2024",
+   "ecli": "ECLI:ES:TSJCV:2024:3688",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1265/2024",
+    "Municipio": "Valencia",
+    "Ponente": "MIGUEL ANGEL BELTRAN ALEU",
+    "Nº Recurso": "3556/2023"
+   },
+   "resumen": "de 11 julio 2006, Chacón Navas,C-13/05 (TJCE 2006, 192) , anterior a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\".",
+   "info": []
+  },
+  {
+   "ref": "10951104",
+   "db": "AN",
+   "fecha": "20240430",
+   "titulo": "STSJ País Vasco, a 30 de abril de 2024 - ROJ: STSJ PV 1461/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/d675fb4febbd2293a0a8778d75e36f0d/20240701",
+   "roj": "STSJ PV 1461/2024",
+   "ecli": "ECLI:ES:TSJPV:2024:1461",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1063/2024",
+    "Municipio": "Bilbao",
+    "Ponente": "JOSE FELIX LAJO GONZALEZ",
+    "Nº Recurso": "552/2024"
+   },
+   "resumen": "nacional que permite al empresario despedir a un trabajador debido a las faltas de asistencia de éste al trabajo, aun justificadas pero intermitentes, cuando tales ausencias sean consecuencia de enfermedades atribuibles a la discapacidad de ese trabajador, salvo que dicha normativa tenga la finalidad legítima de combatir el absentismo y no vaya más allá de lo necesario para alcanzar esa finalidad, lo cual corresponde evaluar al órgano jurisdiccional remitente\". Como afirma la STS 15 de septiembre de 2020, recurso 3387/2017: \"Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada",
+   "info": []
+  },
+  {
+   "ref": "11073085",
+   "db": "AN",
+   "fecha": "20240429",
+   "titulo": "STSJ Cataluña, a 29 de abril de 2024 - ROJ: STSJ CAT 6621/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/864e0277c6d4c568a0a8778d75e36f0d/20241018",
+   "roj": "STSJ CAT 6621/2024",
+   "ecli": "ECLI:ES:TSJCAT:2024:6621",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2506/2024",
+    "Municipio": "Barcelona",
+    "Ponente": "JAVIER NUÑEZ VARGAS",
+    "Nº Recurso": "290/2024"
+   },
+   "resumen": "supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta sentencia, el TJUE utilizará ya siempre el concepto de discapacidad que surge de la Convención. Así lo ha hecho en las STJUE de 18 marzo 2014, Z, C-363/12;",
+   "info": []
+  },
+  {
+   "ref": "10938409",
+   "db": "AN",
+   "fecha": "20240425",
+   "titulo": "STSJ Andalucía, a 25 de abril de 2024 - ROJ: STSJ AND 2354/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/91deb76f7cd5de1ea0a8778d75e36f0d/20240620",
+   "roj": "STSJ AND 2354/2024",
+   "ecli": "ECLI:ES:TSJAND:2024:2354",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "928/2024",
+    "Municipio": "Granada",
+    "Ponente": "FRANCISCO JOSE VILLAR DEL MORAL",
+    "Nº Recurso": "1218/2023"
+   },
+   "resumen": "Despido improcedente, rechazando la nulidad por enfermedad",
+   "info": []
+  },
+  {
+   "ref": "10919063",
+   "db": "AN",
+   "fecha": "20240417",
+   "titulo": "STSJ Cataluña, a 17 de abril de 2024 - ROJ: STSJ CAT 2790/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/6903c1403cb76840a0a8778d75e36f0d/20240605",
+   "roj": "STSJ CAT 2790/2024",
+   "ecli": "ECLI:ES:TSJCAT:2024:2790",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2278/2024",
+    "Municipio": "Barcelona",
+    "Ponente": "MARIA MACARENA MARTINEZ MIRANDA",
+    "Nº Recurso": "5313/2023"
+   },
+   "resumen": "Despido disciplinario por faltas de asistencia y malos tratos de palabra en contexto de inimputabilidad por razón del cuadro sicótico que presentaba el sancionado. Nulidad del despido: la discapacidad y discriminación por error. Neutralización del indicio",
+   "info": []
+  },
+  {
+   "ref": "10912414",
+   "db": "AN",
+   "fecha": "20240408",
+   "titulo": "STSJ Madrid, a 08 de abril de 2024 - ROJ: STSJ M 4125/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/875ced555ba7a75ea0a8778d75e36f0d/20240530",
+   "roj": "STSJ M 4125/2024",
+   "ecli": "ECLI:ES:TSJM:2024:4125",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "312/2024",
+    "Municipio": "Madrid",
+    "Ponente": "YOLANDA MARTINEZ ALVAREZ",
+    "Nº Recurso": "791/2023"
+   },
+   "resumen": "sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta sentencia, el TJUE utilizará ya siempre el concepto de discapacidad que surge de la Convención. Así lo ha hecho en las STJUE de 18 marzo 2014,",
+   "info": []
+  },
+  {
+   "ref": "10937758",
+   "db": "AN",
+   "fecha": "20240405",
+   "titulo": "STSJ Cataluña, a 05 de abril de 2024 - ROJ: STSJ CAT 3099/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/41a1eb8f8d372c11a0a8778d75e36f0d/20240620",
+   "roj": "STSJ CAT 3099/2024",
+   "ecli": "ECLI:ES:TSJCAT:2024:3099",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2021/2024",
+    "Municipio": "Barcelona",
+    "Ponente": "GREGORIO RUIZ RUIZ",
+    "Nº Recurso": "5518/2023"
+   },
+   "resumen": "puedan impedir su participación plena y efectiva en la sociedad, en igualdad de condiciones con las demás\". Y es en base a dicha consideración que el TJUE ha podido indicar que la Directiva 2000/78 debe interpretarse en la medida de lo posible de conformidad con dicha Convención de forma que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación y siempre que tal limitación sea de larga duración. El Tribunal Supremo se refiere, como no podía ser de otra forma, a dichos criterios interpretativos, haciéndolos propios, bien que, inmediatamente y resaltando extremos de dicha doctrina, advirtiendo que \"....no se puede equiparar pura y simplemente el concepto discapacidad y enfermedad....(ya que) la Directiva no contiene indicación alguna que sugiera que los trabajadores se encuentran protegidos por motivo de discapacidad, tan pronto como",
+   "info": []
+  },
+  {
+   "ref": "10906141",
+   "db": "AN",
+   "fecha": "20240311",
+   "titulo": "STSJ Cataluña, a 11 de marzo de 2024 - ROJ: STSJ CAT 2475/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/331ff74a1b11c996a0a8778d75e36f0d/20240524",
+   "roj": "STSJ CAT 2475/2024",
+   "ecli": "ECLI:ES:TSJCAT:2024:2475",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1484/2024",
+    "Municipio": "Barcelona",
+    "Ponente": "RAUL URIA FERNANDEZ",
+    "Nº Recurso": "5701/2023"
+   },
+   "resumen": "interesado en la fecha en la que se adopta contra él el acto supuestamente discriminatorio\" ( SSTJUE de 1 de diciembre de 2016, Daouidi, C- 395/15, EU:C:2016:917, apartado 53 y 11 de septiembre de 2019, DW, C-397/18). - \" La enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración\" ( STS 22/05/2020) - La duración de la situación de la incapacidad temporal posterior al despido, o la ulterior calificación de una eventual incapacidad permanente, no tienen influencia en la calificación de la situación como de discapacidad, dado que debe estarse a la situación concurrente el día del despido, y \" las garantías antidiscriminatorias no están condicionadas a la calificación legal de la capacidad",
+   "info": []
+  },
+  {
+   "ref": "10936949",
+   "db": "AN",
+   "fecha": "20240306",
+   "titulo": "STSJ Andalucía, a 06 de marzo de 2024 - ROJ: STSJ AND 1712/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/94169c0e78494964a0a8778d75e36f0d/20240619",
+   "roj": "STSJ AND 1712/2024",
+   "ecli": "ECLI:ES:TSJAND:2024:1712",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "740/2024",
+    "Municipio": "Sevilla",
+    "Ponente": "MARIA DE LOS DOLORES MARTIN CABRERA",
+    "Nº Recurso": "701/2022"
+   },
+   "resumen": "carácter duradero de la limitación debe examinarse con respecto al estado de incapacidad del interesado en la fecha en la que se adopta contra él el acto supuestamente discriminatorio \" ( SSTJUE de 1 de diciembre de 2016, Daouidi, C- 395/15 , EU:C:2016:917 , apartado 53 y 11 de septiembre de 2019, DW, C-397/18 ). - \" La enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración \" ( STS 22/05/2020 ) - La duración de la situación de la incapacidad temporal posterior al despido, o la ulterior calificación de una eventual incapacidad permanente, no tienen influencia en la calificación de la situación como de discapacidad, dado que debe estarse a la situación concurrente el día del despido, y \" las garantías antidiscriminatorias",
+   "info": []
+  },
+  {
+   "ref": "10923166",
+   "db": "AN",
+   "fecha": "20240305",
+   "titulo": "STSJ País Vasco, a 05 de marzo de 2024 - ROJ: STSJ PV 768/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/1f139c08aedc4693a0a8778d75e36f0d/20240607",
+   "roj": "STSJ PV 768/2024",
+   "ecli": "ECLI:ES:TSJPV:2024:768",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "603/2024",
+    "Municipio": "Bilbao",
+    "Ponente": "JOSE FELIX LAJO GONZALEZ",
+    "Nº Recurso": "110/2024"
+   },
+   "resumen": "Despido objetivo. Ineptitud sobrevenida. Ausencia de ajustes razonables. Denegación de incapacidad permanente. Discriminación por discapacidad. Indemnización por vulneración derechos fundamentales. Reforma de los hechos probados: correos electrónicos.",
+   "info": []
+  },
+  {
+   "ref": "10871969",
+   "db": "AN",
+   "fecha": "20240227",
+   "titulo": "STSJ Murcia, a 27 de febrero de 2024 - ROJ: STSJ MU 433/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/7f721ace2ad4bd3fa0a8778d75e36f0d/20240422",
+   "roj": "STSJ MU 433/2024",
+   "ecli": "ECLI:ES:TSJMU:2024:433",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "230/2024",
+    "Municipio": "Murcia",
+    "Ponente": "JUANA VERA MARTINEZ",
+    "Nº Recurso": "800/2023"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "10868842",
+   "db": "AN",
+   "fecha": "20240220",
+   "titulo": "STSJ Murcia, a 20 de febrero de 2024 - ROJ: STSJ MU 403/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/5eedebaea1f64f00a0a8778d75e36f0d/20240418",
+   "roj": "STSJ MU 403/2024",
+   "ecli": "ECLI:ES:TSJMU:2024:403",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "212/2024",
+    "Municipio": "Murcia",
+    "Ponente": "JUANA VERA MARTINEZ",
+    "Nº Recurso": "768/2023"
+   },
+   "resumen": "Desistimiento empresarial de la relación laboral durante el periodo de prueba. Se plantea si tal decisión es un despido y si existe vulneración de derechos fundamentales, discriminación al haber estado la actora de baja.",
+   "info": []
+  },
+  {
+   "ref": "10863932",
+   "db": "AN",
+   "fecha": "20240219",
+   "titulo": "STSJ Galicia, a 19 de febrero de 2024 - ROJ: STSJ GAL 1557/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/70761bfa08ba8275a0a8778d75e36f0d/20240415",
+   "roj": "STSJ GAL 1557/2024",
+   "ecli": "ECLI:ES:TSJGAL:2024:1557",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "936/2024",
+    "Municipio": "Coruña (A)",
+    "Ponente": "LUIS FERNANDO DE CASTRO MEJUTO",
+    "Nº Recurso": "5100/2023"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "10902740",
+   "db": "AN",
+   "fecha": "20240216",
+   "titulo": "SJSO Albacete, a 16 de febrero de 2024 - ROJ: SJSO 263/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/b3cfabeed38cdfd4a0a8778d75e36f0d/20240522",
+   "roj": "SJSO 263/2024",
+   "ecli": "ECLI:ES:JSO:2024:263",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "55/2024",
+    "Municipio": "Albacete",
+    "Ponente": "RAMON GONZALEZ DE LA ALEJA GONZALEZ DE LA ALEJA",
+    "Nº Recurso": "460/2023"
+   },
+   "resumen": "TUTELA DCHOS.FUND.",
+   "info": []
+  },
+  {
+   "ref": "10839638",
+   "db": "AN",
+   "fecha": "20240216",
+   "titulo": "STSJ Galicia, a 16 de febrero de 2024 - ROJ: STSJ GAL 1201/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/374a5b6bba4cceb4a0a8778d75e36f0d/20240321",
+   "roj": "STSJ GAL 1201/2024",
+   "ecli": "ECLI:ES:TSJGAL:2024:1201",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "928/2024",
+    "Municipio": "Coruña (A)",
+    "Ponente": "LUIS FERNANDO DE CASTRO MEJUTO",
+    "Nº Recurso": "5414/2023"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "10977255",
+   "db": "AN",
+   "fecha": "20240215",
+   "titulo": "STSJ Andalucía, a 15 de febrero de 2024 - ROJ: STSJ AND 4363/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/c33a03720374de0fa0a8778d75e36f0d/20240722",
+   "roj": "STSJ AND 4363/2024",
+   "ecli": "ECLI:ES:TSJAND:2024:4363",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "355/2024",
+    "Municipio": "Granada",
+    "Ponente": "FRANCISCO JOSE VILLAR DEL MORAL",
+    "Nº Recurso": "856/2023"
+   },
+   "resumen": "Unidas sobre los derechos de las personas con discapacidad]. Era ésta una precisión respecto de la delimitación conceptual que había examinado el Tribunal de Justicia en la STJUE de 11 julio 2006, Chacón Navas,C-13/05, anterior a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que",
+   "info": []
+  },
+  {
+   "ref": "10831587",
+   "db": "AN",
+   "fecha": "20240131",
+   "titulo": "STSJ Madrid, a 31 de enero de 2024 - ROJ: STSJ M 1269/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/4b97cb2148cab824a0a8778d75e36f0d/20240314",
+   "roj": "STSJ M 1269/2024",
+   "ecli": "ECLI:ES:TSJM:2024:1269",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "110/2024",
+    "Municipio": "Madrid",
+    "Ponente": "YOLANDA MARTINEZ ALVAREZ",
+    "Nº Recurso": "565/2023"
+   },
+   "resumen": "había examinado el Tribunal de Justicia en la STJUE de 11 julio 2006, Chacón Navas,C-13/05 , anterior a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los",
+   "info": []
+  },
+  {
+   "ref": "10848830",
+   "db": "AN",
+   "fecha": "20240130",
+   "titulo": "STSJ Cataluña, a 30 de enero de 2024 - ROJ: STSJ CAT 607/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/26798fb0f0b104d0a0a8778d75e36f0d/20240402",
+   "roj": "STSJ CAT 607/2024",
+   "ecli": "ECLI:ES:TSJCAT:2024:607",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "419/2024",
+    "Municipio": "Barcelona",
+    "Ponente": "MIGUEL ANGEL PURCALLA BONILLA",
+    "Nº Recurso": "5211/2023"
+   },
+   "resumen": "C:2006:456 ), anterior en el tiempo a la incorporación de la Convención sobre los derechos de las personas con discapacidad (CDPD) al ordenamiento jurídico de la UE. Ello supone que la enfermedad, ya sea curable o incurable, puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración.Y en este punto la parte dispositiva de la STJUE de fecha 11-4-2013, dictada en el asunto HK Danmark, C-335/11 y C-337/11 (ECLI: EU:C:2013:222 ), ha establecido y se transcribe su tenor literal que \"el concepto de \"discapacidad\" a que se refiere la Directiva 2000/78/CE del Consejo , de 27 de noviembre, relativa al establecimiento",
+   "info": []
+  },
+  {
+   "ref": "10861853",
+   "db": "AN",
+   "fecha": "20240129",
+   "titulo": "STSJ Cataluña, a 29 de enero de 2024 - ROJ: STSJ CAT 1498/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/8d1125d3a7facfaea0a8778d75e36f0d/20240412",
+   "roj": "STSJ CAT 1498/2024",
+   "ecli": "ECLI:ES:TSJCAT:2024:1498",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "415/2024",
+    "Municipio": "Barcelona",
+    "Ponente": "ADOLFO MATIAS COLINO REY",
+    "Nº Recurso": "3564/2023"
+   },
+   "resumen": "la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta sentencia, el TJUE utilizará ya siempre el concepto de",
+   "info": []
+  },
+  {
+   "ref": "10972091",
+   "db": "AN",
+   "fecha": "20240125",
+   "titulo": "STSJ Andalucía, a 25 de enero de 2024 - ROJ: STSJ AND 3608/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/793818c1d407567ca0a8778d75e36f0d/20240717",
+   "roj": "STSJ AND 3608/2024",
+   "ecli": "ECLI:ES:TSJAND:2024:3608",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "164/2024",
+    "Municipio": "Granada",
+    "Ponente": "FERNANDO OLIET PALA",
+    "Nº Recurso": "735/2023"
+   },
+   "resumen": "de baja en el trabajo y la consiguiente pérdida para la empresa de interés productivo en el trabajador ( SSTS de 22 de septiembre de 2008, 22 de enero de 2008 y 22 de noviembre de 2007). Y la jurisprudencia social ha acogido la doctrina judicial comunitaria de la que es exponente la STS de 15 de marzo de 2018. Y a juicio de la misma ,no obsta a que la enfermedad que comporte una discapacidad a largo plazo ,esta incluida como discapacidad y por tanto protegida por la Directiva . En este sentido la STS 4ª trae a colación la STJUE de 11 de abril de 2013, HK Danmark, C-335/11 y 337/11 \"Ring y Werge\") en la que el Tribunal de la Unión empieza a considerar que la enfermedad, puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración ,con lo que se",
+   "info": []
+  },
+  {
+   "ref": "10853208",
+   "db": "AN",
+   "fecha": "20240125",
+   "titulo": "STSJ Canarias, a 25 de enero de 2024 - ROJ: STSJ ICAN 148/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/65b660769d8eec45a0a8778d75e36f0d/20240404",
+   "roj": "STSJ ICAN 148/2024",
+   "ecli": "ECLI:ES:TSJICAN:2024:148",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "96/2024",
+    "Municipio": "Palmas de Gran Canaria (Las)",
+    "Ponente": "JAVIER ERCILLA GARCIA",
+    "Nº Recurso": "1312/2023"
+   },
+   "resumen": "las personas con discapacidad incluyen a aquellas que tengan deficiencias físicas, mentales, intelectuales o sensoriales a largo plazo que, al interactuar con diversas barreras, puedan impedir su participación plena y efectiva en la sociedad, en igualdad de condiciones con las demás\". Por consiguiente, la Directiva 2000/78 , que carece de una definición de discapacidad, debe interpretarse en la medida de lo posible de conformidad con dicha Convención. Era ésta una precisión respecto de la delimitación conceptual que había examinado el Tribunal de Justicia en la STJUE de 11 julio 2006, Chacón Navas,C-13/05, anterior a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de",
+   "info": []
+  },
+  {
+   "ref": "10862903",
+   "db": "AN",
+   "fecha": "20240118",
+   "titulo": "STSJ Andalucía, a 18 de enero de 2024 - ROJ: STSJ AND 426/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/11fd909de5f40079a0a8778d75e36f0d/20240412",
+   "roj": "STSJ AND 426/2024",
+   "ecli": "ECLI:ES:TSJAND:2024:426",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "148/2024",
+    "Municipio": "Sevilla",
+    "Ponente": "AURORA BARRERO RODRIGUEZ",
+    "Nº Recurso": "4565/2021"
+   },
+   "resumen": "a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta sentencia, el TJUE utilizará ya siempre el concepto de discapacidad que surge de la Convención.",
+   "info": []
+  },
+  {
+   "ref": "10821912",
+   "db": "AN",
+   "fecha": "20240112",
+   "titulo": "STSJ Madrid, a 12 de enero de 2024 - ROJ: STSJ M 398/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/6a3909c2086f9ea4a0a8778d75e36f0d/20240306",
+   "roj": "STSJ M 398/2024",
+   "ecli": "ECLI:ES:TSJM:2024:398",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "19/2024",
+    "Municipio": "Madrid",
+    "Ponente": "MARIA OFELIA RUIZ PONTONES",
+    "Nº Recurso": "682/2023"
+   },
+   "resumen": "Despido objetivo por causas organizativas, se alega vulneración de derechos fundamentales, acoso laboral y discriminación por enfermedad. Se plantea la nulidad del despido.",
+   "info": []
+  },
+  {
+   "ref": "10831297",
+   "db": "AN",
+   "fecha": "20240112",
+   "titulo": "STSJ Cataluña, a 12 de enero de 2024 - ROJ: STSJ CAT 425/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/05830ea5e2337714a0a8778d75e36f0d/20240314",
+   "roj": "STSJ CAT 425/2024",
+   "ecli": "ECLI:ES:TSJCAT:2024:425",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "105/2024",
+    "Municipio": "Barcelona",
+    "Ponente": "JAUME GONZALEZ CALVET",
+    "Nº Recurso": "2653/2023"
+   },
+   "resumen": "jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta sentencia, el TJUE utilizará ya siempre el concepto de discapacidad que surge",
+   "info": []
+  },
+  {
+   "ref": "10853175",
+   "db": "AN",
+   "fecha": "20240111",
+   "titulo": "STSJ Canarias, a 11 de enero de 2024 - ROJ: STSJ ICAN 107/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/018aa0b1f4e2f4e7a0a8778d75e36f0d/20240404",
+   "roj": "STSJ ICAN 107/2024",
+   "ecli": "ECLI:ES:TSJICAN:2024:107",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "37/2024",
+    "Municipio": "Palmas de Gran Canaria (Las)",
+    "Ponente": "JAVIER ERCILLA GARCIA",
+    "Nº Recurso": "1258/2023"
+   },
+   "resumen": "que había examinado el Tribunal de Justicia en la STJUE de 11 julio 2006, Chacón Navas, C-13/05, anterior a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación",
+   "info": []
+  },
+  {
+   "ref": "10831298",
+   "db": "AN",
+   "fecha": "20240111",
+   "titulo": "STSJ Cataluña, a 11 de enero de 2024 - ROJ: STSJ CAT 427/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/ec12d4b8ec809549a0a8778d75e36f0d/20240314",
+   "roj": "STSJ CAT 427/2024",
+   "ecli": "ECLI:ES:TSJCAT:2024:427",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "101/2024",
+    "Municipio": "Barcelona",
+    "Ponente": "GREGORIO RUIZ RUIZ",
+    "Nº Recurso": "4599/2023"
+   },
+   "resumen": "a aquellas que tengan deficiencias físicas, mentales, intelectuales o sensoriales a largo plazo que, al interactuar con diversas barreras, puedan impedir su participación plena y efectiva en la sociedad, en igualdad de condiciones con las demás\"....(y que) por consiguiente, la Directiva 2000/78, que carece de una definición de discapacidad, debe interpretarse en la medida de lo posible de conformidad con dicha Convención...(lo que) supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración....(siendo así que) esta Sala IV del Tribunal Supremo asumió la doctrina de la STJUE \"Ring\" en la STS/4ª de 3 mayo 2016 (rcud. 3348/2014) y ha acudido a la que se desarrolla en la STJUE Daouidi en ocasiones posteriores ( STS/4ª de 22 febrero 2018 -rcud. 160/2016-,",
+   "info": []
+  },
+  {
+   "ref": "10861464",
+   "db": "AN",
+   "fecha": "20240110",
+   "titulo": "STSJ Andalucía, a 10 de enero de 2024 - ROJ: STSJ AND 321/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/1cd1c3c1df01e3f2a0a8778d75e36f0d/20240411",
+   "roj": "STSJ AND 321/2024",
+   "ecli": "ECLI:ES:TSJAND:2024:321",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "27/2024",
+    "Municipio": "Sevilla",
+    "Ponente": "MARIA AMELIA LERDO DE TEJADA PAGONABARRAGA",
+    "Nº Recurso": "4642/2021"
+   },
+   "resumen": "a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta sentencia, el TJUE utilizará ya",
+   "info": []
+  },
+  {
+   "ref": "10776424",
+   "db": "TS",
+   "fecha": "20240109",
+   "titulo": "ATS, a 09 de enero de 2024 - ROJ: ATS 377/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/14f516b7a352d2eda0a8778d75e36f0d/20240129",
+   "roj": "ATS 377/2024",
+   "ecli": "ECLI:ES:TS:2024:377A",
+   "sala": "Sala de lo Social",
+   "datos": {
+    "Municipio": "Madrid",
+    "Ponente": "IGNACIO GARCIA-PERROTE ESCARTIN",
+    "Nº Recurso": "4815/2022"
+   },
+   "resumen": "Despido objetivo por ineptitud sobrevenida ex art. 52 a) ET. Falta de contradicción.",
+   "info": []
+  },
+  {
+   "ref": "10764070",
+   "db": "AN",
+   "fecha": "20231221",
+   "titulo": "STSJ Madrid, a 21 de diciembre de 2023 - ROJ: STSJ M 14280/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/808d9c5766c27dcaa0a8778d75e36f0d/20240118",
+   "roj": "STSJ M 14280/2023",
+   "ecli": "ECLI:ES:TSJM:2023:14280",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "750/2023",
+    "Municipio": "Madrid",
+    "Ponente": "MARIA BEGOÑA GARCIA ALVAREZ",
+    "Nº Recurso": "546/2023"
+   },
+   "resumen": "Despido objetivo por ineptitud sobrevenida. Se plantea si debe declarase la nulidad por vulneración de derechos fundamentales, vulneración del derecho a la garantía de indemnidad y discriminación por razón discapacidad o procedente por concurrir la causa",
+   "info": []
+  },
+  {
+   "ref": "10872164",
+   "db": "AN",
+   "fecha": "20231221",
+   "titulo": "STSJ Canarias, a 21 de diciembre de 2023 - ROJ: STSJ ICAN 4517/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/a62c73db7e261be1a0a8778d75e36f0d/20240422",
+   "roj": "STSJ ICAN 4517/2023",
+   "ecli": "ECLI:ES:TSJICAN:2023:4517",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1798/2023",
+    "Municipio": "Palmas de Gran Canaria (Las)",
+    "Ponente": "GLORIA POYATOS MATAS",
+    "Nº Recurso": "690/2023"
+   },
+   "resumen": "31 días de duración. Por tanto, sin necesidad de entrar a analizar las características de la patología que motivó la situación de IT de la trabajadora (las cuales tampoco se han puesto de manifiesto en la demanda inicial), quedado claro para el Juzgador, y para esta Sala revisora, que la \"enfermedad\" sufrida por la misma, no puede equipararse a \"discapacidad\" a efectos del presente despido. Por tanto, en el caso de autos, la mera baja médica de la actora, por sí misma, no puede erigirse en causa suficiente para que pueda tildarse de nulo el despido, pues ello equivaldría a la casi automática declaración de nulidad de todo despido acaecido durante la situación de IT, con lo que se produciría una especie de blindaje de todo trabajador en baja médica, frente a los mecanismos extintivos patronales, en particular de los despidos disciplinarios improcedentes. El",
+   "info": []
+  },
+  {
+   "ref": "10806509",
+   "db": "AN",
+   "fecha": "20231220",
+   "titulo": "STSJ Galicia, a 20 de diciembre de 2023 - ROJ: STSJ GAL 8762/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/3f3899abbf1553e6a0a8778d75e36f0d/20240222",
+   "roj": "STSJ GAL 8762/2023",
+   "ecli": "ECLI:ES:TSJGAL:2023:8762",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "5706/2023",
+    "Municipio": "Coruña (A)",
+    "Ponente": "BEATRIZ RAMA INSUA",
+    "Nº Recurso": "3782/2023"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "10772700",
+   "db": "AN",
+   "fecha": "20231214",
+   "titulo": "STSJ Cataluña, a 14 de diciembre de 2023 - ROJ: STSJ CAT 11371/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/bf0b25f93d52b5b3a0a8778d75e36f0d/20240125",
+   "roj": "STSJ CAT 11371/2023",
+   "ecli": "ECLI:ES:TSJCAT:2023:11371",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "7090/2023",
+    "Municipio": "Barcelona",
+    "Ponente": "RAUL URIA FERNANDEZ",
+    "Nº Recurso": "5137/2023"
+   },
+   "resumen": "Despido: nulidad por vulneración de derechos fundamentales. La enfermedad y discapacidad como causa de la misma y los efectos a derivar de la Ley 15/2022. La garantía de indemnidad y el despido pluricausal: incumplimientos sancionados. El daño moral.",
+   "info": []
+  },
+  {
+   "ref": "10861226",
+   "db": "AN",
+   "fecha": "20231213",
+   "titulo": "STSJ Andalucía, a 13 de diciembre de 2023 - ROJ: STSJ AND 9766/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/1edee8ec486f2764a0a8778d75e36f0d/20240411",
+   "roj": "STSJ AND 9766/2023",
+   "ecli": "ECLI:ES:TSJAND:2023:9766",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "3357/2023",
+    "Municipio": "Sevilla",
+    "Ponente": "CARLOS MANCHO SANCHEZ",
+    "Nº Recurso": "2829/2023"
+   },
+   "resumen": "en la STJUE de 11 julio 2006, Chacón Navas, C-13/05, anterior a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". El Tribunal",
+   "info": []
+  },
+  {
+   "ref": "10804960",
+   "db": "AN",
+   "fecha": "20231212",
+   "titulo": "STSJ Extremadura, a 12 de diciembre de 2023 - ROJ: STSJ EXT 1342/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/503606feaeacc034a0a8778d75e36f0d/20240221",
+   "roj": "STSJ EXT 1342/2023",
+   "ecli": "ECLI:ES:TSJEXT:2023:1342",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "654/2023",
+    "Municipio": "Cáceres",
+    "Ponente": "JOSE ANTONIO HERNANDEZ REDONDO",
+    "Nº Recurso": "489/2023"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "10772669",
+   "db": "AN",
+   "fecha": "20231212",
+   "titulo": "STSJ Cataluña, a 12 de diciembre de 2023 - ROJ: STSJ CAT 11340/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/5d27dd6c0aa783f2a0a8778d75e36f0d/20240125",
+   "roj": "STSJ CAT 11340/2023",
+   "ecli": "ECLI:ES:TSJCAT:2023:11340",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "7034/2023",
+    "Municipio": "Barcelona",
+    "Ponente": "IGNACIO MARIA PALOS PEÑARROYA",
+    "Nº Recurso": "3732/2023"
+   },
+   "resumen": "2006, Chacón Navas,C-13/05 , anterior a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\".",
+   "info": []
+  },
+  {
+   "ref": "10762964",
+   "db": "AN",
+   "fecha": "20231204",
+   "titulo": "STSJ Madrid, a 04 de diciembre de 2023 - ROJ: STSJ M 13457/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/bcb2e236f749cee7a0a8778d75e36f0d/20240117",
+   "roj": "STSJ M 13457/2023",
+   "ecli": "ECLI:ES:TSJM:2023:13457",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "699/2023",
+    "Municipio": "Madrid",
+    "Ponente": "ANA MARIA ORELLANA CANO",
+    "Nº Recurso": "542/2023"
+   },
+   "resumen": "la Sala de lo Social del Tribunal Supremo de 2 de febrero de 2022 (Rcud 1124/2019), como la incapacidad temporal del actor no ha quedado acreditado que derive de una enfermedad duradera, ya que causó baja por trombosis cerebral con infarto cerebro y, agotada el 19 de abril de 2021 la duración máxima de 365 días de incapacidad temporal, la Dirección Provincial del Instituto Nacional de la Seguridad Social resolvió el 22 de abril de 2021 conceder prórroga de la prestación por un plazo máximo de hasta 180 días, estableciéndose la siguiente revisión a partir del 21 de julio de 2021, no puede equipararse a discapacidad y, por ende, no se aprecia que el despido del actor se haya llevado a cabo con vulneración del derecho a la igualdad y a la integridad físicas del trabajador. Por lo tanto, se desestima este motivo de suplicación. SEXTO: La parte recurrente",
+   "info": []
+  },
+  {
+   "ref": "10753653",
+   "db": "AN",
+   "fecha": "20231130",
+   "titulo": "STSJ Extremadura, a 30 de noviembre de 2023 - ROJ: STSJ EXT 1272/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/849b9c6895f04541a0a8778d75e36f0d/20240110",
+   "roj": "STSJ EXT 1272/2023",
+   "ecli": "ECLI:ES:TSJEXT:2023:1272",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "619/2023",
+    "Municipio": "Cáceres",
+    "Ponente": "JOSE ANTONIO HERNANDEZ REDONDO",
+    "Nº Recurso": "540/2023"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "10934801",
+   "db": "AN",
+   "fecha": "20231123",
+   "titulo": "STSJ Andalucía, a 23 de noviembre de 2023 - ROJ: STSJ AND 16325/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/eb8035b24e97d8cea0a8778d75e36f0d/20240618",
+   "roj": "STSJ AND 16325/2023",
+   "ecli": "ECLI:ES:TSJAND:2023:16325",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2194/2023",
+    "Municipio": "Granada",
+    "Ponente": "MARIA MILAGROSA VELASTEGUI GALISTEO",
+    "Nº Recurso": "9/2023"
+   },
+   "resumen": "discapacidad incluyen a aquellas que tengan deficiencias físicas, mentales, intelectuales o sensoriales a largo plazo que, al interactuar con diversas barreras, puedan impedir su participación plena y efectiva en la sociedad, en igualdad de condiciones con las demás\". Por consiguiente, la Directiva 2000/78, que carece de una definición de discapacidad, debe interpretarse en la medida de lo posible de conformidad con dicha Convención. Era ésta una precisión respecto de la de limitación conceptual que había examinado el Tribunal de Justicia en la STJUE de 11 julio 2006, Chacón Navas, C-13/05, anterior a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración.",
+   "info": []
+  },
+  {
+   "ref": "10746428",
+   "db": "AN",
+   "fecha": "20231120",
+   "titulo": "STSJ Cataluña, a 20 de noviembre de 2023 - ROJ: STSJ CAT 10296/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/8ddc0fc87c8ad58aa0a8778d75e36f0d/20240103",
+   "roj": "STSJ CAT 10296/2023",
+   "ecli": "ECLI:ES:TSJCAT:2023:10296",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "6600/2023",
+    "Municipio": "Barcelona",
+    "Ponente": "SARA MARIA POSE VIDAL",
+    "Nº Recurso": "3644/2023"
+   },
+   "resumen": "etc..., por lo que en relación con la pretendida vulneración de la garantía de indemnidad debe rechazarse de plano la misma. Idéntica suerte ha de correr la pretensión de nulidad vinculada a la situación de IT de la recurrente, dado que, como bien señala la sentencia de instancia, no es posible equiparar enfermedad con discapacidad, tal como de forma reiterada ha establecido, tanto la doctrina del TJUE, como la de la Sala IV del Tribunal Supremo, siendo de aplicación el criterio expresado, entre otras, en Sentencia n º 387/2020, de 22 de mayo, recordando que la mera situación de IT no puede servir para llevar a considerar al trabajador como afecto de una discapacidad como factor de protección frente a la discriminación. La enfermedad, sea curable o incurable, puede equipararse a discapacidad si acarrea limitación, siempre que, además, esa limitación",
+   "info": []
+  },
+  {
+   "ref": "10746373",
+   "db": "AN",
+   "fecha": "20231108",
+   "titulo": "STSJ Cataluña, a 08 de noviembre de 2023 - ROJ: STSJ CAT 10235/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/8d7596d64df3beaaa0a8778d75e36f0d/20240103",
+   "roj": "STSJ CAT 10235/2023",
+   "ecli": "ECLI:ES:TSJCAT:2023:10235",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "6349/2023",
+    "Municipio": "Barcelona",
+    "Ponente": "MARIA MACARENA MARTINEZ MIRANDA",
+    "Nº Recurso": "2826/2023"
+   },
+   "resumen": "con discapacidad incluyen a aquellas que tengan deficiencias físicas, mentales, intelectuales o sensoriales a largo plazo que, al interactuar con diversas barreras, puedan impedir su participación plena y efectiva en la sociedad, en igualdad de condiciones con las demás\". Por consiguiente, la Directiva 2000/78 , que carece de una definición de discapacidad, debe interpretarse en la medida de lo posible de conformidad con dicha Convención. Era ésta una precisión respecto de la delimitación conceptual que había examinado el Tribunal de Justicia en la STJUE de 11 julio 2006, Chacón Navas,C-13/05 , anterior a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si",
+   "info": []
+  },
+  {
+   "ref": "10705896",
+   "db": "AN",
+   "fecha": "20231026",
+   "titulo": "STSJ Castilla y León, a 26 de octubre de 2023 - ROJ: STSJ CL 4029/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/3b3eaa41684d753ea0a8778d75e36f0d/20231123",
+   "roj": "STSJ CL 4029/2023",
+   "ecli": "ECLI:ES:TSJCL:2023:4029",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "785/2023",
+    "Municipio": "Burgos",
+    "Ponente": "MARIA JOSE RENEDO JUAREZ",
+    "Nº Recurso": "634/2023"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "10705956",
+   "db": "AN",
+   "fecha": "20231025",
+   "titulo": "STSJ Extremadura, a 25 de octubre de 2023 - ROJ: STSJ EXT 1102/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/4f4a4489eba74635a0a8778d75e36f0d/20231123",
+   "roj": "STSJ EXT 1102/2023",
+   "ecli": "ECLI:ES:TSJEXT:2023:1102",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "575/2023",
+    "Municipio": "Cáceres",
+    "Ponente": "RAIMUNDO PRADO BERNABEU",
+    "Nº Recurso": "436/2023"
+   },
+   "resumen": "Despido objetivo por causas organizativas y productivas, el trabajador se encontraba en situación de Incapacidad Temporal al momento del despido, se plantea la calificación del despido y su nulidad.",
+   "info": []
+  },
+  {
+   "ref": "10690160",
+   "db": "AN",
+   "fecha": "20231019",
+   "titulo": "STSJ Extremadura, a 19 de octubre de 2023 - ROJ: STSJ EXT 1050/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/44fcd305f2cad271a0a8778d75e36f0d/20231110",
+   "roj": "STSJ EXT 1050/2023",
+   "ecli": "ECLI:ES:TSJEXT:2023:1050",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "562/2023",
+    "Municipio": "Cáceres",
+    "Ponente": "ALICIA CANO MURILLO",
+    "Nº Recurso": "442/2023"
+   },
+   "resumen": "Despido disciplinario, falta de rendimiento en el trabajo. La demandante de encontraba en situación de Incapacidad Temporal cuando fue despedida , se plantea si el despido debe de ser declarado nulo por discriminación por razón de enfermedad.",
+   "info": []
+  },
+  {
+   "ref": "10887460",
+   "db": "AN",
+   "fecha": "20231018",
+   "titulo": "STSJ Andalucía, a 18 de octubre de 2023 - ROJ: STSJ AND 12513/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/ae377cfba35d986ca0a8778d75e36f0d/20240507",
+   "roj": "STSJ AND 12513/2023",
+   "ecli": "ECLI:ES:TSJAND:2023:12513",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2771/2023",
+    "Municipio": "Sevilla",
+    "Ponente": "MARIA DEL CARMEN LUCENDO GONZALEZ",
+    "Nº Recurso": "3412/2021"
+   },
+   "resumen": "sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta sentencia, el TJUE utilizará ya siempre el concepto de discapacidad que surge de la Convención. Así lo ha hecho en las STJUE de 18 marzo 2014,",
+   "info": []
+  },
+  {
+   "ref": "10690459",
+   "db": "AN",
+   "fecha": "20231004",
+   "titulo": "STSJ Galicia, a 04 de octubre de 2023 - ROJ: STSJ GAL 6773/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/a475f0c6bc29fed9a0a8778d75e36f0d/20231110",
+   "roj": "STSJ GAL 6773/2023",
+   "ecli": "ECLI:ES:TSJGAL:2023:6773",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "4250/2023",
+    "Municipio": "Coruña (A)",
+    "Ponente": "BEATRIZ RAMA INSUA",
+    "Nº Recurso": "2870/2023"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "10666879",
+   "db": "AN",
+   "fecha": "20230928",
+   "titulo": "STSJ Madrid, a 28 de septiembre de 2023 - ROJ: STSJ M 10259/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/c496df7db999e435a0a8778d75e36f0d/20231023",
+   "roj": "STSJ M 10259/2023",
+   "ecli": "ECLI:ES:TSJM:2023:10259",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "575/2023",
+    "Municipio": "Madrid",
+    "Ponente": "MARIA AURORA DE LA CUEVA ALEU",
+    "Nº Recurso": "391/2023"
+   },
+   "resumen": "interpretarse en la medida de lo posible de conformidad con dicha Convención. Era ésta una precisión respecto de la delimitación conceptual que había examinado el Tribunal de Justicia en la STJUE de 11 julio 2006, Chacón Navas,C-13/05 , anterior a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas",
+   "info": []
+  },
+  {
+   "ref": "10884188",
+   "db": "AN",
+   "fecha": "20230914",
+   "titulo": "STSJ Andalucía, a 14 de septiembre de 2023 - ROJ: STSJ AND 12347/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/40263962afaf8ae8a0a8778d75e36f0d/20240503",
+   "roj": "STSJ AND 12347/2023",
+   "ecli": "ECLI:ES:TSJAND:2023:12347",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2441/2023",
+    "Municipio": "Sevilla",
+    "Ponente": "CARLOS MANCHO SANCHEZ",
+    "Nº Recurso": "3639/2021"
+   },
+   "resumen": "supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". El Tribunal Supremo asumió la doctrina de la STJUE \"Ring\" en la STS/4ª de 3 mayo 2016 (rcud. 3348/2014) y ha acudido a la que se desarrolla en la STJUE Daouidi en ocasiones",
+   "info": []
+  },
+  {
+   "ref": "10673184",
+   "db": "AN",
+   "fecha": "20230914",
+   "titulo": "STSJ Cataluña, a 14 de septiembre de 2023 - ROJ: STSJ CAT 8197/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/b9334eee044fe601a0a8778d75e36f0d/20231027",
+   "roj": "STSJ CAT 8197/2023",
+   "ecli": "ECLI:ES:TSJCAT:2023:8197",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "5032/2023",
+    "Municipio": "Barcelona",
+    "Ponente": "EMILIO GARCIA OLLES",
+    "Nº Recurso": "611/2023"
+   },
+   "resumen": "de Justicia de la Unión Europea, citando entre otras las sentencias de 11 de julio de 2006 (\"Chacón Navas\"), de 18 marzo 2014, de 18 diciembre 2014, de 1 diciembre 2016, (\"Daouidi\"), de 9 marzo 2017 (\"Milkova\"), de 18 enero 2018 (\"Ruiz Conejero\"), y de 11 septiembre 2019, declara el Tribunal Supremo, según se venía diciendo, que \"la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración\", que el concepto de discapacidad según el Tribunal de la Unión es el del artículo 1 de la Convención de Naciones Unidas sobre los derechos de las personas con discapacidad, esto es, \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o",
+   "info": []
+  },
+  {
+   "ref": "10673146",
+   "db": "AN",
+   "fecha": "20230914",
+   "titulo": "STSJ Cataluña, a 14 de septiembre de 2023 - ROJ: STSJ CAT 8147/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/acc52b177cd4f197a0a8778d75e36f0d/20231027",
+   "roj": "STSJ CAT 8147/2023",
+   "ecli": "ECLI:ES:TSJCAT:2023:8147",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "5043/2023",
+    "Municipio": "Barcelona",
+    "Ponente": "MARIA MACARENA MARTINEZ MIRANDA",
+    "Nº Recurso": "7903/2022"
+   },
+   "resumen": "de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta sentencia, el TJUE utilizará ya siempre el concepto",
+   "info": []
+  },
+  {
+   "ref": "10635268",
+   "db": "AN",
+   "fecha": "20230728",
+   "titulo": "STSJ País Vasco, a 28 de julio de 2023 - ROJ: STSJ PV 1795/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/7d2694d65f07214ba0a8778d75e36f0d/20230927",
+   "roj": "STSJ PV 1795/2023",
+   "ecli": "ECLI:ES:TSJPV:2023:1795",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1893/2023",
+    "Municipio": "Bilbao",
+    "Ponente": "JOSE FELIX LAJO GONZALEZ",
+    "Nº Recurso": "959/2023"
+   },
+   "resumen": "le corresponde derecho indemnizatorio ex artículo 183 LRJS. D.- Discriminación por discapacidad. Inexistencia. Debemos rechazar el recurso de la trabajadora. Tal y como afirma la sentencia recurrida, no existen datos que permitan afirmar que la actora está en una situación que pueda calificarse de discapacidad. Como afirma la STS 15 de septiembre de 2020, recurso 3387/2017: Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada",
+   "info": []
+  },
+  {
+   "ref": "10728361",
+   "db": "AN",
+   "fecha": "20230726",
+   "titulo": "SJSO Pontevedra, a 26 de julio de 2023 - ROJ: SJSO 3615/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/5673b0d2014f4af2a0a8778d75e36f0d/20231214",
+   "roj": "SJSO 3615/2023",
+   "ecli": "ECLI:ES:JSO:2023:3615",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "310/2023",
+    "Municipio": "Vigo",
+    "Ponente": "SANDRA MARIA IGLESIAS MARTINEZ",
+    "Nº Recurso": "304/2022"
+   },
+   "resumen": "DESPIDO",
+   "info": []
+  },
+  {
+   "ref": "10728336",
+   "db": "AN",
+   "fecha": "20230719",
+   "titulo": "SJSO Pontevedra, a 19 de julio de 2023 - ROJ: SJSO 3574/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/37561389ef96a3bda0a8778d75e36f0d/20231214",
+   "roj": "SJSO 3574/2023",
+   "ecli": "ECLI:ES:JSO:2023:3574",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "333/2023",
+    "Municipio": "Vigo",
+    "Ponente": "JOSE MANUEL DIAZ ALVAREZ",
+    "Nº Recurso": "495/2023"
+   },
+   "resumen": "DESPIDO",
+   "info": []
+  },
+  {
+   "ref": "10761046",
+   "db": "AN",
+   "fecha": "20230719",
+   "titulo": "SJSO Murcia, a 19 de julio de 2023 - ROJ: SJSO 3769/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/d21c4f7677fb018da0a8778d75e36f0d/20240116",
+   "roj": "SJSO 3769/2023",
+   "ecli": "ECLI:ES:JSO:2023:3769",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "120/2023",
+    "Municipio": "Murcia",
+    "Ponente": "MARIA DOLORES NOGUEROLES PEÑA",
+    "Nº Recurso": "387/2022"
+   },
+   "resumen": "DESPIDO",
+   "info": []
+  },
+  {
+   "ref": "10651456",
+   "db": "AN",
+   "fecha": "20230718",
+   "titulo": "STSJ Comunidad Valenciana, a 18 de julio de 2023 - ROJ: STSJ CV 4013/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/d476f889a3ba304fa0a8778d75e36f0d/20231006",
+   "roj": "STSJ CV 4013/2023",
+   "ecli": "ECLI:ES:TSJCV:2023:4013",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2345/2023",
+    "Municipio": "Valencia",
+    "Ponente": "MIGUEL ANGEL BELTRAN ALEU",
+    "Nº Recurso": "950/2023"
+   },
+   "resumen": "a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta sentencia, el TJUE utilizará ya siempre el concepto de discapacidad",
+   "info": []
+  },
+  {
+   "ref": "10965067",
+   "db": "AN",
+   "fecha": "20230718",
+   "titulo": "STSJ Comunidad Valenciana, a 18 de julio de 2023 - ROJ: STSJ CV 7317/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/89a25d2aee0f5a24a0a8778d75e36f0d/20240711",
+   "roj": "STSJ CV 7317/2023",
+   "ecli": "ECLI:ES:TSJCV:2023:7317",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2338/2023",
+    "Municipio": "Valencia",
+    "Ponente": "MIGUEL ANGEL BELTRAN ALEU",
+    "Nº Recurso": "869/2023"
+   },
+   "resumen": "de la delimitación conceptual que había examinado el Tribunal de Justicia en la STJUE de 11 julio 2006, Chacón Navas,C-13/05 (TJCE 2006, 192), anterior a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la",
+   "info": []
+  },
+  {
+   "ref": "10618369",
+   "db": "AN",
+   "fecha": "20230713",
+   "titulo": "STSJ Cataluña, a 13 de julio de 2023 - ROJ: STSJ CAT 7729/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/4dd01d4ae8f0be34a0a8778d75e36f0d/20230913",
+   "roj": "STSJ CAT 7729/2023",
+   "ecli": "ECLI:ES:TSJCAT:2023:7729",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "4610/2023",
+    "Municipio": "Barcelona",
+    "Ponente": "IGNACIO MARIA PALOS PEÑARROYA",
+    "Nº Recurso": "469/2023"
+   },
+   "resumen": "Navas, C-13/05 , anterior a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A",
+   "info": []
+  },
+  {
+   "ref": "10617196",
+   "db": "AN",
+   "fecha": "20230707",
+   "titulo": "STSJ Cataluña, a 07 de julio de 2023 - ROJ: STSJ CAT 7007/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/1739c9b106c538b5a0a8778d75e36f0d/20230912",
+   "roj": "STSJ CAT 7007/2023",
+   "ecli": "ECLI:ES:TSJCAT:2023:7007",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "4382/2023",
+    "Municipio": "Barcelona",
+    "Ponente": "EMILIO GARCIA OLLES",
+    "Nº Recurso": "1511/2023"
+   },
+   "resumen": "precedente y de la jurisprudencia del Tribunal de Justicia de la Unión Europea, citando entre otras las sentencias de 11 de julio de 2006 (\"Chacón Navas\"), de 18 marzo 2014, de 18 diciembre 2014, de 1 diciembre 2016, (\"Daouidi\"), de 9 marzo 2017 (\"Milkova\"), de 18 enero 2018 (\"Ruiz Conejero\"), y de 11 septiembre 2019, declara el Tribunal Supremo, según se venía diciendo, que \"la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración\", que el concepto de discapacidad según el Tribunal de la Unión es el del artículo 1 de la Convención de Naciones Unidas sobre los derechos de las personas con discapacidad, esto es, \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en",
+   "info": []
+  },
+  {
+   "ref": "10886563",
+   "db": "AN",
+   "fecha": "20230706",
+   "titulo": "STSJ Andalucía, a 06 de julio de 2023 - ROJ: STSJ AND 12542/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/9463466b9bab4474a0a8778d75e36f0d/20240507",
+   "roj": "STSJ AND 12542/2023",
+   "ecli": "ECLI:ES:TSJAND:2023:12542",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1407/2023",
+    "Municipio": "Granada",
+    "Ponente": "FRANCISCO JOSE VILLAR DEL MORAL",
+    "Nº Recurso": "2399/2022"
+   },
+   "resumen": "conceptual que había examinado el Tribunal de Justicia en la STJUE de 11 julio 2006, Chacón Navas, C-13/05 , anterior a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores,",
+   "info": []
+  },
+  {
+   "ref": "10618355",
+   "db": "AN",
+   "fecha": "20230704",
+   "titulo": "STSJ Cataluña, a 04 de julio de 2023 - ROJ: STSJ CAT 7715/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/994302de51e9d32aa0a8778d75e36f0d/20230913",
+   "roj": "STSJ CAT 7715/2023",
+   "ecli": "ECLI:ES:TSJCAT:2023:7715",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "4248/2023",
+    "Municipio": "Barcelona",
+    "Ponente": "JOSE QUETCUTI MIGUEL",
+    "Nº Recurso": "1934/2023"
+   },
+   "resumen": "situándolas en posición de desventaja con respecto a los hombres ...\".Y en el mismo sentido, lasentencia también dictada por esta Sala en fecha 23 de mayo de 2019, Recurso de Suplicación 262/2019,\" Que en resumen y tal como señalábamos en nuestra sentencia de 17-3-23 \" Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que",
+   "info": []
+  },
+  {
+   "ref": "10617268",
+   "db": "AN",
+   "fecha": "20230703",
+   "titulo": "STSJ Cataluña, a 03 de julio de 2023 - ROJ: STSJ CAT 7234/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/c8955a223b280656a0a8778d75e36f0d/20230912",
+   "roj": "STSJ CAT 7234/2023",
+   "ecli": "ECLI:ES:TSJCAT:2023:7234",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "4198/2023",
+    "Municipio": "Barcelona",
+    "Ponente": "SALVADOR SALAS ALMIRALL",
+    "Nº Recurso": "8197/2022"
+   },
+   "resumen": "supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta sentencia, el TJUE utilizará ya siempre el concepto de discapacidad que surge de la Convención. Así lo ha hecho en las STJUE",
+   "info": []
+  },
+  {
+   "ref": "10618110",
+   "db": "AN",
+   "fecha": "20230703",
+   "titulo": "STSJ Cataluña, a 03 de julio de 2023 - ROJ: STSJ CAT 7470/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/bf44e88a9090bcafa0a8778d75e36f0d/20230913",
+   "roj": "STSJ CAT 7470/2023",
+   "ecli": "ECLI:ES:TSJCAT:2023:7470",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "4188/2023",
+    "Municipio": "Barcelona",
+    "Ponente": "SALVADOR SALAS ALMIRALL",
+    "Nº Recurso": "7484/2022"
+   },
+   "resumen": "de 11 julio 2006, Chacón Navas,C-13/05 , anterior a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\".",
+   "info": []
+  },
+  {
+   "ref": "10597929",
+   "db": "AN",
+   "fecha": "20230630",
+   "titulo": "STSJ Madrid, a 30 de junio de 2023 - ROJ: STSJ M 7986/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/ff85b6ee066635efa0a8778d75e36f0d/20230823",
+   "roj": "STSJ M 7986/2023",
+   "ecli": "ECLI:ES:TSJM:2023:7986",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "664/2023",
+    "Municipio": "Madrid",
+    "Ponente": "ANGELA MOSTAJO VEIGA",
+    "Nº Recurso": "275/2023"
+   },
+   "resumen": "y señala que el único indicio que se aporta son los partes de confirmación y que la mercantil desconocía la duración de la afección que sufría el demandante y si su pronóstico era incierto lo que impide que se pueda considerar equivalente a una discapacidad. Efectivamente la discapacidad puede establecerse como - enfermedad de larga duración diagnosticada que acarree una serie de limitaciones físicas, mentales o psíquicas \"que puedan impedir la participación plena y efectiva en la vida profesional, y que tal limitación sea de larga duración\"...........Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración............\" ( Sentencia del Tribunal Supremo de 27 de febrero de 2.022). Se puede apreciar la relación que existe entre ambos",
+   "info": []
+  },
+  {
+   "ref": "10728716",
+   "db": "AN",
+   "fecha": "20230629",
+   "titulo": "SJSO Albacete, a 29 de junio de 2023 - ROJ: SJSO 3849/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/2bd1e6f41ddc0c65a0a8778d75e36f0d/20231215",
+   "roj": "SJSO 3849/2023",
+   "ecli": "ECLI:ES:JSO:2023:3849",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "82/2023",
+    "Municipio": "Albacete",
+    "Ponente": "RAMON GONZALEZ DE LA ALEJA GONZALEZ DE LA ALEJA",
+    "Nº Recurso": "486/2022"
+   },
+   "resumen": "DESPIDO",
+   "info": []
+  },
+  {
+   "ref": "10612057",
+   "db": "AN",
+   "fecha": "20230629",
+   "titulo": "STSJ Canarias, a 29 de junio de 2023 - ROJ: STSJ ICAN 2060/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/f64290d4aa8ac5a4a0a8778d75e36f0d/20230906",
+   "roj": "STSJ ICAN 2060/2023",
+   "ecli": "ECLI:ES:TSJICAN:2023:2060",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "966/2023",
+    "Municipio": "Palmas de Gran Canaria (Las)",
+    "Ponente": "JAVIER RAMON DIEZ MORO",
+    "Nº Recurso": "277/2023"
+   },
+   "resumen": "puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta sentencia, el TJUE utilizará ya siempre el concepto de discapacidad que surge de la Convención. Así lo ha hecho en las STJUE de 18 marzo 2014, Z, C-363/12; 18 diciembre 2014, FOA, C-354/13;",
+   "info": []
+  },
+  {
+   "ref": "10702054",
+   "db": "AN",
+   "fecha": "20230628",
+   "titulo": "SJSO Valladolid, a 28 de junio de 2023 - ROJ: SJSO 3267/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/546c3b9a49a7b2eaa0a8778d75e36f0d/20231120",
+   "roj": "SJSO 3267/2023",
+   "ecli": "ECLI:ES:JSO:2023:3267",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "150/2023",
+    "Municipio": "Valladolid",
+    "Ponente": "MARIA DOLORES ROMAN DE LA TORRE",
+    "Nº Recurso": "21/2023"
+   },
+   "resumen": "DESPIDO",
+   "info": []
+  },
+  {
+   "ref": "10618298",
+   "db": "AN",
+   "fecha": "20230627",
+   "titulo": "STSJ Cataluña, a 27 de junio de 2023 - ROJ: STSJ CAT 7658/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/06409b2098f6bfdaa0a8778d75e36f0d/20230913",
+   "roj": "STSJ CAT 7658/2023",
+   "ecli": "ECLI:ES:TSJCAT:2023:7658",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "4075/2023",
+    "Municipio": "Barcelona",
+    "Ponente": "MARIA TERESA OLIETE NICOLAS",
+    "Nº Recurso": "7551/2022"
+   },
+   "resumen": "en la medida de lo posible de conformidad con dicha Convención. Era ésta una precisión respecto de la delimitación conceptual que había examinado el Tribunal de Justicia en la STJUE de 11 julio 2006, Chacón Navas,C-13/05 , anterior a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras,",
+   "info": []
+  },
+  {
+   "ref": "10596331",
+   "db": "AN",
+   "fecha": "20230621",
+   "titulo": "STSJ Cataluña, a 21 de junio de 2023 - ROJ: STSJ CAT 6176/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/3828acaff246055ba0a8778d75e36f0d/20230822",
+   "roj": "STSJ CAT 6176/2023",
+   "ecli": "ECLI:ES:TSJCAT:2023:6176",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "3971/2023",
+    "Municipio": "Barcelona",
+    "Ponente": "EMILIO GARCIA OLLES",
+    "Nº Recurso": "444/2023"
+   },
+   "resumen": "de 9 marzo 2017 (\"Milkova\"), de 18 enero 2018 (\"Ruiz Conejero\"), y de 11 septiembre 2019; declara el Tribunal Supremo, según se venía diciendo, que \"la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración\"; que el concepto de discapacidad según el Tribunal de la Unión es el del artículo 1 de la Convención de Naciones Unidas sobre los derechos de las personas con discapacidad, esto es, \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con",
+   "info": []
+  },
+  {
+   "ref": "10701803",
+   "db": "AN",
+   "fecha": "20230620",
+   "titulo": "SJSO Asturias, a 20 de junio de 2023 - ROJ: SJSO 3093/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/65985481d940d492a0a8778d75e36f0d/20231120",
+   "roj": "SJSO 3093/2023",
+   "ecli": "ECLI:ES:JSO:2023:3093",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "209/2023",
+    "Municipio": "Oviedo",
+    "Ponente": "MARIA TERESA MAGDALENA ANDA",
+    "Nº Recurso": "549/2022"
+   },
+   "resumen": "DESPIDO",
+   "info": []
+  },
+  {
+   "ref": "10701804",
+   "db": "AN",
+   "fecha": "20230615",
+   "titulo": "SJSO Asturias, a 15 de junio de 2023 - ROJ: SJSO 3127/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/232e62ca4aad46b0a0a8778d75e36f0d/20231120",
+   "roj": "SJSO 3127/2023",
+   "ecli": "ECLI:ES:JSO:2023:3127",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "196/2023",
+    "Municipio": "Oviedo",
+    "Ponente": "MARIA TERESA MAGDALENA ANDA",
+    "Nº Recurso": "566/2022"
+   },
+   "resumen": "DESPIDO",
+   "info": []
+  },
+  {
+   "ref": "10601138",
+   "db": "AN",
+   "fecha": "20230607",
+   "titulo": "STSJ Cataluña, a 07 de junio de 2023 - ROJ: STSJ CAT 6484/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/96805fd8284c45c6a0a8778d75e36f0d/20230828",
+   "roj": "STSJ CAT 6484/2023",
+   "ecli": "ECLI:ES:TSJCAT:2023:6484",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "3597/2023",
+    "Municipio": "Barcelona",
+    "Ponente": "ADOLFO MATIAS COLINO REY",
+    "Nº Recurso": "655/2023"
+   },
+   "resumen": "de Justicia en la STJUE de 11 julio 2006, Chacón Navas, C-13/05 , anterior a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de",
+   "info": []
+  },
+  {
+   "ref": "10572741",
+   "db": "AN",
+   "fecha": "20230607",
+   "titulo": "STSJ Madrid, a 07 de junio de 2023 - ROJ: STSJ M 6811/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/95cf9223755f5019a0a8778d75e36f0d/20230726",
+   "roj": "STSJ M 6811/2023",
+   "ecli": "ECLI:ES:TSJM:2023:6811",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "554/2023",
+    "Municipio": "Madrid",
+    "Ponente": "MARIA VIRGINIA GARCIA ALARCON",
+    "Nº Recurso": "181/2023"
+   },
+   "resumen": "Navas, C-13/05 , anterior a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir",
+   "info": []
+  },
+  {
+   "ref": "10596143",
+   "db": "AN",
+   "fecha": "20230606",
+   "titulo": "STSJ Cataluña, a 06 de junio de 2023 - ROJ: STSJ CAT 5986/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/84a7f42b62ff8f1ba0a8778d75e36f0d/20230822",
+   "roj": "STSJ CAT 5986/2023",
+   "ecli": "ECLI:ES:TSJCAT:2023:5986",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "3547/2023",
+    "Municipio": "Barcelona",
+    "Ponente": "NURIA BONO ROMERA",
+    "Nº Recurso": "8294/2022"
+   },
+   "resumen": "de 11 julio 2006, Chacón Navas,C-13/05 , anterior a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\".",
+   "info": []
+  },
+  {
+   "ref": "10566276",
+   "db": "AN",
+   "fecha": "20230601",
+   "titulo": "STSJ Galicia, a 01 de junio de 2023 - ROJ: STSJ GAL 4041/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/01903583e671799ea0a8778d75e36f0d/20230720",
+   "roj": "STSJ GAL 4041/2023",
+   "ecli": "ECLI:ES:TSJGAL:2023:4041",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2695/2023",
+    "Municipio": "Coruña (A)",
+    "Ponente": "RAQUEL MARIA NAVEIRO SANTOS",
+    "Nº Recurso": "1475/2023"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "10528570",
+   "db": "AN",
+   "fecha": "20230525",
+   "titulo": "STSJ Castilla y León, a 25 de mayo de 2023 - ROJ: STSJ CL 2122/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/441a496b0c18445da0a8778d75e36f0d/20230622",
+   "roj": "STSJ CL 2122/2023",
+   "ecli": "ECLI:ES:TSJCL:2023:2122",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "396/2023",
+    "Municipio": "Burgos",
+    "Ponente": "JESUS CARLOS GALAN PARADA",
+    "Nº Recurso": "242/2023"
+   },
+   "resumen": "Despido, alegando acoso laboral e indemnidad",
+   "info": []
+  },
+  {
+   "ref": "10531119",
+   "db": "AN",
+   "fecha": "20230518",
+   "titulo": "STSJ Madrid, a 18 de mayo de 2023 - ROJ: STSJ M 6106/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/1594a8c5bd763c69a0a8778d75e36f0d/20230623",
+   "roj": "STSJ M 6106/2023",
+   "ecli": "ECLI:ES:TSJM:2023:6106",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "333/2023",
+    "Municipio": "Madrid",
+    "Ponente": "MARIA AURORA DE LA CUEVA ALEU",
+    "Nº Recurso": "172/2023"
+   },
+   "resumen": "Despido disciplinario , se le imputa al trabajador una disminución voluntaria y continuada en el rendimiento normal del trabajo. Se plantea la nulidad por discriminación por razón de enfermedad.",
+   "info": []
+  },
+  {
+   "ref": "10514667",
+   "db": "AN",
+   "fecha": "20230505",
+   "titulo": "STSJ Madrid, a 05 de mayo de 2023 - ROJ: STSJ M 5475/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/1990d5319193a2bca0a8778d75e36f0d/20230612",
+   "roj": "STSJ M 5475/2023",
+   "ecli": "ECLI:ES:TSJM:2023:5475",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "438/2023",
+    "Municipio": "Madrid",
+    "Ponente": "MARIA LUISA SEGURA RODRIGUEZ",
+    "Nº Recurso": "137/2023"
+   },
+   "resumen": "Despido disciplinario. Al demandante , que presta sus servicios laborales en un Ayuntamiento se le imputa acoso y amenazas a la Alcaldesa. Se ha dictado sentencia penal condenatoria por acoso y amenazas. Ha estado ingresado en un centro de salud mental",
+   "info": []
+  },
+  {
+   "ref": "10523615",
+   "db": "AN",
+   "fecha": "20230502",
+   "titulo": "SJSO Toledo, a 02 de mayo de 2023 - ROJ: SJSO 2356/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/7020a37a017751b7a0a8778d75e36f0d/20230619",
+   "roj": "SJSO 2356/2023",
+   "ecli": "ECLI:ES:JSO:2023:2356",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "54/2023",
+    "Municipio": "Talavera de la Reina",
+    "Ponente": "CRISTINA PEÑO MUÑOZ",
+    "Nº Recurso": "567/2022"
+   },
+   "resumen": "DESPIDO",
+   "info": []
+  },
+  {
+   "ref": "10522981",
+   "db": "AN",
+   "fecha": "20230427",
+   "titulo": "SJSO Guadalajara, a 27 de abril de 2023 - ROJ: SJSO 2153/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/b7db019c57680297a0a8778d75e36f0d/20230619",
+   "roj": "SJSO 2153/2023",
+   "ecli": "ECLI:ES:JSO:2023:2153",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "63/2023",
+    "Municipio": "Guadalajara",
+    "Ponente": "SARA ARRIERO ESPES",
+    "Nº Recurso": "629/2022"
+   },
+   "resumen": "DESPIDO",
+   "info": []
+  },
+  {
+   "ref": "10523470",
+   "db": "AN",
+   "fecha": "20230424",
+   "titulo": "SJSO Pontevedra, a 24 de abril de 2023 - ROJ: SJSO 2445/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/ff2e1661516464eea0a8778d75e36f0d/20230619",
+   "roj": "SJSO 2445/2023",
+   "ecli": "ECLI:ES:JSO:2023:2445",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "175/2023",
+    "Municipio": "Vigo",
+    "Ponente": "MARIA DEL CARMEN LOPEZ MOLEDO",
+    "Nº Recurso": "8/2023"
+   },
+   "resumen": "DESPIDO",
+   "info": []
+  },
+  {
+   "ref": "10548172",
+   "db": "AN",
+   "fecha": "20230420",
+   "titulo": "STSJ Andalucía, a 20 de abril de 2023 - ROJ: STSJ AND 4207/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/ebf6dd297bba8f30a0a8778d75e36f0d/20230706",
+   "roj": "STSJ AND 4207/2023",
+   "ecli": "ECLI:ES:TSJAND:2023:4207",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "777/2023",
+    "Municipio": "Granada",
+    "Ponente": "RAFAELA HORCAS BALLESTEROS",
+    "Nº Recurso": "1763/2022"
+   },
+   "resumen": "Despido disciplinario improcedente, tutela derechos fundamentales",
+   "info": []
+  },
+  {
+   "ref": "10503403",
+   "db": "AN",
+   "fecha": "20230420",
+   "titulo": "STSJ Cataluña, a 20 de abril de 2023 - ROJ: STSJ CAT 3734/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/9c7c9f8558b7c271a0a8778d75e36f0d/20230605",
+   "roj": "STSJ CAT 3734/2023",
+   "ecli": "ECLI:ES:TSJCAT:2023:3734",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2504/2023",
+    "Municipio": "Barcelona",
+    "Ponente": "MARIA MACARENA MARTINEZ MIRANDA",
+    "Nº Recurso": "6079/2022"
+   },
+   "resumen": "de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta sentencia, el TJUE utilizará ya siempre el concepto",
+   "info": []
+  },
+  {
+   "ref": "10543959",
+   "db": "AN",
+   "fecha": "20230420",
+   "titulo": "STSJ Andalucía, a 20 de abril de 2023 - ROJ: STSJ AND 4034/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/7c5e56903b068ea8a0a8778d75e36f0d/20230703",
+   "roj": "STSJ AND 4034/2023",
+   "ecli": "ECLI:ES:TSJAND:2023:4034",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1106/2023",
+    "Municipio": "Sevilla",
+    "Ponente": "AURORA BARRERO RODRIGUEZ",
+    "Nº Recurso": "2046/2021"
+   },
+   "resumen": "Despido improcedente no nulo , no acreditado la causa discriminatoria.",
+   "info": []
+  },
+  {
+   "ref": "10523186",
+   "db": "AN",
+   "fecha": "20230419",
+   "titulo": "SJSO Murcia, a 19 de abril de 2023 - ROJ: SJSO 2042/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/f4870fe0ca2efd9da0a8778d75e36f0d/20230619",
+   "roj": "SJSO 2042/2023",
+   "ecli": "ECLI:ES:JSO:2023:2042",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "52/2023",
+    "Municipio": "Murcia",
+    "Ponente": "MARIA DOLORES NOGUEROLES PEÑA",
+    "Nº Recurso": "124/2022"
+   },
+   "resumen": "DESPIDO",
+   "info": []
+  },
+  {
+   "ref": "10897627",
+   "db": "AN",
+   "fecha": "20230418",
+   "titulo": "STSJ País Vasco, a 18 de abril de 2023 - ROJ: STSJ PV 3975/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/00072e4ee97494d5a0a8778d75e36f0d/20240516",
+   "roj": "STSJ PV 3975/2023",
+   "ecli": "ECLI:ES:TSJPV:2023:3975",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "955/2023",
+    "Municipio": "Bilbao",
+    "Ponente": "ANA ISABEL MOLINA CASTIELLA",
+    "Nº Recurso": "313/2023"
+   },
+   "resumen": "doctrina del TJUE que la Directiva 2000/78 debe interpretarse en la medida de lo posible de conformidad con dicha Convención. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". Y con base en",
+   "info": []
+  },
+  {
+   "ref": "10548165",
+   "db": "AN",
+   "fecha": "20230413",
+   "titulo": "STSJ Andalucía, a 13 de abril de 2023 - ROJ: STSJ AND 4200/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/7dfd011584fc57f6a0a8778d75e36f0d/20230706",
+   "roj": "STSJ AND 4200/2023",
+   "ecli": "ECLI:ES:TSJAND:2023:4200",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "736/2023",
+    "Municipio": "Granada",
+    "Ponente": "BEATRIZ PEREZ HEREDIA",
+    "Nº Recurso": "1649/2022"
+   },
+   "resumen": "equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta sentencia, el TJUE utilizará ya siempre el concepto de discapacidad que surge de la Convención. Así lo ha hecho en las STJUE de 18 marzo 2014, Z, C-363/12",
+   "info": []
+  },
+  {
+   "ref": "10600634",
+   "db": "AN",
+   "fecha": "20230410",
+   "titulo": "STSJ Canarias, a 10 de abril de 2023 - ROJ: STSJ ICAN 1456/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/735e1633e759a311a0a8778d75e36f0d/20230825",
+   "roj": "STSJ ICAN 1456/2023",
+   "ecli": "ECLI:ES:TSJICAN:2023:1456",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "377/2023",
+    "Municipio": "Palmas de Gran Canaria (Las)",
+    "Ponente": "JAVIER RAMON DIEZ MORO",
+    "Nº Recurso": "2355/2022"
+   },
+   "resumen": "supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta sentencia, el TJUE utilizará ya siempre el concepto de discapacidad que surge de la Convención. Así lo ha hecho en las STJUE de 18 marzo 2014, Z,",
+   "info": []
+  },
+  {
+   "ref": "10604182",
+   "db": "AN",
+   "fecha": "20230410",
+   "titulo": "STSJ Canarias, a 10 de abril de 2023 - ROJ: STSJ ICAN 1573/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/b77fe796166d06eaa0a8778d75e36f0d/20230830",
+   "roj": "STSJ ICAN 1573/2023",
+   "ecli": "ECLI:ES:TSJICAN:2023:1573",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "391/2023",
+    "Municipio": "Palmas de Gran Canaria (Las)",
+    "Ponente": "JAVIER RAMON DIEZ MORO",
+    "Nº Recurso": "2421/2022"
+   },
+   "resumen": "discapacidad incluyen a aquellas que tengan deficiencias físicas, mentales, intelectuales o sensoriales a largo plazo que, al interactuar con diversas barreras, puedan impedir su participación plena y efectiva en la sociedad, en igualdad de condiciones con las demás\". Por consiguiente, la Directiva 2000/78, que carece de una definición de discapacidad , debe interpretarse en la medida de lo posible de conformidad con dicha Convención. Era ésta una precisión respecto de la delimitación conceptual que había examinado el Tribunal de Justicia en la STJUE de 11 julio 2006, Chacón Navas, C-13/05, anterior a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración.",
+   "info": []
+  },
+  {
+   "ref": "10602096",
+   "db": "AN",
+   "fecha": "20230410",
+   "titulo": "STSJ Canarias, a 10 de abril de 2023 - ROJ: STSJ ICAN 1507/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/e34d30deb9bd5503a0a8778d75e36f0d/20230828",
+   "roj": "STSJ ICAN 1507/2023",
+   "ecli": "ECLI:ES:TSJICAN:2023:1507",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "397/2023",
+    "Municipio": "Palmas de Gran Canaria (Las)",
+    "Ponente": "JAVIER RAMON DIEZ MORO",
+    "Nº Recurso": "2463/2022"
+   },
+   "resumen": "puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta sentencia, el TJUE utilizará ya siempre el concepto de discapacidad que surge de la Convención. Así lo ha hecho en las STJUE de 18 marzo 2014, Z, C-363/12; 18 diciembre 2014, FOA, C-354/13;",
+   "info": []
+  },
+  {
+   "ref": "10477493",
+   "db": "AN",
+   "fecha": "20230410",
+   "titulo": "STSJ Castilla y León, a 10 de abril de 2023 - ROJ: STSJ CL 1231/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/3b894b20cbf19f8ea0a8778d75e36f0d/20230516",
+   "roj": "STSJ CL 1231/2023",
+   "ecli": "ECLI:ES:TSJCL:2023:1231",
+   "sala": "",
+   "datos": {
+    "Municipio": "Valladolid",
+    "Ponente": "JOSE MANUEL RIESCO IGLESIAS",
+    "Nº Recurso": "277/2023"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "10835603",
+   "db": "AN",
+   "fecha": "20230330",
+   "titulo": "SJSO Madrid, a 30 de marzo de 2023 - ROJ: SJSO 4429/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/bead1ceaca71d0fba0a8778d75e36f0d/20240318",
+   "roj": "SJSO 4429/2023",
+   "ecli": "ECLI:ES:JSO:2023:4429",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "159/2023",
+    "Municipio": "Madrid",
+    "Ponente": "JAVIER MARTINEZ-ABARCA IBABE",
+    "Nº Recurso": "886/2022"
+   },
+   "resumen": "en la sociedad, en igualdad de condiciones con las demás. » Por consiguiente, la directiva 2000/78/CE, que carece de una definición de discapacidad, debe interpretarse en la medida de lo posible de conformidad con dicha Convención (CJUE, 11 abril 2013, Ring y Werge). Para que el despido pueda ser calificado de nulo, por discriminatorio, es preciso que dicho trabajador sufra algún tipo de discapacidad en los términos expresados en la definición de la Convención de Naciones unidas sobre los derechos de las personas con discapacidad Ello supone que la « enfermedad » -sea curable o incurable- puede equipararse a « discapacidad » si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el concepto de discapacidad comprende una condición causada por una enfermedad diagnosticada médicamente como curable o",
+   "info": []
+  },
+  {
+   "ref": "10599892",
+   "db": "AN",
+   "fecha": "20230330",
+   "titulo": "SJSO Badajoz, a 30 de marzo de 2023 - ROJ: SJSO 2537/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/39aaf703a577f838a0a8778d75e36f0d/20230825",
+   "roj": "SJSO 2537/2023",
+   "ecli": "ECLI:ES:JSO:2023:2537",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "116/2023",
+    "Municipio": "Badajoz",
+    "Ponente": "JUANA MARIA RODRIGUEZ GARLITO",
+    "Nº Recurso": "641/2022"
+   },
+   "resumen": "DESPIDO",
+   "info": []
+  },
+  {
+   "ref": "10523788",
+   "db": "AN",
+   "fecha": "20230327",
+   "titulo": "SJSO Valladolid, a 27 de marzo de 2023 - ROJ: SJSO 2105/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/1de19bf43c6107a3a0a8778d75e36f0d/20230619",
+   "roj": "SJSO 2105/2023",
+   "ecli": "ECLI:ES:JSO:2023:2105",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "42/2023",
+    "Municipio": "Valladolid",
+    "Ponente": "MARIA DOLORES ROMAN DE LA TORRE",
+    "Nº Recurso": "668/2022"
+   },
+   "resumen": "DESPIDO",
+   "info": []
+  },
+  {
+   "ref": "10467675",
+   "db": "AN",
+   "fecha": "20230324",
+   "titulo": "SJSO A Coruña, a 24 de marzo de 2023 - ROJ: SJSO 982/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/753d5d841cd3986ea0a8778d75e36f0d/20230510",
+   "roj": "SJSO 982/2023",
+   "ecli": "ECLI:ES:JSO:2023:982",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "44/2023",
+    "Municipio": "Santiago de Compostela",
+    "Ponente": "MARIA CAROLINA NORES DIAZ",
+    "Nº Recurso": "610/2022"
+   },
+   "resumen": "DESPIDO",
+   "info": []
+  },
+  {
+   "ref": "10423877",
+   "db": "AN",
+   "fecha": "20230324",
+   "titulo": "STSJ Castilla y León, a 24 de marzo de 2023 - ROJ: STSJ CL 834/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/ad3a93379ba9d6b2a0a8778d75e36f0d/20230413",
+   "roj": "STSJ CL 834/2023",
+   "ecli": "ECLI:ES:TSJCL:2023:834",
+   "sala": "",
+   "datos": {
+    "Municipio": "Valladolid",
+    "Ponente": "ALFONSO GONZALEZ GONZALEZ",
+    "Nº Recurso": "63/2023"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "10501040",
+   "db": "AN",
+   "fecha": "20230324",
+   "titulo": "STSJ Cataluña, a 24 de marzo de 2023 - ROJ: STSJ CAT 3449/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/f8dbb8bfa5a25dc5a0a8778d75e36f0d/20230602",
+   "roj": "STSJ CAT 3449/2023",
+   "ecli": "ECLI:ES:TSJCAT:2023:3449",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2032/2023",
+    "Municipio": "Barcelona",
+    "Ponente": "IGNACIO MARIA PALOS PEÑARROYA",
+    "Nº Recurso": "5964/2022"
+   },
+   "resumen": "de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta sentencia, el TJUE utilizará ya siempre el concepto de discapacidad que surge de la Convención.",
+   "info": []
+  },
+  {
+   "ref": "10518507",
+   "db": "AN",
+   "fecha": "20230323",
+   "titulo": "SJSO Baleares, a 23 de marzo de 2023 - ROJ: SJSO 1468/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/77000b403cc69223a0a8778d75e36f0d/20230615",
+   "roj": "SJSO 1468/2023",
+   "ecli": "ECLI:ES:JSO:2023:1468",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "124/2023",
+    "Municipio": "Palma de Mallorca",
+    "Ponente": "HELENA ANIORTE CONESA",
+    "Nº Recurso": "317/2022"
+   },
+   "resumen": "ORDINARIO",
+   "info": []
+  },
+  {
+   "ref": "10510015",
+   "db": "AN",
+   "fecha": "20230323",
+   "titulo": "STSJ Andalucía, a 23 de marzo de 2023 - ROJ: STSJ AND 3643/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/f456945f10af1e68a0a8778d75e36f0d/20230608",
+   "roj": "STSJ AND 3643/2023",
+   "ecli": "ECLI:ES:TSJAND:2023:3643",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "582/2023",
+    "Municipio": "Granada",
+    "Ponente": "FRANCISCO JOSE VILLAR DEL MORAL",
+    "Nº Recurso": "1671/2022"
+   },
+   "resumen": "Despido disciplinario declarado nulo por discapacidad que la Sala revoca, declarándole improcedente",
+   "info": []
+  },
+  {
+   "ref": "10458938",
+   "db": "AN",
+   "fecha": "20230317",
+   "titulo": "STSJ Cataluña, a 17 de marzo de 2023 - ROJ: STSJ CAT 2812/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/a29a86c2677d963ea0a8778d75e36f0d/20230505",
+   "roj": "STSJ CAT 2812/2023",
+   "ecli": "ECLI:ES:TSJCAT:2023:2812",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1824/2023",
+    "Municipio": "Barcelona",
+    "Ponente": "AMADOR GARCIA ROS",
+    "Nº Recurso": "6883/2022"
+   },
+   "resumen": "Despido improcedente por injustificación de la causa.Rechazo de la nulidad judicialmente declarada por razón de una inexistente situación de discapacidad asociada a previo proceso de IT. Aspecto objeto de la duración y subjetivo del conocimiento emprerial",
+   "info": []
+  },
+  {
+   "ref": "10510026",
+   "db": "AN",
+   "fecha": "20230316",
+   "titulo": "STSJ Andalucía, a 16 de marzo de 2023 - ROJ: STSJ AND 3683/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/8383ac0d287c7c03a0a8778d75e36f0d/20230608",
+   "roj": "STSJ AND 3683/2023",
+   "ecli": "ECLI:ES:TSJAND:2023:3683",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "551/2023",
+    "Municipio": "Granada",
+    "Ponente": "FRANCISCO JOSE VILLAR DEL MORAL",
+    "Nº Recurso": "1612/2022"
+   },
+   "resumen": "Despido, negativa a subrogar, nulidad",
+   "info": []
+  },
+  {
+   "ref": "10523596",
+   "db": "AN",
+   "fecha": "20230315",
+   "titulo": "SJSO Toledo, a 15 de marzo de 2023 - ROJ: SJSO 2290/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/f753837e4d9c8876a0a8778d75e36f0d/20230619",
+   "roj": "SJSO 2290/2023",
+   "ecli": "ECLI:ES:JSO:2023:2290",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "34/2023",
+    "Municipio": "Talavera de la Reina",
+    "Ponente": "CRISTINA PEÑO MUÑOZ",
+    "Nº Recurso": "509/2022"
+   },
+   "resumen": "DESPIDO",
+   "info": []
+  },
+  {
+   "ref": "10475427",
+   "db": "AN",
+   "fecha": "20230310",
+   "titulo": "SJSO Valladolid, a 10 de marzo de 2023 - ROJ: SJSO 1187/2023",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/0accfa092294a2efa0a8778d75e36f0d/20230515",
+   "roj": "SJSO 1187/2023",
+   "ecli": "ECLI:ES:JSO:2023:1187",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "27/2023",
+    "Municipio": "Valladolid",
+    "Ponente": "MARIA DOLORES ROMAN DE LA TORRE",
+    "Nº Recurso": "564/2022"
+   },
+   "resumen": "DESPIDO",
+   "info": []
+  }
+ ],
+ "extra": {
+  "total_web": "432 resultados ( máximo documentos a recuperar 200) paginas: 20"
+ }
+}

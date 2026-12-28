@@ -1,0 +1,69 @@
+{
+  "format": "aichat-integrity-v1",
+  "chat_id": "1a27090a-6c62-8511-8000-0975aced007b",
+  "title": "Sub 52+",
+  "captured_at": "2026-12-22T17:10:19.428129+00:00",
+  "integrity": {
+    "api_messages": 19,
+    "normalized_messages": 18,
+    "excluded_messages": 1,
+    "pagination_ended": true,
+    "pagination_end_reason": "no-next-token",
+    "pagination_pages": 1
+  },
+  "raw_snapshot": "2026-12-22-18-02-35kimi-raw-bcd135522f202607-4c102a98aa4fb8fa.json",
+  "attachments": [
+    {
+      "name": "2026-12-16-15-15-15adj_05_HistoricoDemandaDeEmpleoMadridyUltimaPrestacion.pdf",
+      "id": "1a28426f-ae52-80eb-8000-00007ca2983b",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-12-16-15-15-15adj_06_InscripcionDemandaDeEmpleoCastillaLeon.pdf",
+      "id": "1a28426d-2522-8e1d-8000-0000ac1b73ba",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-12-16-15-15-15reclamacionPreviaSepeSuspension_Justificante.pdf",
+      "id": "1a283c43-17f2-85a4-8000-000050298668",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-12-16-15-15-15adj_reclamacionPrevia.pdf",
+      "id": "1a283c43-1712-8b4d-8000-0000719b7902",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-12-14sepe_Resolucion_aprobatoria_53990802G_20261118.pdf",
+      "id": "1a270d1c-5172-86fd-8000-00009d3f3a5e",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-12-13-19-53-30consultasubsidiokimi.zip",
+      "id": "1a270c17-acf2-8794-8000-0000916f2ecc",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-11-03-20-28-00ARCHIVO-MAESTRO-subsidio-52-y-jubilacion-2026-11-04.txt",
+      "id": "1a2708f4-c842-8f81-8000-00003036f012",
+      "status": "unsupported_url"
+    }
+  ],
+  "warnings": [
+    "Alternative message branches detected; ordering/branch coverage uncertain",
+    "Additional block interpretation uncertain; preserved in raw snapshot: multiStage",
+    "Additional block interpretation uncertain; preserved in raw snapshot: stage",
+    "Additional block interpretation uncertain; preserved in raw snapshot: tool",
+    "Additional block interpretation uncertain; preserved in raw snapshot: file",
+    "Message without exportable text",
+    "Attachment unavailable: 2026-12-16-15-15-15adj_05_HistoricoDemandaDeEmpleoMadridyUltimaPrestacion.pdf",
+    "Attachment unavailable: 2026-12-16-15-15-15adj_06_InscripcionDemandaDeEmpleoCastillaLeon.pdf",
+    "Attachment unavailable: 2026-12-16-15-15-15reclamacionPreviaSepeSuspension_Justificante.pdf",
+    "Attachment unavailable: 2026-12-16-15-15-15adj_reclamacionPrevia.pdf",
+    "Attachment unavailable: 2026-12-14sepe_Resolucion_aprobatoria_53990802G_20261118.pdf",
+    "Attachment unavailable: 2026-12-13-19-53-30consultasubsidiokimi.zip",
+    "Attachment unavailable: 2026-11-03-20-28-00ARCHIVO-MAESTRO-subsidio-52-y-jubilacion-2026-11-04.txt",
+    "Some binary attachments not downloaded"
+  ],
+  "export_complete": false
+}

@@ -1,0 +1,22 @@
+{
+  "format": "aichat-integrity-v1",
+  "chat_id": "1a289bbf-4032-859b-8000-09757e20af1f",
+  "title": "Gestión de IA colaborativas",
+  "captured_at": "2026-12-22T17:10:23.300787+00:00",
+  "integrity": {
+    "api_messages": 21,
+    "normalized_messages": 20,
+    "excluded_messages": 1,
+    "pagination_ended": true,
+    "pagination_end_reason": "no-next-token",
+    "pagination_pages": 1
+  },
+  "raw_snapshot": "2026-12-22-18-02-40kimi-raw-d2dea303f0f68236-63206805b0bfe545.json",
+  "attachments": [],
+  "warnings": [
+    "Additional block interpretation uncertain; preserved in raw snapshot: multiStage",
+    "Additional block interpretation uncertain; preserved in raw snapshot: stage",
+    "Additional block interpretation uncertain; preserved in raw snapshot: tool"
+  ],
+  "export_complete": false
+}

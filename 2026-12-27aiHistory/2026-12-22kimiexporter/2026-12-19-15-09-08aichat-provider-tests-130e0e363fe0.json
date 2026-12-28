@@ -1,0 +1,83 @@
+{
+  "format": "aichat-provider-test-v1",
+  "id": "130e0e363fe045e6a8f26495d3ae42fb",
+  "execution": "sequential-foreground-by-phase",
+  "providers": [
+    {
+      "provider": "claude",
+      "steps": [
+        {
+          "job_id": "3d3d37fcf7fb468a896778e53a597d07",
+          "state": "done",
+          "return_code": 2,
+          "chat_id": "5051248b-2b74-3a7c-a26a-f41c3cb0a3b2",
+          "capture": "dom",
+          "completion": "dom-terminal",
+          "answer_sha256_ok": true,
+          "report": "2026-12-19-15-09-27claude-answer-3d3d37fcf7fb468a896778e53a597d07.json",
+          "step": "file",
+          "expected_filename": "aichat_claude_130e0e36.txt",
+          "expected_text": "AICHAT_CLAUDE_130E0E36_FILE",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "provider": "lumo",
+      "steps": [
+        {
+          "job_id": "8aa98919d9c44316bc0f0b4e56424b68",
+          "state": "done",
+          "return_code": 2,
+          "chat_id": "b5384989-59d7-46b6-a24a-979a896df2d0",
+          "capture": "dom",
+          "completion": "ui-stop-to-idle",
+          "answer_sha256_ok": true,
+          "report": "2026-12-19-15-11-16lumo-answer-8aa98919d9c44316bc0f0b4e56424b68.json",
+          "step": "file",
+          "expected_filename": "aichat_lumo_130e0e36.txt",
+          "expected_text": "AICHAT_LUMO_130E0E36_FILE",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "provider": "gemini",
+      "steps": [
+        {
+          "job_id": "3dbbe1811e6a403dbb21b51f48db16b5",
+          "state": "done",
+          "return_code": 2,
+          "chat_id": "dcef5be5026ba90f",
+          "capture": "dom",
+          "completion": "dom-terminal",
+          "answer_sha256_ok": true,
+          "report": "2026-12-19-15-12-57gemini-answer-3dbbe1811e6a403dbb21b51f48db16b5.json",
+          "step": "file",
+          "expected_filename": "aichat_gemini_130e0e36.txt",
+          "expected_text": "AICHAT_GEMINI_130E0E36_FILE",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "provider": "chatgpt",
+      "steps": [
+        {
+          "job_id": "839c35fb86cc42bc8ec0535dfac2bc7d",
+          "state": "done",
+          "return_code": 2,
+          "chat_id": "6b269140-d0cc-83eb-8f24-9039b5e64646",
+          "capture": "dom",
+          "completion": "dom-terminal",
+          "answer_sha256_ok": true,
+          "report": "2026-12-19-15-15-03chatgpt-answer-839c35fb86cc42bc8ec0535dfac2bc7d.json",
+          "step": "file",
+          "expected_filename": "aichat_chatgpt_130e0e36.txt",
+          "expected_text": "AICHAT_CHATGPT_130E0E36_FILE",
+          "passed": false
+        }
+      ]
+    }
+  ]
+}

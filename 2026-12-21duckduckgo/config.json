@@ -1,0 +1,14 @@
+{
+  "puerto": 8771,
+  "firefox": "auto",
+  "pais_defecto": "es",
+  "retardo": 2,
+  "timeout": 30,
+  "traer_firefox": true,
+  "volver_termux": true,
+  "cerrar_pestana": true,
+  "paginas_defecto": 3,
+  "ia_timeout": 150,
+  "motores_defecto": "ddg",
+  "cfg_version": 2
+}

@@ -1,0 +1,44 @@
+{
+  "format": "aichat-provider-test-v1",
+  "id": "4180a3fe5479490b85e05b18a62e67aa",
+  "execution": "sequential-foreground-by-phase",
+  "providers": [
+    {
+      "provider": "claude",
+      "steps": [
+        {
+          "job_id": "2163e3433b7b4963b227b135bc0f03c3",
+          "state": "done",
+          "return_code": 2,
+          "chat_id": "ffd95c85-c874-3a68-8d99-1eedad76876d",
+          "capture": "manual-paste",
+          "completion": "user-confirmed",
+          "answer_sha256_ok": true,
+          "report": "2026-12-19-13-15-31claude-answer-2163e3433b7b4963b227b135bc0f03c3.json",
+          "step": "first",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "provider": "lumo",
+      "steps": [
+        {
+          "state": "failed",
+          "error": "[Errno 32] Broken pipe",
+          "step": "first",
+          "passed": false
+        }
+      ],
+      "remaining": "continuation skipped: first response or stable conversation ID missing; file test independent"
+    },
+    {
+      "provider": "gemini",
+      "steps": []
+    },
+    {
+      "provider": "chatgpt",
+      "steps": []
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "manifest_version": 2,
+  "name": "SIMAP a Termux",
+  "version": "3.5.0",
+  "description": "Exporta la ficha solicitada de simap.ch al proceso local simap.py.",
+  "browser_specific_settings": {
+    "gecko": {"id":"simap-termux-350@local.invalid","strict_min_version":"140.0","data_collection_permissions":{"required":["none"]}},
+    "gecko_android": {"strict_min_version":"142.0"}
+  },
+  "permissions":["http://127.0.0.1/*","https://www.simap.ch/*"],
+  "background":{"scripts":["background.js"]},
+  "content_scripts":[{"matches":["http://127.0.0.1/simap/*"],"js":["start.js"],"run_at":"document_idle"}]
+}

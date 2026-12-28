@@ -1,0 +1,85 @@
+{
+  "format": "aichat-job-v1",
+  "id": "a91f0407a8f8451794ec253de85bbe36",
+  "provider": "chatgpt",
+  "state": "done",
+  "stage": "saved",
+  "started_at": "2026-12-19T18:24:01.382533+00:00",
+  "chat_id": "6b26cbca-a9d4-83eb-af0a-5aa46f33118e",
+  "expected_chat_id": null,
+  "test_run_id": "31f631104af04a09bb9a1575381da70d",
+  "step": "ask",
+  "submission_may_have_occurred": true,
+  "expected_files": [
+    "aichat_chatgpt_2026-12-19-19-20-33.md",
+    "aichat_chatgpt_2026-12-19-19-20-33_second.txt",
+    "aichat_chatgpt_2026-12-19-19-20-33.zip"
+  ],
+  "draft_verified": true,
+  "report": "2026-12-19-19-24-54chatgpt-answer-a91f0407a8f8451794ec253de85bbe36.json",
+  "tab_close": "kept",
+  "failure_code": null,
+  "updated_at": "2026-12-19T18:24:55.048791+00:00",
+  "transitions": [
+    {
+      "at": "2026-12-19T18:24:01.382592+00:00",
+      "state": "waiting",
+      "stage": "awaiting-browser"
+    },
+    {
+      "at": "2026-12-19T18:24:03.187619+00:00",
+      "state": "claimed",
+      "stage": "editor"
+    },
+    {
+      "at": "2026-12-19T18:24:11.134517+00:00",
+      "state": "claimed",
+      "stage": "baseline"
+    },
+    {
+      "at": "2026-12-19T18:24:11.718124+00:00",
+      "state": "armed",
+      "stage": "awaiting-chat"
+    },
+    {
+      "at": "2026-12-19T18:24:15.379825+00:00",
+      "state": "armed",
+      "stage": "draft-ready"
+    },
+    {
+      "at": "2026-12-19T18:24:15.803448+00:00",
+      "state": "armed",
+      "stage": "verified-before-submit"
+    },
+    {
+      "at": "2026-12-19T18:24:16.079938+00:00",
+      "state": "armed",
+      "stage": "submitted-once"
+    },
+    {
+      "at": "2026-12-19T18:24:18.334238+00:00",
+      "state": "armed",
+      "stage": "generating"
+    },
+    {
+      "at": "2026-12-19T18:24:46.117434+00:00",
+      "state": "armed",
+      "stage": "reading-answer"
+    },
+    {
+      "at": "2026-12-19T18:24:48.833096+00:00",
+      "state": "armed",
+      "stage": "manual-confirmation"
+    },
+    {
+      "at": "2026-12-19T18:24:54.802280+00:00",
+      "state": "armed",
+      "stage": "saving-attachments"
+    },
+    {
+      "at": "2026-12-19T18:24:55.048791+00:00",
+      "state": "done",
+      "stage": "saved"
+    }
+  ]
+}

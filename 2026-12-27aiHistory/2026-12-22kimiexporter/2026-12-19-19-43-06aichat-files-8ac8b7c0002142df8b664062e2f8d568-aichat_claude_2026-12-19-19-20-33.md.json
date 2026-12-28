@@ -1,0 +1,15 @@
+{
+  "format": "aichat-native-file-v1",
+  "id": "8ac8b7c0002142df8b664062e2f8d568",
+  "provider": "claude",
+  "attachment": {
+    "name": "aichat_claude_2026-12-19-19-20-33.md",
+    "status": "downloaded",
+    "source": "browser-download-expected-name",
+    "local_file": "2026-12-19-19-43-06claude-8ac8b7c0002142df8b664062e2f8d568-aichat_claude_2026-12-19-19-20-33.md",
+    "bytes": 38,
+    "sha256": "9e9494e7dca35bc4a87b4ed33d14fb7940abf047fedbc59ae3c1949bc833aa65",
+    "downloaded_name": "aichat_claude_2026-12-19-19-20-33.md",
+    "recovered_at": "2026-12-19T18:43:06.315323+00:00"
+  }
+}

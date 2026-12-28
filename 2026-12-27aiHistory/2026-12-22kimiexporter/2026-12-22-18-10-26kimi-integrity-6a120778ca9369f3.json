@@ -1,0 +1,31 @@
+{
+  "format": "aichat-integrity-v1",
+  "chat_id": "1a28a376-f242-8057-8000-0975c7c53571",
+  "title": "Clasificación de Empleos",
+  "captured_at": "2026-12-22T17:10:26.261534+00:00",
+  "integrity": {
+    "api_messages": 11,
+    "normalized_messages": 10,
+    "excluded_messages": 1,
+    "pagination_ended": true,
+    "pagination_end_reason": "no-next-token",
+    "pagination_pages": 1
+  },
+  "raw_snapshot": "2026-12-22-18-02-43kimi-raw-6a120778ca9369f3-95d4ddd27a4d2b50.json",
+  "attachments": [
+    {
+      "name": "2026-01-27-11-21-00vidaLaboral_JoseZuccoli.pdf",
+      "id": "1a28a36e-3b52-8556-8000-00009b79c768",
+      "status": "unsupported_url"
+    }
+  ],
+  "warnings": [
+    "Additional block interpretation uncertain; preserved in raw snapshot: multiStage",
+    "Additional block interpretation uncertain; preserved in raw snapshot: stage",
+    "Additional block interpretation uncertain; preserved in raw snapshot: tool",
+    "Additional block interpretation uncertain; preserved in raw snapshot: file",
+    "Attachment unavailable: 2026-01-27-11-21-00vidaLaboral_JoseZuccoli.pdf",
+    "Some binary attachments not downloaded"
+  ],
+  "export_complete": false
+}

@@ -1,0 +1,3 @@
+exbusq="txt=\$(echo \$txt | sed \"s/-/ /g\" );
+python3 \$duck buscar \"\${txt}\" --sitio inside-it.ch";
+while read -r line;do pos=1;i=0;while (( pos != 10 ));do case $pos in 1) if [[ "${line: ${i}:1}" == "[" ]];then pos=2;fi;; 2) if [[ "${line: ${i}:1}" == "]" ]];then pos=3;fi;; 3) if [[ "${line: ${i}:6}" == "error " ]];then pos=4;fi;; 4) j=$((i+4));file=$(echo ${line: ${j}} | sed "s/: HTTP 404//g");txt="$file";pos=1;while read -r line;do case $pos in 1) if [[ "${line:0:2}" == "1." ]];then pos=2;fi;; 2) python3 insit.py volcar $line >>$logbusqinsideit 2>&1;pos=3;; 3) break;;esac;done < <( eval "$exbusq" );pos=10;;esac;i=$((i+1));done;done < <( cat $logbusqinsideit  | grep -i "error" | grep -v -i "hecho" )

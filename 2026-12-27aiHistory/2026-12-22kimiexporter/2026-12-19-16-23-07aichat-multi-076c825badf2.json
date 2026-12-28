@@ -1,0 +1,61 @@
+{
+  "format": "aichat-multi-v1",
+  "id": "076c825badf24d05939aeb97fee8f0cc",
+  "execution": "sequential-foreground",
+  "question_mode": "per-provider",
+  "providers": [
+    {
+      "provider": "lumo",
+      "state": "done",
+      "question_file": "lumo.txt",
+      "prompt_sha256": "18a718fcdb0bdb8ec7073a7b5dffa12c277998ebc02aa22e4bf4d049c2201bc6",
+      "job_id": "b5cf96f77dc84738b9334d37ada5b68d",
+      "return_code": 2,
+      "chat_id": "7a96022c-c9d5-4e64-85c7-17fcc72d9f51",
+      "report": "2026-12-19-16-27-01lumo-answer-b5cf96f77dc84738b9334d37ada5b68d.json",
+      "evidence": "user-confirmed",
+      "attachments": [],
+      "content_warning": true,
+      "complete": false
+    },
+    {
+      "provider": "chatgpt",
+      "state": "done",
+      "question_file": "chatgpt.txt",
+      "prompt_sha256": "3a06deafb656c926ef42260c45712fe886b13de96e4d2b4acebf69295e1b4800",
+      "job_id": "7849fdb3986a49b8833fbfd5a6b75270",
+      "return_code": 2,
+      "chat_id": "6b26a253-76cc-83eb-be23-2b4ea11a790a",
+      "report": "2026-12-19-16-39-40chatgpt-answer-7849fdb3986a49b8833fbfd5a6b75270.json",
+      "evidence": "user-confirmed",
+      "attachments": [],
+      "content_warning": true,
+      "complete": false
+    },
+    {
+      "provider": "gemini",
+      "state": "done",
+      "question_file": "gemini.txt",
+      "prompt_sha256": "76949af74b7c790346a6782f7153d71ed06e480f4dd3ae45556b0825be373152",
+      "job_id": "40da610375244c1a93c941c0d063a218",
+      "return_code": 2,
+      "chat_id": "7ef3b81df041d222",
+      "report": "2026-12-19-16-42-36gemini-answer-40da610375244c1a93c941c0d063a218.json",
+      "evidence": "user-confirmed",
+      "attachments": [],
+      "content_warning": true,
+      "complete": false
+    },
+    {
+      "provider": "claude",
+      "state": "cancelled",
+      "question_file": "claude.txt",
+      "prompt_sha256": "1941b3fe76d356a3b6b48c7857c6aff9922aa34dd266aba7e03660315f3fdc60",
+      "job_id": "24838a3735a54df0a9fa1020d07fe9bd",
+      "return_code": 130
+    }
+  ],
+  "answer_file": "2026-12-19-16-23-07respuesta-multi-076c825badf2.md",
+  "sha256": "fb1781264ac2ca6096ffe378bc1c0656b9addaa73e4aba4141e38cf0cbefd76f",
+  "interrupted": true
+}

@@ -1,0 +1,35 @@
+{
+  "format": "aichat-ask-diagnostic-v1",
+  "version": "1.1.24",
+  "trace": [
+    {
+      "state": "waiting",
+      "stage": "awaiting-browser"
+    },
+    {
+      "state": "claimed",
+      "stage": "editor"
+    },
+    {
+      "state": "failed",
+      "stage": "editor"
+    }
+  ],
+  "job_id": "1b9285b5201040818cf8a6cf3a751261",
+  "state": "failed",
+  "stage": "editor",
+  "chat_id": null,
+  "test_run_id": "e3583f91443540fda328240bcec6b2c4",
+  "step": "file",
+  "submission_may_have_occurred": false,
+  "completion_evidence": null,
+  "provider": "gemini",
+  "structure": {},
+  "attachment_states": {
+    "downloaded": 0,
+    "unsupported_url": 0,
+    "download_failed": 0,
+    "not_requested": 0,
+    "unavailable": 0
+  }
+}

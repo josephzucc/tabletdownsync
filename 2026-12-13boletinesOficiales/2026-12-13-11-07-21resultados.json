@@ -1,0 +1,33 @@
+{
+ "consulta": {
+  "descripcion": "busqueda: ECLI:ES:TS:2025:1000",
+  "filtros": {
+   "ecli": "ECLI:ES:TS:2025:1000"
+  },
+  "fecha": "13/12/2026 11:06",
+  "aplicados_en_web": {}
+ },
+ "resultados": [
+  {
+   "ref": "11241848",
+   "db": "TS",
+   "fecha": "20250227",
+   "titulo": "STS, a 27 de febrero de 2025 - ROJ: STS 1000/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/3ae8f766e013513ea0a8778d75e36f0d/20250320",
+   "roj": "STS 1000/2025",
+   "ecli": "ECLI:ES:TS:2025:1000",
+   "sala": "Sala de lo Social",
+   "datos": {
+    "Nº de Resolución": "156/2025",
+    "Municipio": "Madrid",
+    "Ponente": "CONCEPCION ROSARIO URESTE GARCIA",
+    "Nº Recurso": "1607/2022"
+   },
+   "resumen": "Determinar el dies a quopara la prescripción de la acción de reclamación de daños y perjuicios por vulneración de derechos fundamentales respecto de un despido que ha sido declarado nulo.",
+   "info": []
+  }
+ ],
+ "extra": {
+  "total_web": "1 resultados"
+ }
+}

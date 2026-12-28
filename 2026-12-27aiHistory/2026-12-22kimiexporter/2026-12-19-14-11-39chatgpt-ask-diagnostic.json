@@ -1,0 +1,62 @@
+{
+  "format": "aichat-ask-diagnostic-v1",
+  "version": "1.1.24",
+  "trace": [
+    {
+      "state": "waiting",
+      "stage": "awaiting-browser"
+    },
+    {
+      "state": "claimed",
+      "stage": "editor"
+    },
+    {
+      "state": "armed",
+      "stage": "awaiting-chat"
+    },
+    {
+      "state": "armed",
+      "stage": "draft-ready"
+    },
+    {
+      "state": "armed",
+      "stage": "generating"
+    },
+    {
+      "state": "armed",
+      "stage": "manual-confirmation"
+    },
+    {
+      "state": "done",
+      "stage": "saved"
+    }
+  ],
+  "job_id": "9ab1de557d8a43c8b400d975b4ab0cde",
+  "state": "done",
+  "stage": "saved",
+  "chat_id": "6b268223-0a20-83eb-977c-7b2c6ba6f765",
+  "test_run_id": "e3583f91443540fda328240bcec6b2c4",
+  "step": "continue",
+  "submission_may_have_occurred": true,
+  "completion_evidence": "dom-terminal",
+  "provider": "chatgpt",
+  "structure": {
+    "editor_matches": 1,
+    "send_matches": 0,
+    "user_matches": 2,
+    "answer_matches": 2,
+    "stop_matches": 0,
+    "download_anchors": 0,
+    "route_chat_id": 1,
+    "editable_candidates": 1,
+    "assistant_testid_candidates": 0,
+    "user_testid_candidates": 0
+  },
+  "attachment_states": {
+    "downloaded": 0,
+    "unsupported_url": 0,
+    "download_failed": 0,
+    "not_requested": 0,
+    "unavailable": 0
+  }
+}

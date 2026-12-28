@@ -1,0 +1,78 @@
+{
+  "format": "aichat-ask-diagnostic-v1",
+  "version": "1.1.29",
+  "trace": [
+    {
+      "state": "waiting",
+      "stage": "awaiting-browser"
+    },
+    {
+      "state": "claimed",
+      "stage": "editor"
+    },
+    {
+      "state": "armed",
+      "stage": "awaiting-chat"
+    },
+    {
+      "state": "armed",
+      "stage": "draft-ready"
+    },
+    {
+      "state": "armed",
+      "stage": "submitted-once"
+    },
+    {
+      "state": "armed",
+      "stage": "generating"
+    },
+    {
+      "state": "armed",
+      "stage": "reading-answer"
+    },
+    {
+      "state": "armed",
+      "stage": "manual-confirmation"
+    },
+    {
+      "state": "done",
+      "stage": "saved"
+    }
+  ],
+  "job_id": "a91f0407a8f8451794ec253de85bbe36",
+  "failure_code": null,
+  "state": "done",
+  "stage": "saved",
+  "chat_id": "6b26cbca-a9d4-83eb-af0a-5aa46f33118e",
+  "test_run_id": "31f631104af04a09bb9a1575381da70d",
+  "step": "ask",
+  "submission_may_have_occurred": true,
+  "completion_evidence": "dom-terminal",
+  "provider": "chatgpt",
+  "structure": {
+    "editor_matches": 1,
+    "send_matches": 0,
+    "user_matches": 1,
+    "answer_matches": 1,
+    "stop_matches": 0,
+    "download_anchors": 0,
+    "lumo_generation_seen": 0,
+    "artifact_cards": 0,
+    "route_chat_id": 1,
+    "draft_chars": 494,
+    "prompt_chars": 494,
+    "draft_verified": 1,
+    "user_echo_verified": 1,
+    "terminal_matches": 1,
+    "editable_candidates": 1,
+    "assistant_testid_candidates": 0,
+    "user_testid_candidates": 0
+  },
+  "attachment_states": {
+    "downloaded": 0,
+    "unsupported_url": 0,
+    "download_failed": 0,
+    "not_requested": 0,
+    "unavailable": 3
+  }
+}

@@ -1,0 +1,747 @@
+{
+  "format": "aichat-kimi-raw-v1",
+  "chat_id": "1a01e4e9-d622-8841-8000-097590bfd6c0",
+  "records": [
+    {
+      "id": "1a01e4e9-d622-8842-8000-0a75ec4116c8",
+      "parentId": "1a01e4e9-d622-8841-8000-0a75ec512ee7",
+      "role": "assistant",
+      "status": "MESSAGE_STATUS_COMPLETED",
+      "blocks": [
+        {
+          "id": "1",
+          "parentId": "",
+          "messageId": "1a01e4e9-d622-8842-8000-0a75ec4116c8",
+          "multiStage": {
+            "stages": [
+              {
+                "name": "STAGE_NAME_THINKING",
+                "createTime": "2026-08-20T08:34:27.225765264Z",
+                "status": "STAGE_STATUS_END"
+              }
+            ]
+          },
+          "createTime": "2026-08-20T08:34:27.225766572Z"
+        },
+        {
+          "id": "2",
+          "parentId": "1",
+          "messageId": "1a01e4e9-d622-8842-8000-0a75ec4116c8",
+          "stage": {
+            "name": "STAGE_NAME_THINKING",
+            "createTime": "2026-08-20T08:34:27.225765264Z",
+            "status": "STAGE_STATUS_END"
+          },
+          "createTime": "2026-08-20T08:34:27.225769296Z"
+        },
+        {
+          "id": "3",
+          "parentId": "2",
+          "messageId": "1a01e4e9-d622-8842-8000-0a75ec4116c8",
+          "createTime": "2026-08-20T08:34:27.225779736Z"
+        },
+        {
+          "id": "4",
+          "parentId": "2",
+          "messageId": "1a01e4e9-d622-8842-8000-0a75ec4116c8",
+          "tool": {
+            "toolCallId": "web_search:1",
+            "name": "web_search",
+            "args": "{\"queries\": [\"Huawei MatePad 11.5 cambiar advertencia batería baja 60 segundos\",\"Android cambiar tiempo aviso batería baja antes de apagarse\",\"HarmonyOS configurar alerta batería baja minutos\"]}",
+            "contents": [
+              {
+                "searchResult": {
+                  "id": "7",
+                  "base": {
+                    "title": "HUAWEI MatePad 11.5 - HUAWEI Latin",
+                    "url": "https://consumer.huawei.com/latin/tablets/matepad-11-5-2025/",
+                    "siteName": "Huawei Consumer",
+                    "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/consumer.huawei.com",
+                    "coverUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7CjPi3S6YG4SKItUIlzFNx2MbNr21LqYdb1g4qxZqdRmN",
+                    "snippet": "Sumérgete en la pantalla HUAWEI FullView Display 6 de 2.5K, 3 120 Hz y 11.5 pulgadas, donde las imágenes fluidas cobran vida con detalles extraordinarios."
+                  },
+                  "refIndex": "web_search:1#6"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "2",
+                  "base": {
+                    "title": "[Móvil] ¿Qué es la alerta personalizada de batería baja?",
+                    "url": "https://www.asus.com/latin/support/faq/1043103/",
+                    "siteName": "ASUS",
+                    "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/asus.com",
+                    "coverUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C8VlAQ2Xxjo0jznR6RqTz7neNunIhfZtIYkBcmV5WZi3",
+                    "snippet": "Deslice el dedo hacia abajo desde la parte superior de la pantalla para acceder a Configuración rápida > toque el ícono Configuración > Batería ..."
+                  },
+                  "refIndex": "web_search:1#1"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "YouTube",
+                    "url": "https://www.youtube.com/watch",
+                    "siteName": "youtube.com",
+                    "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/youtube.com",
+                    "snippet": "Share your videos with friends, family, and the world."
+                  }
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "1",
+                  "base": {
+                    "title": "La batería de la HUAWEI MatePad Paper se agota rápidamente y su tiempo en estado de inactividad es corto",
+                    "url": "https://consumer.huawei.com/ar/support/content/es-us15879850/",
+                    "siteName": "Huawei Consumer",
+                    "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/consumer.huawei.com",
+                    "coverUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C7g95vQs7JzASBDX617AvWlUEOiI0LVi3vRlPcRXb9Fq",
+                    "snippet": "Usa la tableta hasta que el nivel de batería esté por debajo del 20 % y luego cárgala después de que haya estado en modo de espera durante 10 minutos. Una vez ..."
+                  },
+                  "refIndex": "web_search:1#0"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "3",
+                  "base": {
+                    "title": "Información sobre las notificaciones de batería baja",
+                    "url": "https://ring.com/es/es/support/articles/hof51/Learn-About-Low-Battery-Notifications",
+                    "siteName": "Ring",
+                    "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/ring.com",
+                    "coverUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7CjDGNchxOlrtrDYQ34JVwB3SCyffY0WIAP8EW0nBItfe",
+                    "snippet": "Las funciones que puedes ajustar desde la pantalla de notificación de batería baja son: Frecuencia de la captura continua: disminuye la frecuencia con la que el ..."
+                  },
+                  "refIndex": "web_search:1#2"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "4",
+                  "base": {
+                    "title": "Cómo hacer una alerta de batería baja que solo se ...",
+                    "url": "https://www.reddit.com/r/tasker/comments/1hdb3b2/how_to_make_low_battery_alert_that_only_stops/",
+                    "siteName": "reddit.com",
+                    "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/reddit.com",
+                    "coverUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C7YmaXPUx5dRmjrcN6Sqspaf9llA61QVoxjIfDvfKEny",
+                    "snippet": "¿Alguien más inteligente que yo me puede dar una pista para algo que he estado tratando de hacer durante la última hora? Sé que es fácil de hacer, ..."
+                  },
+                  "refIndex": "web_search:1#3"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "5",
+                  "base": {
+                    "title": "How to set up a low battery alert | MacroDroid #4",
+                    "url": "https://www.youtube.com/watch",
+                    "siteName": "youtube.com",
+                    "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/youtube.com",
+                    "coverUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7CjAZsiaRR8gAUEeAksfXKvkUwvRxN2f2aRoWZymJolIl",
+                    "snippet": "En este video les traigo como configurar un mensaje que se mostrará en nuestras pantallas cada minuto cuando la batería llegue a un ..."
+                  },
+                  "refIndex": "web_search:1#4"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "6",
+                  "base": {
+                    "title": "Cómo activar alerta de ‘batería baja’ con Siri #trucosiphone ...",
+                    "url": "https://www.tiktok.com/@soymaulozano/video/6981599625627077893",
+                    "siteName": "tiktok.com",
+                    "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/tiktok.com",
+                    "coverUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C8XRCFq1rMmvtpfYqd2HshIU5HYuTXCJcOLOKfas5Ij1",
+                    "snippet": "Cómo activar alerta de 'batería baja' con Siri. Cómo Configurar A Siri. How to Change The Max Capacity of Your Battery Percentage on Your Iphone"
+                  },
+                  "refIndex": "web_search:1#5"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "8",
+                  "base": {
+                    "title": "¿Sin notificación de batería baja? : r/AndroidQuestions",
+                    "url": "https://www.reddit.com/r/AndroidQuestions/comments/1e10i8j/no_notification_for_low_battery/",
+                    "siteName": "reddit.com",
+                    "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/reddit.com",
+                    "coverUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C7xEnVbuxUwKnh718jateGlPQzUzi3fBx2mqGkAzHoz3",
+                    "snippet": "Hola, me di cuenta que mi teléfono no me avisa cuando la batería está baja, ni antes de que se apague por falta de batería - me enteré de la peor ..."
+                  },
+                  "refIndex": "web_search:1#7"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "9",
+                  "base": {
+                    "title": "Cómo configurar notificaciones de batería en tu celular | Tutorial",
+                    "url": "https://www.tiktok.com/@josephramirezrivera/video/6984545745172958469",
+                    "siteName": "tiktok.com",
+                    "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/tiktok.com",
+                    "coverUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C71rzsma69vNM4ZtSLYoBCiK4hVDUMOBSFG5u7kJOKVN",
+                    "snippet": "Para configurarlo, simplemente hacen clic en el símbolo de más. Por ejemplo, para la batería llena, colocan el valor de 99 y pueden elegir una ..."
+                  },
+                  "refIndex": "web_search:1#8"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "HUAWEI Tablets",
+                    "url": "https://consumer.huawei.com/en/tablets/",
+                    "siteName": "Huawei Consumer",
+                    "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/consumer.huawei.com",
+                    "snippet": "The rated battery capacity is 10,300 mAh, and the typical value is 10,400 mAh. The device supports a maximum of 40 W wired reverse charging. 11.5 inches HUAWEI ..."
+                  }
+                }
+              }
+            ],
+            "status": "STATUS_DONE"
+          },
+          "createTime": "2026-08-20T08:34:41.754507599Z"
+        },
+        {
+          "id": "5",
+          "parentId": "2",
+          "messageId": "1a01e4e9-d622-8842-8000-0a75ec4116c8",
+          "createTime": "2026-08-20T08:34:52.816503505Z"
+        },
+        {
+          "id": "6",
+          "parentId": "2",
+          "messageId": "1a01e4e9-d622-8842-8000-0a75ec4116c8",
+          "tool": {
+            "toolCallId": "web_search:2",
+            "name": "web_search",
+            "args": "{\"queries\": [\"HarmonyOS cambiar tiempo aviso batería crítica 60 segundos\", \"Android ADB low battery warning time seconds\", \"MacroDroid alerta batería baja personalizada Android\"]}",
+            "contents": [
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "GrapheneOS/os-issue-tracker",
+                    "url": "https://github.com/GrapheneOS/os-issue-tracker/issues/4656",
+                    "siteName": "Github",
+                    "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/github.com",
+                    "snippet": "add standard toggle for seconds in the status bar to the Date & time settings to avoid needing to launch System UI Tuner via ADB #4656.",
+                    "siteQuality": {
+                      "isTrustedSite": true,
+                      "description": "TrustedSite"
+                    }
+                  }
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "Optimize for Doze and App Standby | App quality",
+                    "url": "https://developer.android.com/training/monitoring-device-state/doze-standby",
+                    "siteName": "Android Developers",
+                    "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/developer.android.com",
+                    "snippet": "Doze reduces battery consumption by deferring background CPU and network activity for apps when the device is unused for long periods of time. App Standby ...",
+                    "publishTime": "2026-08-17T16:00:00Z"
+                  }
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "HUAWEI Nova 13 Pro | Full Review",
+                    "url": "https://www.youtube.com/watch",
+                    "siteName": "youtube.com",
+                    "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/youtube.com",
+                    "snippet": "... Batería 01:01:03 Conectividad 01:03:21 Ecosistema 01:04:45 Rendimiento 01:07:53 Juegos 01:11:34 Conclusión Monitor de fps para juegos ..."
+                  }
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "5",
+                  "base": {
+                    "title": "Simulate low battery & low memory in Android",
+                    "url": "https://stackoverflow.com/questions/3656594/simulate-low-battery-low-memory-in-android",
+                    "siteName": "Stack Overflow",
+                    "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/stackoverflow.com",
+                    "coverUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C8GO3WfSkdVRpcWUyG6zcczqODyS3ER1kzjmLgCZfzfv",
+                    "snippet": "In order to generate the notifications i need to know about how to generate the low battery and low memory interrupts programmatically. Can any one ..."
+                  },
+                  "refIndex": "web_search:2#4"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "6",
+                  "base": {
+                    "title": "Get a Low-Battery Shutdown Countdown Timer on Your Android [How-To]",
+                    "url": "https://www.youtube.com/watch",
+                    "siteName": "youtube.com",
+                    "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/youtube.com",
+                    "coverUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C9czaqPJQ5ERHq2wB1eeX9KojaNTstcFGx1GkssWLGEV",
+                    "snippet": "I'm going to show you how to apply this countdown to your device that pops up right before your device wants to shut down due to low battery."
+                  },
+                  "refIndex": "web_search:2#5"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "1",
+                  "base": {
+                    "title": "How to set up a low battery alert | MacroDroid #4",
+                    "url": "https://www.youtube.com/watch",
+                    "siteName": "youtube.com",
+                    "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/youtube.com",
+                    "coverUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7CjAZsiaRR8gAUEeAksfXKvkUwvRxN2f2aRoWZymJolIl",
+                    "snippet": "En este video les traigo como configurar un mensaje que se mostrará en nuestras pantallas cada minuto cuando la batería llegue a un ..."
+                  },
+                  "refIndex": "web_search:2#0"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "2",
+                  "base": {
+                    "title": "Cómo configurar un aviso para cuando la batería esté cargada",
+                    "url": "https://www.youtube.com/watch",
+                    "siteName": "youtube.com",
+                    "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/youtube.com",
+                    "coverUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C8uwal3hDCn2yv0QIuajaEiTOzqcoZoxdEJtAxVKOpvd",
+                    "snippet": "como configurar una alarma o aviso para cuando la batería. Configurar un aviso para cuando la batería esté cargada | MacroDroid. ANDROID ALARM ..."
+                  },
+                  "refIndex": "web_search:2#1"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "7",
+                  "base": {
+                    "title": "Macrodroid",
+                    "url": "https://www.youtube.com/playlist",
+                    "siteName": "youtube.com",
+                    "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/youtube.com",
+                    "coverUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7CiGEnWCUbpbEpDzwiXJHmunliCcalDdqmL9cxviMxngM",
+                    "snippet": "Cómo configurar un aviso para cuando la batería esté cargada | MacroDroid #1 · Configurar un aviso para cuando la batería esté cargada | MacroDroid #2 ( ..."
+                  },
+                  "refIndex": "web_search:2#6"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "8",
+                  "base": {
+                    "title": "Configurar un aviso para cuando la batería esté cargada",
+                    "url": "https://www.youtube.com/watch",
+                    "siteName": "youtube.com",
+                    "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/youtube.com",
+                    "coverUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7CjmpF0lAhu1wU3WGmlELWX56cjsuYBsR6RPTuy8JJPHj",
+                    "snippet": "Configurar un aviso para cuando la batería esté cargada | MacroDroid #2 (Actualización 2020) ... Ancla la App Primero — Así se hace en Android."
+                  },
+                  "refIndex": "web_search:2#7"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "3",
+                  "base": {
+                    "title": "Bypassing auto Shutdown when Phone hits 0% charge (does it cause any damage?)",
+                    "url": "https://xdaforums.com/t/bypassing-auto-shutdown-when-phone-hits-0-charge-does-it-cause-any-damage.4628275/",
+                    "siteName": "xdaforums.com",
+                    "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/xdaforums.com",
+                    "coverUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C8Y5TrnEdWSJFp7rz7sgYnDO7HCqOxV63tD07q4nWsIF",
+                    "snippet": "a low battery, shutting down in 30 seconds warning) 30 seconds warning) It is also used by the Android system to determine when to display low ..."
+                  },
+                  "refIndex": "web_search:2#2"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "9",
+                  "base": {
+                    "title": "Disparador: Nivel de Batería - MacroDroid Wiki",
+                    "url": "https://wiki.macrodroid.com/wiki/index.php/Trigger:_Battery_Level/es",
+                    "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/wiki.macrodroid.com",
+                    "coverUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C8VaiC9DoSY7bjN7qmGokN7jUW4tvoViuS7LIZd18qXl",
+                    "snippet": "El disparador Nivel de Batería se activa cuando el nivel de batería aumenta o disminuye hasta un nivel seleccionado, o con cualquier cambio ...",
+                    "publishTime": "2026-07-26T16:00:00Z"
+                  },
+                  "refIndex": "web_search:2#8"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "4",
+                  "base": {
+                    "title": "See How Long Your Android Has Before Automatically Shutting Down from a Low Battery",
+                    "url": "https://android.gadgethacks.com/how-to/see-long-your-android-has-before-automatically-shutting-down-from-low-battery-0161880/",
+                    "siteName": "Gadget Hacks",
+                    "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/android.gadgethacks.com",
+                    "coverUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C8rIiZyQvOyqcNtk6p1Lggd4tB0SawpfbeOenGMnKYGk",
+                    "snippet": "Yes, there is a low battery warning, exactly how much time is left before the device initiates its shutdown process. The time will remain ..."
+                  },
+                  "refIndex": "web_search:2#3"
+                }
+              }
+            ],
+            "status": "STATUS_DONE"
+          },
+          "createTime": "2026-08-20T08:34:58.941287928Z"
+        },
+        {
+          "id": "7",
+          "parentId": "2",
+          "messageId": "1a01e4e9-d622-8842-8000-0a75ec4116c8",
+          "createTime": "2026-08-20T08:35:09.827984605Z"
+        },
+        {
+          "id": "8",
+          "parentId": "",
+          "messageId": "1a01e4e9-d622-8842-8000-0a75ec4116c8",
+          "text": {
+            "content": " La respuesta corta es **no**: en HarmonyOS (el sistema de tu Huawei MatePad 11.5) **no existe una configuración nativa** para cambiar ese aviso de \"60 segundos para apagarse\" a 5 o 10 minutos. Ese mensaje aparece cuando la batería llega a un nivel crítico (generalmente 1–2%) y es un comportamiento fijo del sistema.cite🛠web_search:2#2:~:text=a low battery, shutting down...30 seconds warning)\n\nSin embargo, sí puedes lograr algo muy parecido con una **alerta personalizada anticipada**. Aquí te explico las opciones:\n\n---\n\n### Opción recomendada: MacroDroid (gratuita)\n\nCon la app **MacroDroid** puedes crear una alerta que te avise cuando la batería baje, por ejemplo, al **15% o 10%**, dándote muchos minutos de margen antes de llegar al umbral crítico. cite🛠web_search:2#0:~:text=Como configurar un aviso de...batería llegue a un\n\n**Cómo configurarlo:**\n\n1. Descarga **MacroDroid** desde AppGallery o la Play Store.\n2. Crea una nueva macro con el disparador **\"Nivel de Batería\"** (*Battery Level*).\n3. Selecciona que se active cuando la batería **descienda** al porcentaje que prefieras (ej. 15%, 10%).\n4. Como acción, elige:\n   - Mostrar una **notificación persistente**\n   - Reproducir un **sonido de alarma**\n   - Mostrar un **mensaje en pantalla** (toast o popup)\n5. Guarda y activa la macro.\n\nAsí, cuando tu tablet llegue al 15% o 10%, recibirás una alerta clara con mucho tiempo de anticipación.\n\n---\n\n### Opción avanzada (no recomendada para la mayoría)\n\nExisten métodos con **root + Xposed Framework** que permiten modificar el temporizador de apagado por batería baja (hay un módulo llamado *Battery Shutdown Manager*), pero requieren modificar el sistema de forma profunda, anular la garantía y correr riesgos de seguridad. En una tablet moderna como la MatePad 11.5 no vale la pena. cite🛠web_search:2#3:~:text=Now select when you...five seconds before your device shuts off\n\n---\n\n### Consejo adicional\n\nTambién puedes activar el **Modo de ahorro de energía** automático cuando la batería llegue a cierto porcentaje:\n\n- Ve a **Ajustes → Batería → Ahorro de energía** y configúralo para que se active al 20% o 15%. Esto extenderá la autonomía y te dará más tiempo para encontrar un cargador.\n\n---\n\n**En resumen:** no puedes cambiar los 60 segundos del aviso crítico del sistema, pero sí puedes crear tu propia alerta personalizada con MacroDroid a un porcentaje más alto (10–15%) y así tener 5, 10 o más minutos de anticipación."
+          },
+          "createTime": "2026-08-20T08:35:14.797645987Z"
+        }
+      ],
+      "refs": {
+        "searchChunks": [
+          {
+            "id": "3",
+            "base": {
+              "title": "Bypassing auto Shutdown when Phone hits 0% charge (does it cause any damage?)",
+              "url": "https://xdaforums.com/t/bypassing-auto-shutdown-when-phone-hits-0-charge-does-it-cause-any-damage.4628275/",
+              "siteName": "xdaforums.com",
+              "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/xdaforums.com",
+              "coverUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C8Y5TrnEdWSJFp7rz7sgYnDO7HCqOxV63tD07q4nWsIF",
+              "snippet": "a low battery, shutting down in 30 seconds warning) 30 seconds warning) It is also used by the Android system to determine when to display low ..."
+            },
+            "refIndex": "web_search:2#2"
+          },
+          {
+            "id": "6",
+            "base": {
+              "title": "Get a Low-Battery Shutdown Countdown Timer on Your Android [How-To]",
+              "url": "https://www.youtube.com/watch",
+              "siteName": "youtube.com",
+              "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/youtube.com",
+              "coverUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C9czaqPJQ5ERHq2wB1eeX9KojaNTstcFGx1GkssWLGEV",
+              "snippet": "I'm going to show you how to apply this countdown to your device that pops up right before your device wants to shut down due to low battery."
+            },
+            "refIndex": "web_search:2#5"
+          },
+          {
+            "id": "9",
+            "base": {
+              "title": "Cómo configurar notificaciones de batería en tu celular | Tutorial",
+              "url": "https://www.tiktok.com/@josephramirezrivera/video/6984545745172958469",
+              "siteName": "tiktok.com",
+              "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/tiktok.com",
+              "coverUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C71rzsma69vNM4ZtSLYoBCiK4hVDUMOBSFG5u7kJOKVN",
+              "snippet": "Para configurarlo, simplemente hacen clic en el símbolo de más. Por ejemplo, para la batería llena, colocan el valor de 99 y pueden elegir una ..."
+            },
+            "refIndex": "web_search:1#8"
+          },
+          {
+            "id": "5",
+            "base": {
+              "title": "How to set up a low battery alert | MacroDroid #4",
+              "url": "https://www.youtube.com/watch",
+              "siteName": "youtube.com",
+              "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/youtube.com",
+              "coverUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7CjAZsiaRR8gAUEeAksfXKvkUwvRxN2f2aRoWZymJolIl",
+              "snippet": "En este video les traigo como configurar un mensaje que se mostrará en nuestras pantallas cada minuto cuando la batería llegue a un ..."
+            },
+            "refIndex": "web_search:1#4"
+          },
+          {
+            "id": "4",
+            "base": {
+              "title": "Cómo hacer una alerta de batería baja que solo se ...",
+              "url": "https://www.reddit.com/r/tasker/comments/1hdb3b2/how_to_make_low_battery_alert_that_only_stops/",
+              "siteName": "reddit.com",
+              "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/reddit.com",
+              "coverUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C7YmaXPUx5dRmjrcN6Sqspaf9llA61QVoxjIfDvfKEny",
+              "snippet": "¿Alguien más inteligente que yo me puede dar una pista para algo que he estado tratando de hacer durante la última hora? Sé que es fácil de hacer, ..."
+            },
+            "refIndex": "web_search:1#3"
+          },
+          {
+            "id": "2",
+            "base": {
+              "title": "[Móvil] ¿Qué es la alerta personalizada de batería baja?",
+              "url": "https://www.asus.com/latin/support/faq/1043103/",
+              "siteName": "ASUS",
+              "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/asus.com",
+              "coverUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C8VlAQ2Xxjo0jznR6RqTz7neNunIhfZtIYkBcmV5WZi3",
+              "snippet": "Deslice el dedo hacia abajo desde la parte superior de la pantalla para acceder a Configuración rápida > toque el ícono Configuración > Batería ..."
+            },
+            "refIndex": "web_search:1#1"
+          },
+          {
+            "id": "8",
+            "base": {
+              "title": "Configurar un aviso para cuando la batería esté cargada",
+              "url": "https://www.youtube.com/watch",
+              "siteName": "youtube.com",
+              "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/youtube.com",
+              "coverUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7CjmpF0lAhu1wU3WGmlELWX56cjsuYBsR6RPTuy8JJPHj",
+              "snippet": "Configurar un aviso para cuando la batería esté cargada | MacroDroid #2 (Actualización 2020) ... Ancla la App Primero — Así se hace en Android."
+            },
+            "refIndex": "web_search:2#7"
+          },
+          {
+            "id": "7",
+            "base": {
+              "title": "Macrodroid",
+              "url": "https://www.youtube.com/playlist",
+              "siteName": "youtube.com",
+              "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/youtube.com",
+              "coverUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7CiGEnWCUbpbEpDzwiXJHmunliCcalDdqmL9cxviMxngM",
+              "snippet": "Cómo configurar un aviso para cuando la batería esté cargada | MacroDroid #1 · Configurar un aviso para cuando la batería esté cargada | MacroDroid #2 ( ..."
+            },
+            "refIndex": "web_search:2#6"
+          },
+          {
+            "id": "7",
+            "base": {
+              "title": "HUAWEI MatePad 11.5 - HUAWEI Latin",
+              "url": "https://consumer.huawei.com/latin/tablets/matepad-11-5-2025/",
+              "siteName": "Huawei Consumer",
+              "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/consumer.huawei.com",
+              "coverUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7CjPi3S6YG4SKItUIlzFNx2MbNr21LqYdb1g4qxZqdRmN",
+              "snippet": "Sumérgete en la pantalla HUAWEI FullView Display 6 de 2.5K, 3 120 Hz y 11.5 pulgadas, donde las imágenes fluidas cobran vida con detalles extraordinarios."
+            },
+            "refIndex": "web_search:1#6"
+          },
+          {
+            "id": "3",
+            "base": {
+              "title": "Información sobre las notificaciones de batería baja",
+              "url": "https://ring.com/es/es/support/articles/hof51/Learn-About-Low-Battery-Notifications",
+              "siteName": "Ring",
+              "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/ring.com",
+              "coverUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7CjDGNchxOlrtrDYQ34JVwB3SCyffY0WIAP8EW0nBItfe",
+              "snippet": "Las funciones que puedes ajustar desde la pantalla de notificación de batería baja son: Frecuencia de la captura continua: disminuye la frecuencia con la que el ..."
+            },
+            "refIndex": "web_search:1#2"
+          },
+          {
+            "id": "4",
+            "base": {
+              "title": "See How Long Your Android Has Before Automatically Shutting Down from a Low Battery",
+              "url": "https://android.gadgethacks.com/how-to/see-long-your-android-has-before-automatically-shutting-down-from-low-battery-0161880/",
+              "siteName": "Gadget Hacks",
+              "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/android.gadgethacks.com",
+              "coverUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C8rIiZyQvOyqcNtk6p1Lggd4tB0SawpfbeOenGMnKYGk",
+              "snippet": "Yes, there is a low battery warning, exactly how much time is left before the device initiates its shutdown process. The time will remain ..."
+            },
+            "refIndex": "web_search:2#3"
+          },
+          {
+            "id": "9",
+            "base": {
+              "title": "Disparador: Nivel de Batería - MacroDroid Wiki",
+              "url": "https://wiki.macrodroid.com/wiki/index.php/Trigger:_Battery_Level/es",
+              "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/wiki.macrodroid.com",
+              "coverUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C8VaiC9DoSY7bjN7qmGokN7jUW4tvoViuS7LIZd18qXl",
+              "snippet": "El disparador Nivel de Batería se activa cuando el nivel de batería aumenta o disminuye hasta un nivel seleccionado, o con cualquier cambio ...",
+              "publishTime": "2026-07-26T16:00:00Z"
+            },
+            "refIndex": "web_search:2#8"
+          },
+          {
+            "id": "1",
+            "base": {
+              "title": "La batería de la HUAWEI MatePad Paper se agota rápidamente y su tiempo en estado de inactividad es corto",
+              "url": "https://consumer.huawei.com/ar/support/content/es-us15879850/",
+              "siteName": "Huawei Consumer",
+              "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/consumer.huawei.com",
+              "coverUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C7g95vQs7JzASBDX617AvWlUEOiI0LVi3vRlPcRXb9Fq",
+              "snippet": "Usa la tableta hasta que el nivel de batería esté por debajo del 20 % y luego cárgala después de que haya estado en modo de espera durante 10 minutos. Una vez ..."
+            },
+            "refIndex": "web_search:1#0"
+          },
+          {
+            "id": "1",
+            "base": {
+              "title": "How to set up a low battery alert | MacroDroid #4",
+              "url": "https://www.youtube.com/watch",
+              "siteName": "youtube.com",
+              "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/youtube.com",
+              "coverUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7CjAZsiaRR8gAUEeAksfXKvkUwvRxN2f2aRoWZymJolIl",
+              "snippet": "En este video les traigo como configurar un mensaje que se mostrará en nuestras pantallas cada minuto cuando la batería llegue a un ..."
+            },
+            "refIndex": "web_search:2#0"
+          },
+          {
+            "id": "2",
+            "base": {
+              "title": "Cómo configurar un aviso para cuando la batería esté cargada",
+              "url": "https://www.youtube.com/watch",
+              "siteName": "youtube.com",
+              "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/youtube.com",
+              "coverUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C8uwal3hDCn2yv0QIuajaEiTOzqcoZoxdEJtAxVKOpvd",
+              "snippet": "como configurar una alarma o aviso para cuando la batería. Configurar un aviso para cuando la batería esté cargada | MacroDroid. ANDROID ALARM ..."
+            },
+            "refIndex": "web_search:2#1"
+          },
+          {
+            "id": "8",
+            "base": {
+              "title": "¿Sin notificación de batería baja? : r/AndroidQuestions",
+              "url": "https://www.reddit.com/r/AndroidQuestions/comments/1e10i8j/no_notification_for_low_battery/",
+              "siteName": "reddit.com",
+              "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/reddit.com",
+              "coverUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C7xEnVbuxUwKnh718jateGlPQzUzi3fBx2mqGkAzHoz3",
+              "snippet": "Hola, me di cuenta que mi teléfono no me avisa cuando la batería está baja, ni antes de que se apague por falta de batería - me enteré de la peor ..."
+            },
+            "refIndex": "web_search:1#7"
+          },
+          {
+            "id": "5",
+            "base": {
+              "title": "Simulate low battery & low memory in Android",
+              "url": "https://stackoverflow.com/questions/3656594/simulate-low-battery-low-memory-in-android",
+              "siteName": "Stack Overflow",
+              "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/stackoverflow.com",
+              "coverUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C8GO3WfSkdVRpcWUyG6zcczqODyS3ER1kzjmLgCZfzfv",
+              "snippet": "In order to generate the notifications i need to know about how to generate the low battery and low memory interrupts programmatically. Can any one ..."
+            },
+            "refIndex": "web_search:2#4"
+          },
+          {
+            "id": "6",
+            "base": {
+              "title": "Cómo activar alerta de ‘batería baja’ con Siri #trucosiphone ...",
+              "url": "https://www.tiktok.com/@soymaulozano/video/6981599625627077893",
+              "siteName": "tiktok.com",
+              "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/tiktok.com",
+              "coverUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C8XRCFq1rMmvtpfYqd2HshIU5HYuTXCJcOLOKfas5Ij1",
+              "snippet": "Cómo activar alerta de 'batería baja' con Siri. Cómo Configurar A Siri. How to Change The Max Capacity of Your Battery Percentage on Your Iphone"
+            },
+            "refIndex": "web_search:1#5"
+          }
+        ]
+      },
+      "references": [
+        {
+          "matchedText": "cite🛠web_search:2#2:~:text=a low battery, shutting down...30 seconds warning)",
+          "type": "TYPE_CITE",
+          "items": [
+            {
+              "search": {
+                "id": "3",
+                "base": {
+                  "title": "Bypassing auto Shutdown when Phone hits 0% charge (does it cause any damage?)",
+                  "url": "https://xdaforums.com/t/bypassing-auto-shutdown-when-phone-hits-0-charge-does-it-cause-any-damage.4628275/",
+                  "siteName": "xdaforums.com",
+                  "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/xdaforums.com",
+                  "coverUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C8Y5TrnEdWSJFp7rz7sgYnDO7HCqOxV63tD07q4nWsIF",
+                  "snippet": "a low battery, shutting down in 30 seconds warning) 30 seconds warning) It is also used by the Android system to determine when to display low ...",
+                  "highlight": "<label>a low battery, shutting down in 30 seconds warning)</label> 30 seconds warning) It is also used by the Android system to determine when to display low ...## Bypassing auto Shutdown when Phone hits 0% charge (does it cause any damage?)\n\n-  Thread starter zinkles\n\n-  Start date Sep 17, 2023\n\n-  Share\n\n-  #...",
+                  "textFragment": "a low battery, shutting down in 30 seconds warning)"
+                },
+                "refIndex": "web_search:2#2"
+              }
+            }
+          ]
+        },
+        {
+          "matchedText": "cite🛠web_search:2#0:~:text=Como configurar un aviso de...batería llegue a un",
+          "type": "TYPE_CITE",
+          "items": [
+            {
+              "search": {
+                "id": "1",
+                "base": {
+                  "title": "How to set up a low battery alert | MacroDroid #4",
+                  "url": "https://www.youtube.com/watch",
+                  "siteName": "youtube.com",
+                  "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/youtube.com",
+                  "coverUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7CjAZsiaRR8gAUEeAksfXKvkUwvRxN2f2aRoWZymJolIl",
+                  "snippet": "En este video les traigo como configurar un mensaje que se mostrará en nuestras pantallas cada minuto cuando la batería llegue a un ...",
+                  "highlight": "<label>Como configurar un aviso de batería baja \\| Macrodroid #4\n\n44Likes\n\n2,520Views\n\n20223 Sept\n\nEn este video les traigo como configurar un mensaje que se mostrará en nuestras pantallas cada minuto cuando la batería llegue a un</label> porcentaje configurado, no dejará de mostrar el mensaje hasta que conecte...",
+                  "textFragment": "Como configurar un aviso de batería baja \\| Macrodroid #4\n\n44Likes\n\n2,520Views\n\n20223 Sept\n\nEn este video les traigo como configurar un mensaje que se mostrará en nuestras pantallas cada minuto cuando la batería llegue a un"
+                },
+                "refIndex": "web_search:2#0"
+              }
+            }
+          ]
+        },
+        {
+          "matchedText": "cite🛠web_search:2#3:~:text=Now select when you...five seconds before your device shuts off",
+          "type": "TYPE_CITE",
+          "items": [
+            {
+              "search": {
+                "id": "4",
+                "base": {
+                  "title": "See How Long Your Android Has Before Automatically Shutting Down from a Low Battery",
+                  "url": "https://android.gadgethacks.com/how-to/see-long-your-android-has-before-automatically-shutting-down-from-low-battery-0161880/",
+                  "siteName": "Gadget Hacks",
+                  "iconUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/android.gadgethacks.com",
+                  "coverUrl": "https://kimi-web-img.kimi.ai/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C8rIiZyQvOyqcNtk6p1Lggd4tB0SawpfbeOenGMnKYGk",
+                  "snippet": "Yes, there is a low battery warning, exactly how much time is left before the device initiates its shutdown process. The time will remain ...",
+                  "highlight": "<label>Now select when you want to receive the countdown. You can have it anywhere from sixty seconds to a quick five seconds before your device shuts off</label>.\n\n## Try It Out & Run to Your Charger\n\nNow whenever you approach that critical moment, your device will show you a countdown timer, which hopefully w...",
+                  "textFragment": "Now select when you want to receive the countdown. You can have it anywhere from sixty seconds to a quick five seconds before your device shuts off"
+                },
+                "refIndex": "web_search:2#3"
+              }
+            }
+          ]
+        }
+      ],
+      "scenario": "SCENARIO_K2D5",
+      "createTime": "2026-08-20T08:34:23.714977Z",
+      "isGoal": false
+    },
+    {
+      "id": "1a01e4e9-d622-8841-8000-0a75ec512ee7",
+      "parentId": "1a01e4e9-d622-8841-8000-097590bfd6c0",
+      "childrenMessageIds": [
+        "1a01e4e9-d622-8842-8000-0a75ec4116c8"
+      ],
+      "role": "user",
+      "status": "MESSAGE_STATUS_COMPLETED",
+      "blocks": [
+        {
+          "text": {
+            "content": "tengo un huawei matepad 11.5 y cuando se acaba la bateria me muestra un mensaje de que en 60 segundos se cerrara el tablet, podria configurar para que me avise 5 minutos antes o 10 minutos antes? como?"
+          }
+        }
+      ],
+      "scenario": "SCENARIO_K2D5",
+      "createTime": "2026-08-20T08:34:23.714974Z",
+      "isGoal": false
+    },
+    {
+      "id": "1a01e4e9-d622-8841-8000-097590bfd6c0",
+      "parentId": "00000000-0000-0000-0000-000000000000",
+      "childrenMessageIds": [
+        "1a01e4e9-d622-8841-8000-0a75ec512ee7"
+      ],
+      "role": "system",
+      "status": "MESSAGE_STATUS_UNSPECIFIED",
+      "createTime": "2026-08-20T08:34:24.073230Z",
+      "isGoal": false
+    }
+  ],
+  "normalized_candidate": [
+    {
+      "id": "1a01e4e9-d622-8842-8000-0a75ec4116c8",
+      "role": "assistant",
+      "created_at": "2026-08-20T08:34:23.714Z",
+      "content": " La respuesta corta es **no**: en HarmonyOS (el sistema de tu Huawei MatePad 11.5) **no existe una configuración nativa** para cambiar ese aviso de \"60 segundos para apagarse\" a 5 o 10 minutos. Ese mensaje aparece cuando la batería llega a un nivel crítico (generalmente 1–2%) y es un comportamiento fijo del sistema.cite🛠web_search:2#2:~:text=a low battery, shutting down...30 seconds warning)\n\nSin embargo, sí puedes lograr algo muy parecido con una **alerta personalizada anticipada**. Aquí te explico las opciones:\n\n---\n\n### Opción recomendada: MacroDroid (gratuita)\n\nCon la app **MacroDroid** puedes crear una alerta que te avise cuando la batería baje, por ejemplo, al **15% o 10%**, dándote muchos minutos de margen antes de llegar al umbral crítico. cite🛠web_search:2#0:~:text=Como configurar un aviso de...batería llegue a un\n\n**Cómo configurarlo:**\n\n1. Descarga **MacroDroid** desde AppGallery o la Play Store.\n2. Crea una nueva macro con el disparador **\"Nivel de Batería\"** (*Battery Level*).\n3. Selecciona que se active cuando la batería **descienda** al porcentaje que prefieras (ej. 15%, 10%).\n4. Como acción, elige:\n   - Mostrar una **notificación persistente**\n   - Reproducir un **sonido de alarma**\n   - Mostrar un **mensaje en pantalla** (toast o popup)\n5. Guarda y activa la macro.\n\nAsí, cuando tu tablet llegue al 15% o 10%, recibirás una alerta clara con mucho tiempo de anticipación.\n\n---\n\n### Opción avanzada (no recomendada para la mayoría)\n\nExisten métodos con **root + Xposed Framework** que permiten modificar el temporizador de apagado por batería baja (hay un módulo llamado *Battery Shutdown Manager*), pero requieren modificar el sistema de forma profunda, anular la garantía y correr riesgos de seguridad. En una tablet moderna como la MatePad 11.5 no vale la pena. cite🛠web_search:2#3:~:text=Now select when you...five seconds before your device shuts off\n\n---\n\n### Consejo adicional\n\nTambién puedes activar el **Modo de ahorro de energía** automático cuando la batería llegue a cierto porcentaje:\n\n- Ve a **Ajustes → Batería → Ahorro de energía** y configúralo para que se active al 20% o 15%. Esto extenderá la autonomía y te dará más tiempo para encontrar un cargador.\n\n---\n\n**En resumen:** no puedes cambiar los 60 segundos del aviso crítico del sistema, pero sí puedes crear tu propia alerta personalizada con MacroDroid a un porcentaje más alto (10–15%) y así tener 5, 10 o más minutos de anticipación.\n\n[Sources]\nBypassing auto Shutdown when Phone hits 0% charge (does it cause any damage?) https://xdaforums.com/t/bypassing-auto-shutdown-when-phone-hits-0-charge-does-it-cause-any-damage.4628275/\nGet a Low-Battery Shutdown Countdown Timer on Your Android [How-To] https://www.youtube.com/watch?v=nrkQxpgo6Ec\nCómo configurar notificaciones de batería en tu celular | Tutorial https://www.tiktok.com/@josephramirezrivera/video/6984545745172958469?lang=en\nHow to set up a low battery alert | MacroDroid #4 https://www.youtube.com/watch?v=gcfju-bnmK4\nCómo hacer una alerta de batería baja que solo se ... https://www.reddit.com/r/tasker/comments/1hdb3b2/how_to_make_low_battery_alert_that_only_stops/?tl=es-419\n[Móvil] ¿Qué es la alerta personalizada de batería baja? https://www.asus.com/latin/support/faq/1043103/\nConfigurar un aviso para cuando la batería esté cargada https://www.youtube.com/watch?v=4yrd6P25QOs\nMacrodroid https://www.youtube.com/playlist?list=PLhvkZV7rkWohwZ0GnwLs_wZMg-37Zk3Py\nHUAWEI MatePad 11.5 - HUAWEI Latin https://consumer.huawei.com/latin/tablets/matepad-11-5-2025/\nInformación sobre las notificaciones de batería baja https://ring.com/es/es/support/articles/hof51/Learn-About-Low-Battery-Notifications?srsltid=AfmBOorIcZHtVjShH5cgS843KD_nhTyupomULVqqpUHPTvG-C3TobcWk\nSee How Long Your Android Has Before Automatically Shutting Down from a Low Battery https://android.gadgethacks.com/how-to/see-long-your-android-has-before-automatically-shutting-down-from-low-battery-0161880/\nDisparador: Nivel de Batería - MacroDroid Wiki https://wiki.macrodroid.com/wiki/index.php/Trigger:_Battery_Level/es\nLa batería de la HUAWEI MatePad Paper se agota rápidamente y su tiempo en estado de inactividad es corto https://consumer.huawei.com/ar/support/content/es-us15879850/\nCómo configurar un aviso para cuando la batería esté cargada https://www.youtube.com/watch?v=60QxPv7BDoQ\n¿Sin notificación de batería baja? : r/AndroidQuestions https://www.reddit.com/r/AndroidQuestions/comments/1e10i8j/no_notification_for_low_battery/?tl=es-419\nSimulate low battery & low memory in Android https://stackoverflow.com/questions/3656594/simulate-low-battery-low-memory-in-android\nCómo activar alerta de ‘batería baja’ con Siri #trucosiphone ... https://www.tiktok.com/@soymaulozano/video/6981599625627077893"
+    },
+    {
+      "id": "1a01e4e9-d622-8841-8000-0a75ec512ee7",
+      "role": "user",
+      "created_at": "2026-08-20T08:34:23.714Z",
+      "content": "tengo un huawei matepad 11.5 y cuando se acaba la bateria me muestra un mensaje de que en 60 segundos se cerrara el tablet, podria configurar para que me avise 5 minutos antes o 10 minutos antes? como?"
+    }
+  ]
+}

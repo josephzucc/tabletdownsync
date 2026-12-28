@@ -1,0 +1,33 @@
+{
+  "format": "aichat-job-v1",
+  "id": "1b9285b5201040818cf8a6cf3a751261",
+  "provider": "gemini",
+  "state": "failed",
+  "stage": "editor",
+  "started_at": "2026-12-19T13:12:38.029018+00:00",
+  "chat_id": null,
+  "expected_chat_id": "d9bf919efbddbb4d",
+  "test_run_id": "e3583f91443540fda328240bcec6b2c4",
+  "step": "file",
+  "submission_may_have_occurred": false,
+  "report": null,
+  "tab_close": "kept",
+  "updated_at": "2026-12-19T13:12:39.632783+00:00",
+  "transitions": [
+    {
+      "at": "2026-12-19T13:12:38.029046+00:00",
+      "state": "waiting",
+      "stage": "awaiting-browser"
+    },
+    {
+      "at": "2026-12-19T13:12:39.563625+00:00",
+      "state": "claimed",
+      "stage": "editor"
+    },
+    {
+      "at": "2026-12-19T13:12:39.632783+00:00",
+      "state": "failed",
+      "stage": "editor"
+    }
+  ]
+}

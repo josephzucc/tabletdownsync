@@ -1,0 +1,3612 @@
+{
+ "consulta": {
+  "descripcion": "busqueda: \"enfermedad\" Y \"larga duración\" Y \"Directiva 2000/78\"",
+  "filtros": {
+   "texto": "\"enfermedad\" Y \"larga duración\" Y \"Directiva 2000/78\""
+  },
+  "fecha": "13/12/2026 12:17",
+  "aplicados_en_web": {}
+ },
+ "resultados": [
+  {
+   "ref": "11957918",
+   "db": "AN",
+   "fecha": "20261125",
+   "titulo": "STSJ Galicia, a 25 de noviembre de 2026 - ROJ: STSJ GAL 7119/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/a7bf19a2da9e4839a0a8778d75e36f0d/20261211",
+   "roj": "STSJ GAL 7119/2026",
+   "ecli": "ECLI:ES:TSJGAL:2026:7119",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "4836/2026",
+    "Municipio": "Coruña (A)",
+    "Ponente": "ALEJANDRO GRACIA LAFAJA",
+    "Nº Recurso": "2304/2026"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11947853",
+   "db": "AN",
+   "fecha": "20261116",
+   "titulo": "STSJ Aragón, a 16 de noviembre de 2026 - ROJ: STSJ AR 1736/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/1a44bd44326e8beaa0a8778d75e36f0d/20261202",
+   "roj": "STSJ AR 1736/2026",
+   "ecli": "ECLI:ES:TSJAR:2026:1736",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "801/2026",
+    "Municipio": "Zaragoza",
+    "Ponente": "MARIA LUISA CASARES VILLANUEVA",
+    "Nº Recurso": "720/2026"
+   },
+   "resumen": "febrero Usted ha estado en formación para la renovación del Certificado de Actitud Profesional (CAP). A partir del 17 de febrero y hasta el 21 de febrero de 2025 Usted se ha encontrado en situación de \"permiso retribuido\" en la intención por parte de la empresa de buscar la solución óptima que le permitiera desarrollar en la mejor de las condiciones su actividad laboral en un puesto diferente al que venía desempeñando. En este sentido, y para poder constatar su aptitud para reincorporarse a su puesto de trabajo habitual como Conductor-Perceptor tras la baja de larga duración, en fecha 20 de enero de 2025, nuestro servicio de prevención de riesgos laborales le realizó el correspondiente reconocimiento médico el cual quedó pendiente por emitir aptitud hasta que el servicio médico pudiera evaluar los informes que quedaron pendientes por aportar de su médico",
+   "info": []
+  },
+  {
+   "ref": "11943686",
+   "db": "AN",
+   "fecha": "20261104",
+   "titulo": "STSJ Galicia, a 04 de noviembre de 2026 - ROJ: STSJ GAL 6729/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/60420c7d24a18a8ca0a8778d75e36f0d/20261130",
+   "roj": "STSJ GAL 6729/2026",
+   "ecli": "ECLI:ES:TSJGAL:2026:6729",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "4480/2026",
+    "Municipio": "Coruña (A)",
+    "Ponente": "JUAN ANTONIO SAGREDO CAÑAVATE",
+    "Nº Recurso": "2474/2026"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11912443",
+   "db": "AN",
+   "fecha": "20261027",
+   "titulo": "STSJ País Vasco, a 27 de octubre de 2026 - ROJ: STSJ PV 3552/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/4312c41b40bcf44ea0a8778d75e36f0d/20261103",
+   "roj": "STSJ PV 3552/2026",
+   "ecli": "ECLI:ES:TSJPV:2026:3552",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2387/2026",
+    "Municipio": "Bilbao",
+    "Ponente": "JUAN CARLOS BENITO-BUTRON OCHOA",
+    "Nº Recurso": "1855/2026"
+   },
+   "resumen": "Despido disciplinario improcedente por transgresión de la buena fe; simulación de baja y ciclismo, sin contraindicación. Revisión de hechos. No vulneración de derechos fundamentales (salud, discapacidad, garantía de indemnidad y libertad sindical). Costas",
+   "info": []
+  },
+  {
+   "ref": "11903452",
+   "db": "AN",
+   "fecha": "20261006",
+   "titulo": "STSJ Asturias, a 06 de octubre de 2026 - ROJ: STSJ AS 2507/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/65ea9e3a0f89b732a0a8778d75e36f0d/20261027",
+   "roj": "STSJ AS 2507/2026",
+   "ecli": "ECLI:ES:TSJAS:2026:2507",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1624/2026",
+    "Municipio": "Oviedo",
+    "Ponente": "CATALINA ORDOÑEZ DIAZ",
+    "Nº Recurso": "798/2026"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11891297",
+   "db": "AN",
+   "fecha": "20260924",
+   "titulo": "STSJ Andalucía, a 24 de septiembre de 2026 - ROJ: STSJ AND 12678/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/27d645075a3dcb8da0a8778d75e36f0d/20261019",
+   "roj": "STSJ AND 12678/2026",
+   "ecli": "ECLI:ES:TSJAND:2026:12678",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2602/2026",
+    "Municipio": "Sevilla",
+    "Ponente": "JOSE JOAQUIN PEREZ-BENEYTO ABAD",
+    "Nº Recurso": "2221/2026"
+   },
+   "resumen": "Despido en situación de enfermedad. Nulidad del despido",
+   "info": []
+  },
+  {
+   "ref": "11878243",
+   "db": "AN",
+   "fecha": "20260924",
+   "titulo": "STSJ Madrid, a 24 de septiembre de 2026 - ROJ: STSJ M 11427/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/cc98d75ca1d615b9a0a8778d75e36f0d/20261007",
+   "roj": "STSJ M 11427/2026",
+   "ecli": "ECLI:ES:TSJM:2026:11427",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "568/2026",
+    "Municipio": "Madrid",
+    "Ponente": "SUSANA MARIA MOLINA GUTIERREZ",
+    "Nº Recurso": "149/2026"
+   },
+   "resumen": "cuando dice que será nulo el despido que tenga por móvil alguna de las causas de discriminación prohibidas en la Constitución Española o en la ley, si el despido tiene como móvil (causa o razón) la situación de enfermedad del trabajador, el despido será nulo. Esta previsión amplía la presencia de la enfermedad como causa de despido nulo que, como dice el Juzgado, anteriormente se identificaba, atendiendo a la interpretación de la Directiva 2000/78 CE del Consejo, de 27 de noviembre de 2000, relativa al establecimiento de un marco general para la igualdad de trato en el empleo y la ocupación (DOCE número 303, de 2 de diciembre de 2000), con la condición material de discapacitado del trabajador, bien porque sufra una enfermedad que formalmente constituía una discapacidad en sentido estricto, bien por padecer una larga enfermedad incapacitante (la sentencia del Tribunal Supremo",
+   "info": []
+  },
+  {
+   "ref": "11899685",
+   "db": "AN",
+   "fecha": "20260922",
+   "titulo": "STSJ Comunidad Valenciana, a 22 de septiembre de 2026 - ROJ: STSJ CV 4006/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/b3fdff7108b8d523a0a8778d75e36f0d/20261023",
+   "roj": "STSJ CV 4006/2026",
+   "ecli": "ECLI:ES:TSJCV:2026:4006",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2485/2026",
+    "Municipio": "Valencia",
+    "Ponente": "ALEJANDRO RAUSELL BORRELL",
+    "Nº Recurso": "530/2026"
+   },
+   "resumen": "acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores y si esta limitación es de larga duración, tal enfermedad puede estar incluida en el concepto de \"discapacidad\" en el sentido de la Directiva 2000/78 \" -apartado 41-; y c) \"En cambio, una enfermedad que no suponga una limitación de esta índole no estará comprendida en el concepto de \"discapacidad\" en el sentido de la Directiva 2000/78 \" -apartado 42. Y en relación con el carácter duradero de la limitación, en la STJUE de 1 de diciembre de 2016 (C-395/2015",
+   "info": []
+  },
+  {
+   "ref": "11925907",
+   "db": "AN",
+   "fecha": "20260922",
+   "titulo": "STIS Girona, a 22 de septiembre de 2026 - ROJ: STIS 4774/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/63b002fcde2bd848a0a8778d75e36f0d/20261116",
+   "roj": "STIS 4774/2026",
+   "ecli": "ECLI:ES:TIS:2026:4774",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "286/2026",
+    "Municipio": "Girona",
+    "Ponente": "BEATRIZ ALFARO GUTIERREZ",
+    "Nº Recurso": "1157/2025"
+   },
+   "resumen": "de la Directiva 2000/78, sino que la única que comprende tal protección es la enfermedad que produce una discapacidad (TSJ Cataluña 15-5-14). Así, para la concurrencia de una enfermedad asimilada a discapacidad a efectos de constituir causa de discriminación y activar la correspondiente tutela judicial, sería preciso: - una enfermedad diagnosticada, siendo indiferente su calificación como curable o incurable; - que tal enfermedad acarree una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, pueda impedir la participación plena y efectiva en la vida profesional en igualdad de condiciones con los demás trabajadores; - que tal limitación sea de larga duración ( TJUE 11-4-13, C-335/11 y C-337/11). Al respecto se ha interpretado que una limitación es duradera",
+   "info": []
+  },
+  {
+   "ref": "11876371",
+   "db": "AN",
+   "fecha": "20260918",
+   "titulo": "STSJ Galicia, a 18 de septiembre de 2026 - ROJ: STSJ GAL 5439/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/aa0457e55d48ef45a0a8778d75e36f0d/20261006",
+   "roj": "STSJ GAL 5439/2026",
+   "ecli": "ECLI:ES:TSJGAL:2026:5439",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "3753/2026",
+    "Municipio": "Coruña (A)",
+    "Ponente": "BEATRIZ RAMA INSUA",
+    "Nº Recurso": "1454/2026"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11918532",
+   "db": "AN",
+   "fecha": "20260917",
+   "titulo": "STSJ Canarias, a 17 de septiembre de 2026 - ROJ: STSJ ICAN 3601/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/7ca814d4251706eba0a8778d75e36f0d/20261109",
+   "roj": "STSJ ICAN 3601/2026",
+   "ecli": "ECLI:ES:TSJICAN:2026:3601",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1200/2026",
+    "Municipio": "Palmas de Gran Canaria (Las)",
+    "Ponente": "MARIA ROSARIO ARELLANO MARTINEZ",
+    "Nº Recurso": "646/2026"
+   },
+   "resumen": "intelectuales o sensoriales a largo plazo que, al interactuar con diversas barreras, puedan impedir su participación plena y efectiva en la sociedad, en igualdad de condiciones con las demás\". Por consiguiente, la Directiva 2000/78, que carece de una definición de discapacidad , debe interpretarse en la medida de lo posible de conformidad con dicha Convención. Era ésta una precisión respecto de la delimitación conceptual que había examinado el Tribunal de Justicia en la STJUE de 11 julio 2006, Chacón Navas, C-13/05, anterior a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición",
+   "info": []
+  },
+  {
+   "ref": "11882978",
+   "db": "AN",
+   "fecha": "20260916",
+   "titulo": "STSJ Andalucía, a 16 de septiembre de 2026 - ROJ: STSJ AND 12016/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/854d7ab3d7a49870a0a8778d75e36f0d/20261013",
+   "roj": "STSJ AND 12016/2026",
+   "ecli": "ECLI:ES:TSJAND:2026:12016",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1399/2026",
+    "Municipio": "Málaga",
+    "Ponente": "MANUEL MARTIN HERNANDEZ-CARRILLO",
+    "Nº Recurso": "880/2026"
+   },
+   "resumen": "de la valoración de su situación concreta a fin de conservar su puesto de trabajo a través del informe de conclusiones con el siguiente tenor: \"Reunidos en el centro comercial de EL CORTE INGLES SA de Mijas el responsable del Servicio de Vigilancia de la Salud, Dr. D. , el responsable del Servicio de Prevención de Riesgos Laborales D. y el responsable de RRHH, D. , con el fin de tratar su situación en cuanto a la posibilidad de valorar las condiciones adecuadas para su reincorporación al trabajo. Para dicha valoración se ha tenido en cuenta el informe realizado por el Área de Vigilancia de la Salud del centro, a raíz del examen de salud efectuado e pasado día 29 de abril de 2025, tras la ausencia de larga duración por motivos de salud, para el puesto de trabajo de venta en centro de oportunidades que anteriormente ocupaba. Asimismo, se efectuó el examen de salud por",
+   "info": []
+  },
+  {
+   "ref": "11893366",
+   "db": "AN",
+   "fecha": "20260817",
+   "titulo": "STIS Ciudad Real, a 17 de agosto de 2026 - ROJ: STIS 3338/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/94c6608586f80dc1a0a8778d75e36f0d/20261021",
+   "roj": "STIS 3338/2026",
+   "ecli": "ECLI:ES:TIS:2026:3338",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "388/2026",
+    "Municipio": "Ciudad Real",
+    "Ponente": "MAY EL-YOUSSEF LIMA",
+    "Nº Recurso": "953/2022"
+   },
+   "resumen": "MOV.GEOG.Y FUNCIONAL",
+   "info": []
+  },
+  {
+   "ref": "11858007",
+   "db": "AN",
+   "fecha": "20260730",
+   "titulo": "STSJ La Rioja, a 30 de julio de 2026 - ROJ: STSJ LR 349/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/1616bca64416a375a0a8778d75e36f0d/20260922",
+   "roj": "STSJ LR 349/2026",
+   "ecli": "ECLI:ES:TSJLR:2026:349",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "102/2026",
+    "Municipio": "Logroño",
+    "Ponente": "CARLOS GONZALEZ GONZALEZ",
+    "Nº Recurso": "102/2026"
+   },
+   "resumen": "Modificación sustancial de las condiciones de trabajo. Nulidad por vulneración de derechos fundamentales. Discapacidad y derecho a los ajustes razonables.",
+   "info": []
+  },
+  {
+   "ref": "11839763",
+   "db": "AN",
+   "fecha": "20260724",
+   "titulo": "STSJ Castilla y León, a 24 de julio de 2026 - ROJ: STSJ CL 3333/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/c55c3ab2ac3af139a0a8778d75e36f0d/20260904",
+   "roj": "STSJ CL 3333/2026",
+   "ecli": "ECLI:ES:TSJCL:2026:3333",
+   "sala": "",
+   "datos": {
+    "Municipio": "Valladolid",
+    "Ponente": "JOSE MANUEL RIESCO IGLESIAS",
+    "Nº Recurso": "1405/2026"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11836233",
+   "db": "AN",
+   "fecha": "20260722",
+   "titulo": "STSJ Galicia, a 22 de julio de 2026 - ROJ: STSJ GAL 5008/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/7c8954df1a2d5cf6a0a8778d75e36f0d/20260902",
+   "roj": "STSJ GAL 5008/2026",
+   "ecli": "ECLI:ES:TSJGAL:2026:5008",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "3373/2026",
+    "Municipio": "Coruña (A)",
+    "Ponente": "BEATRIZ RAMA INSUA",
+    "Nº Recurso": "864/2026"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11817836",
+   "db": "AN",
+   "fecha": "20260720",
+   "titulo": "STSJ Murcia, a 20 de julio de 2026 - ROJ: STSJ MU 1427/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/6f59c4a19ab45553a0a8778d75e36f0d/20260810",
+   "roj": "STSJ MU 1427/2026",
+   "ecli": "ECLI:ES:TSJMU:2026:1427",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "692/2026",
+    "Municipio": "Murcia",
+    "Ponente": "MARIA DOLORES NOGUEROLES PEÑA",
+    "Nº Recurso": "331/2026"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11839692",
+   "db": "AN",
+   "fecha": "20260716",
+   "titulo": "STSJ Andalucía, a 16 de julio de 2026 - ROJ: STSJ AND 11535/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/8d8d68ab1e9f138ea0a8778d75e36f0d/20260904",
+   "roj": "STSJ AND 11535/2026",
+   "ecli": "ECLI:ES:TSJAND:2026:11535",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2313/2026",
+    "Municipio": "Sevilla",
+    "Ponente": "AURORA BARRERO RODRIGUEZ",
+    "Nº Recurso": "2442/2024"
+   },
+   "resumen": "demás trabajadores y si esta limitación es de larga duración, tal enfermedad puede estar incluida en el concepto de «discapacidad» en el sentido de la Directiva 2000/78 . 42. En cambio, una enfermedad que no suponga una limitación de esta índole no estará comprendida en el concepto de «discapacidad» en el sentido de la Directiva 2000/78 . En efecto, la enfermedad en cuanto tal no puede considerarse un motivo que venga a añadirse a aquellos otros motivos en relación con los cuales la Directiva 2000/78 prohíbe toda discriminación (véase la sentencia Chacón Navas, antes citada, apartado 57).» Al historial del análisis de la Directiva 200/78 se añade la STJUE de 1-12-2016 (395/15), (Daouidi) en respuesta a la cuestión prejudicial planteada por un tribunal español acerca de un supuesto de despido hallándose el trabajador en situación de incapacidad temporal, con objeto",
+   "info": []
+  },
+  {
+   "ref": "11873105",
+   "db": "AN",
+   "fecha": "20260715",
+   "titulo": "STIS Vizcaya, a 15 de julio de 2026 - ROJ: STIS 2314/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/5185b15a09a110eea0a8778d75e36f0d/20261002",
+   "roj": "STIS 2314/2026",
+   "ecli": "ECLI:ES:TIS:2026:2314",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "235/2026",
+    "Municipio": "Bilbao",
+    "Ponente": "TERESA MONTALBAN GOMEZ",
+    "Nº Recurso": "949/2025"
+   },
+   "resumen": "despido venía de la mano del Tribunal de Justicia de la Unión Europea, en concreto del denominado Caso Daouidi. En síntesis y, para que la enfermedad se pudiera asimilar a la discapacidad a los efectos de discriminación de trato en las extinciones contractuales, era preciso que la incapacidad temporal revistiera un carácter duradero y se pudiera equiparar a la discriminación en los términos del artículo 2.1 de la Directiva 2000/78 . Con la promulgación de la Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación, sin embargo, la tradicional equiparación a la discapacidad a tenor de la duración, deja de tener sentido, pues en sí, la discriminación por enfermedad constituye un motivo de nulidad autónomo, según se desprende de los preceptos transcritos estableciéndose en la misma Ley otra novedad en relación al tratamiento de la enfermedad,",
+   "info": []
+  },
+  {
+   "ref": "11839567",
+   "db": "AN",
+   "fecha": "20260709",
+   "titulo": "STSJ Andalucía, a 09 de julio de 2026 - ROJ: STSJ AND 11346/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/41a740e5a0d8df12a0a8778d75e36f0d/20260904",
+   "roj": "STSJ AND 11346/2026",
+   "ecli": "ECLI:ES:TSJAND:2026:11346",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2134/2026",
+    "Municipio": "Sevilla",
+    "Ponente": "MARIA INMACULADA LIÑAN ROJO",
+    "Nº Recurso": "2253/2024"
+   },
+   "resumen": "o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores y si esta limitación es de larga duración, tal enfermedad puede estar incluida en el concepto de \"discapacidad\" en el sentido de la Directiva 2000/78 . 42. En cambio, una enfermedad que no suponga una limitación de esta índole no estará comprendida en el concepto de \"discapacidad\" en el sentido de la Directiva 2000/78 . En efecto, la enfermedad en cuanto tal no puede considerarse un motivo que venga a añadirse a aquellos otros motivos en relación con los cuales la Directiva 2000/78 prohíbe toda discriminación",
+   "info": []
+  },
+  {
+   "ref": "11820430",
+   "db": "AN",
+   "fecha": "20260709",
+   "titulo": "STSJ Galicia, a 09 de julio de 2026 - ROJ: STSJ GAL 4686/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/a6d245564aa991afa0a8778d75e36f0d/20260813",
+   "roj": "STSJ GAL 4686/2026",
+   "ecli": "ECLI:ES:TSJGAL:2026:4686",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "3216/2026",
+    "Municipio": "Coruña (A)",
+    "Ponente": "JORGE HAY ALBA",
+    "Nº Recurso": "97/2026"
+   },
+   "resumen": "MODIFICACION CONDIC.LABORALES",
+   "info": []
+  },
+  {
+   "ref": "11820803",
+   "db": "AN",
+   "fecha": "20260707",
+   "titulo": "STSJ Comunidad Valenciana, a 07 de julio de 2026 - ROJ: STSJ CV 3138/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/e2d199ccc3e21ed0a0a8778d75e36f0d/20260813",
+   "roj": "STSJ CV 3138/2026",
+   "ecli": "ECLI:ES:TSJCV:2026:3138",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2159/2026",
+    "Municipio": "Valencia",
+    "Ponente": "ENCARNACION LORENZO HERNANDEZ",
+    "Nº Recurso": "257/2026"
+   },
+   "resumen": "y 337/2011) hace dos afirmaciones de interés: 1ª) \"no se aprecia que la Directiva 2000/78 sólo pretenda comprender las discapacidades de nacimiento o debidas a accidentes, excluyendo las causadas por una enfermedad\" -apartado 40-; 2ª) \"procede estimar que, si una enfermedad curable o incurable acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores y si esta limitación es de larga duración, tal enfermedad puede estar incluida en el concepto de \"discapacidad\" en el sentido de la Directiva 2000/78\" -apartado 41-; y c) \"En cambio, una enfermedad que no suponga una limitación de esta índole no estará comprendida en el concepto de \"discapacidad\"",
+   "info": []
+  },
+  {
+   "ref": "11954435",
+   "db": "AN",
+   "fecha": "20260701",
+   "titulo": "STSJ Canarias, a 01 de julio de 2026 - ROJ: STSJ ICAN 4502/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/ce7c01c2d66a9f43a0a8778d75e36f0d/20261209",
+   "roj": "STSJ ICAN 4502/2026",
+   "ecli": "ECLI:ES:TSJICAN:2026:4502",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "524/2026",
+    "Municipio": "Santa Cruz de Tenerife",
+    "Ponente": "EDUARDO JESUS RAMOS REAL",
+    "Nº Recurso": "896/2025"
+   },
+   "resumen": "Cese por no superación del periodo de prueba. Nulidad por discriminación por razón de enfermedad. Trabajador cesado tras ser dado de baja médica por sufrir un accidente de trabajo.",
+   "info": []
+  },
+  {
+   "ref": "11805516",
+   "db": "AN",
+   "fecha": "20260630",
+   "titulo": "STSJ Galicia, a 30 de junio de 2026 - ROJ: STSJ GAL 4357/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/37c0e438ad379f21a0a8778d75e36f0d/20260727",
+   "roj": "STSJ GAL 4357/2026",
+   "ecli": "ECLI:ES:TSJGAL:2026:4357",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2964/2026",
+    "Municipio": "Coruña (A)",
+    "Ponente": "EMILIO FERNANDEZ DE MATA",
+    "Nº Recurso": "4471/2025"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11801014",
+   "db": "AN",
+   "fecha": "20260626",
+   "titulo": "STSJ Madrid, a 26 de junio de 2026 - ROJ: STSJ M 8696/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/5557683ad0f0b169a0a8778d75e36f0d/20260722",
+   "roj": "STSJ M 8696/2026",
+   "ecli": "ECLI:ES:TSJM:2026:8696",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "627/2026",
+    "Municipio": "Madrid",
+    "Ponente": "ANGELA MOSTAJO VEIGA",
+    "Nº Recurso": "292/2026"
+   },
+   "resumen": "en los que, como el que ocupaba , se ha declarado improcedente y no nulo un despido efectuado por causa de una enfermedad período de IT prolongado) 2.- La enfermedad de larga duración permite una relación de causalidad entre ésta y discapacidad. De forma subsidiaria se solicitaba que, en caso de considerar que enfermedad y discapacidad son conceptos diferentes con tratamientos diferentes, se admitiera la enfermedad como una seña identitaria adicional frente a las que proscribe discriminación la Directiva 2000/78. Se afirma que la enfermedad no está contemplada en el ámbito de protección del a Directiva, entre otras cosas, porque si se hubiese pretendido su inclusión así se hubiese hecho constar sin que pueda considerarse como una seña indentitaria que pemrita por esta vía llevar a cabo un tratamiento igualitario entre ambos conceptos.",
+   "info": []
+  },
+  {
+   "ref": "11816793",
+   "db": "AN",
+   "fecha": "20260625",
+   "titulo": "STSJ Comunidad Valenciana, a 25 de junio de 2026 - ROJ: STSJ CV 2952/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/55decb3a6742b77ba0a8778d75e36f0d/20260807",
+   "roj": "STSJ CV 2952/2026",
+   "ecli": "ECLI:ES:TSJCV:2026:2952",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1997/2026",
+    "Municipio": "Valencia",
+    "Ponente": "ENCARNACION LORENZO HERNANDEZ",
+    "Nº Recurso": "190/2026"
+   },
+   "resumen": "11 de abril de 2013 (C- 335 y 337/2011) hace dos afirmaciones de interés: 1ª) \"no se aprecia que la Directiva 2000/78 sólo pretenda comprender las discapacidades de nacimiento o debidas a accidentes, excluyendo las causadas por una enfermedad\" -apartado 40-; 2ª) \"procede estimar que, si una enfermedad curable o incurable acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores y si esta limitación es de larga duración, tal enfermedad puede estar incluida en el concepto de \"discapacidad\" en el sentido de la Directiva 2000/78\" -apartado 41-; y c) \"En cambio, una enfermedad que no suponga una limitación de esta índole no estará comprendida",
+   "info": []
+  },
+  {
+   "ref": "11799735",
+   "db": "AN",
+   "fecha": "20260625",
+   "titulo": "STSJ Andalucía, a 25 de junio de 2026 - ROJ: STSJ AND 8641/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/07e75129baf6bd8fa0a8778d75e36f0d/20260721",
+   "roj": "STSJ AND 8641/2026",
+   "ecli": "ECLI:ES:TSJAND:2026:8641",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1579/2026",
+    "Municipio": "Granada",
+    "Ponente": "RAFAELA HORCAS BALLESTEROS",
+    "Nº Recurso": "2047/2025"
+   },
+   "resumen": "Despido disciplinario de trabajadora que hacia comentarios inapropiados sobre compañeras de trabajo. Conducta relevante, despido procedente.",
+   "info": []
+  },
+  {
+   "ref": "11806304",
+   "db": "AN",
+   "fecha": "20260623",
+   "titulo": "STSJ Asturias, a 23 de junio de 2026 - ROJ: STSJ AS 1732/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/75377b42ffae3e06a0a8778d75e36f0d/20260727",
+   "roj": "STSJ AS 1732/2026",
+   "ecli": "ECLI:ES:TSJAS:2026:1732",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1086/2026",
+    "Municipio": "Oviedo",
+    "Ponente": "LAURA GARCIA-MONGE PIZARRO",
+    "Nº Recurso": "447/2026"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11815909",
+   "db": "AN",
+   "fecha": "20260617",
+   "titulo": "STSJ Comunidad Valenciana, a 17 de junio de 2026 - ROJ: STSJ CV 2860/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/266dec7c89d611a8a0a8778d75e36f0d/20260806",
+   "roj": "STSJ CV 2860/2026",
+   "ecli": "ECLI:ES:TSJCV:2026:2860",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1939/2026",
+    "Municipio": "Valencia",
+    "Ponente": "FRANCISCO JAVIER LLUCH CORELL",
+    "Nº Recurso": "17/2026"
+   },
+   "resumen": "y no discriminación (en vigor desde el 14/07/2022) que establece en su artículo 2.1 que «Nadie podrá ser discriminado por razón de nacimiento, origen racial o étnico, sexo, religión, convicción u opinión, edad, discapacidad, orientación o identidad sexual, expresión de género, enfermedad o condición de salud, estado serológico y/o predisposición genética a sufrir patologías y trastornos, lengua, situación socioeconómica, o cualquier otra condición o circunstancia personal o social». Este marco normativo ha sido objeto de aplicación por los tribunales tanto nacionales como internacionales en numerosas sentencias. Los criterios básicos sobre los que se asienta la jurisprudencia comunitaria en interpretación del artículo 5 de la Directiva 2000/78 aparecen recogidos en la reciente STJUE de 12 de marzo de 2026 (C-597/24) de la que",
+   "info": []
+  },
+  {
+   "ref": "11802825",
+   "db": "AN",
+   "fecha": "20260616",
+   "titulo": "STSJ Murcia, a 16 de junio de 2026 - ROJ: STSJ MU 1243/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/4c43672f694cbbf8a0a8778d75e36f0d/20260723",
+   "roj": "STSJ MU 1243/2026",
+   "ecli": "ECLI:ES:TSJMU:2026:1243",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "580/2026",
+    "Municipio": "Murcia",
+    "Ponente": "MARIANO GASCON VALERO",
+    "Nº Recurso": "250/2026"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11787716",
+   "db": "AN",
+   "fecha": "20260615",
+   "titulo": "STSJ Castilla y León, a 15 de junio de 2026 - ROJ: STSJ CL 2338/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/f3426eb155aca277a0a8778d75e36f0d/20260710",
+   "roj": "STSJ CL 2338/2026",
+   "ecli": "ECLI:ES:TSJCL:2026:2338",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "367/2026",
+    "Municipio": "Burgos",
+    "Ponente": "CARLOS JOSE COSME MARTINEZ TORAL",
+    "Nº Recurso": "255/2026"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11779700",
+   "db": "AN",
+   "fecha": "20260615",
+   "titulo": "STSJ Aragón, a 15 de junio de 2026 - ROJ: STSJ AR 1010/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/15bdace20c8a5153a0a8778d75e36f0d/20260702",
+   "roj": "STSJ AR 1010/2026",
+   "ecli": "ECLI:ES:TSJAR:2026:1010",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "466/2026",
+    "Municipio": "Zaragoza",
+    "Ponente": "MARIANO FUSTERO GALVE",
+    "Nº Recurso": "325/2026"
+   },
+   "resumen": "2013: \"una enfermedad curable o incurable acarrea una limitación, deriva en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores y si esta limitación es de larga duración, tal enfermedad puede estar incluida en el concepto de «discapacidad» en el sentido de la Directiva 2000/78 .\" Establece el art. 2.1 de la Ley 15/2022, de 12 de julio que nadie podrá ser discriminado por razón de nacimiento, origen racial o étnico, sexo, religión, convicción u opinión, edad, discapacidad, orientación o identidad sexual, expresión de género, enfermedado condición de salud, estado serológico y/o predisposición genética a",
+   "info": []
+  },
+  {
+   "ref": "11787781",
+   "db": "AN",
+   "fecha": "20260611",
+   "titulo": "STSJ Galicia, a 11 de junio de 2026 - ROJ: STSJ GAL 3895/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/34589bb3d29c7af3a0a8778d75e36f0d/20260710",
+   "roj": "STSJ GAL 3895/2026",
+   "ecli": "ECLI:ES:TSJGAL:2026:3895",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2759/2026",
+    "Municipio": "Coruña (A)",
+    "Ponente": "JOSE ANTONIO MERINO PALAZUELO",
+    "Nº Recurso": "827/2026"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11788422",
+   "db": "AN",
+   "fecha": "20260611",
+   "titulo": "STSJ Murcia, a 11 de junio de 2026 - ROJ: STSJ MU 1076/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/8f323a8caf07a5b6a0a8778d75e36f0d/20260710",
+   "roj": "STSJ MU 1076/2026",
+   "ecli": "ECLI:ES:TSJMU:2026:1076",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "515/2026",
+    "Municipio": "Murcia",
+    "Ponente": "MARIANO GASCON VALERO",
+    "Nº Recurso": "214/2026"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11800316",
+   "db": "AN",
+   "fecha": "20260611",
+   "titulo": "STIS Pontevedra, a 11 de junio de 2026 - ROJ: STIS 1640/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/26d1465d0b69d185a0a8778d75e36f0d/20260721",
+   "roj": "STIS 1640/2026",
+   "ecli": "ECLI:ES:TIS:2026:1640",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "234/2026",
+    "Municipio": "Pontevedra",
+    "Ponente": "FERNANDO CABEZAS LEFLER",
+    "Nº Recurso": "213/2026"
+   },
+   "resumen": "MOV.GEOG.Y FUNCIONAL",
+   "info": []
+  },
+  {
+   "ref": "11796183",
+   "db": "AN",
+   "fecha": "20260609",
+   "titulo": "STSJ Castilla y León, a 09 de junio de 2026 - ROJ: STSJ CL 2557/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/31ebbc68bb506ae1a0a8778d75e36f0d/20260717",
+   "roj": "STSJ CL 2557/2026",
+   "ecli": "ECLI:ES:TSJCL:2026:2557",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "333/2026",
+    "Municipio": "Burgos",
+    "Ponente": "CARLOS JOSE COSME MARTINEZ TORAL",
+    "Nº Recurso": "239/2026"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11954396",
+   "db": "AN",
+   "fecha": "20260605",
+   "titulo": "STSJ Canarias, a 05 de junio de 2026 - ROJ: STSJ ICAN 4463/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/d304ed598b7e84f6a0a8778d75e36f0d/20261209",
+   "roj": "STSJ ICAN 4463/2026",
+   "ecli": "ECLI:ES:TSJICAN:2026:4463",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "475/2026",
+    "Municipio": "Santa Cruz de Tenerife",
+    "Ponente": "EDUARDO JESUS RAMOS REAL",
+    "Nº Recurso": "852/2025"
+   },
+   "resumen": "Despido objetivo por ineptitud sobrevenida. Jardinero. Nulidad por vulneración del derecho a no ser discriminado por razón de discapacidad. Informes contradictorios del servicio de prevención. Inactividad de la empresa para adaptar el puesto de trabajo.",
+   "info": []
+  },
+  {
+   "ref": "11803275",
+   "db": "AN",
+   "fecha": "20260603",
+   "titulo": "STSJ Andalucía, a 03 de junio de 2026 - ROJ: STSJ AND 9063/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/87ae28fcb990da51a0a8778d75e36f0d/20260723",
+   "roj": "STSJ AND 9063/2026",
+   "ecli": "ECLI:ES:TSJAND:2026:9063",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1682/2026",
+    "Municipio": "Sevilla",
+    "Ponente": "MARIA INMACULADA LIÑAN ROJO",
+    "Nº Recurso": "1992/2024"
+   },
+   "resumen": "demás trabajadores y si esta limitación es de larga duración, tal enfermedad puede estar incluida en el concepto de \"discapacidad\" en el sentido de la Directiva 2000/78 . 42. En cambio, una enfermedad que no suponga una limitación de esta índole no estará comprendida en el concepto de \"discapacidad\" en el sentido de la Directiva 2000/78 . En efecto, la enfermedad en cuanto tal no puede considerarse un motivo que venga a añadirse a aquellos otros motivos en relación con los cuales la Directiva 2000/78 prohíbe toda discriminación (véase la sentencia Chacón Navas, antes citada, apartado 57).\".. Resumiendo la evolución descrita con la incidencia de la Convención de la ONU ratificada por la UE mediante",
+   "info": []
+  },
+  {
+   "ref": "11808576",
+   "db": "AN",
+   "fecha": "20260602",
+   "titulo": "STIS Barcelona, a 02 de junio de 2026 - ROJ: STIS 1954/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/5b6c87d561e3ca32a0a8778d75e36f0d/20260729",
+   "roj": "STIS 1954/2026",
+   "ecli": "ECLI:ES:TIS:2026:1954",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "196/2026",
+    "Municipio": "Barcelona",
+    "Ponente": "LOURDES FREIRE FERNANDEZ",
+    "Nº Recurso": "315/2025"
+   },
+   "resumen": "persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores y si esta limitación es de larga duración, tal enfermedad puede estar incluida en el concepto de «discapacidad» en el sentido de la Directiva 2000/78 .42. En cambio, una enfermedad que no suponga una limitación de esta índole no estará comprendida en el concepto de «discapacidad» en el sentido de la Directiva 2000/78 . En efecto, la enfermedad en cuanto tal no puede considerarse un motivo que venga a añadirse a aquellos otros motivos en relación con los cuales la Directiva 2000/78 prohíbe toda discriminación (véase la sentencia Chacón Navas, antes citada, apartado 57).»5 Al historial del análisis de la Directiva 200/78 se añade la STJUE de 1-12-2016 (395/15), (Daouidi) en respuesta a la cuestión",
+   "info": []
+  },
+  {
+   "ref": "11760632",
+   "db": "TS",
+   "fecha": "20260529",
+   "titulo": "STS, a 29 de mayo de 2026 - ROJ: STS 2494/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/cd4d105331a57101a0a8778d75e36f0d/20260617",
+   "roj": "STS 2494/2026",
+   "ecli": "ECLI:ES:TS:2026:2494",
+   "sala": "Sala de lo Social",
+   "datos": {
+    "Nº de Resolución": "522/2026",
+    "Municipio": "Madrid",
+    "Ponente": "LUISA MARIA GOMEZ GARRIDO",
+    "Nº Recurso": "28/2025"
+   },
+   "resumen": "Valoración de la adecuación a derecho de las previsiones contenidas en el Acuerdo alcanzado el 29 de octubre de 2021 en el seno del Comité Sindical Interempresas en materia de retribución variable, en relación con determinadas ausencias.",
+   "info": []
+  },
+  {
+   "ref": "11788340",
+   "db": "AN",
+   "fecha": "20260525",
+   "titulo": "STSJ Andalucía, a 25 de mayo de 2026 - ROJ: STSJ AND 7355/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/a1e195ab32412d60a0a8778d75e36f0d/20260710",
+   "roj": "STSJ AND 7355/2026",
+   "ecli": "ECLI:ES:TSJAND:2026:7355",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "973/2026",
+    "Municipio": "Málaga",
+    "Ponente": "JOSE LUIS BARRAGAN MORALES",
+    "Nº Recurso": "523/2026"
+   },
+   "resumen": "General de la Seguridad Social por el que se le comunica la tramitación de baja con fecha 01/11/2024 (documento nº 8 del ramo de prueba de la parte actora). Duodécimo.- En fecha 15 de abril de 2025, el comité de empresa remitió un comunicado a la gerencia de Limpieza de Málaga con el siguiente tenor: \"Al director de recursos humanos. Sr. . Estimado Sr. Le remitidos el presente escrito, para comunicarle que el acuerdo que se estableció en la anterior paritaria de agregados a conducir se acordó en el acta de fecha 29 de julio de 2014 ratificado en acta de 09 de conductores, por jubilación con resolución del INSS, muerte, invalidez total para la profesión habitual, absoluta y gran invalidez, Tenemos en estos momentos a dos trabajadores que por orden de lista de agregados a conducir le correspondería la categoría de conductor. , baja IT larga duración 22/02/2024.",
+   "info": []
+  },
+  {
+   "ref": "11766857",
+   "db": "AN",
+   "fecha": "20260521",
+   "titulo": "STSJ Galicia, a 21 de mayo de 2026 - ROJ: STSJ GAL 3358/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/33b68ba3093952cea0a8778d75e36f0d/20260623",
+   "roj": "STSJ GAL 3358/2026",
+   "ecli": "ECLI:ES:TSJGAL:2026:3358",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2355/2026",
+    "Municipio": "Coruña (A)",
+    "Ponente": "JOSE ANTONIO MERINO PALAZUELO",
+    "Nº Recurso": "336/2026"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11793034",
+   "db": "AN",
+   "fecha": "20260519",
+   "titulo": "STSJ Comunidad Valenciana, a 19 de mayo de 2026 - ROJ: STSJ CV 2555/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/1ce2ea72010d592ea0a8778d75e36f0d/20260715",
+   "roj": "STSJ CV 2555/2026",
+   "ecli": "ECLI:ES:TSJCV:2026:2555",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1477/2026",
+    "Municipio": "Valencia",
+    "Ponente": "MIGUEL ANGEL BELTRAN ALEU",
+    "Nº Recurso": "3451/2025"
+   },
+   "resumen": "la sociedad, en igualdad de condiciones con las demás». Por consiguiente, la Directiva 2000/78 debe interpretarse en la medida de lo posible de conformidad con dicha Convención. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad «comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga",
+   "info": []
+  },
+  {
+   "ref": "11768273",
+   "db": "AN",
+   "fecha": "20260514",
+   "titulo": "STIS Barcelona, a 14 de mayo de 2026 - ROJ: STIS 1385/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/6ef274da54e8f2b7a0a8778d75e36f0d/20260624",
+   "roj": "STIS 1385/2026",
+   "ecli": "ECLI:ES:TIS:2026:1385",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "158/2026",
+    "Municipio": "Barcelona",
+    "Ponente": "FERNANDO MENDEZ DIESTRO",
+    "Nº Recurso": "443/2024"
+   },
+   "resumen": "que entre la baja y el acto extintivo haya transcurrido un plazo suficiente para poderse efectuar una asimilación con la baja (supuesto \" constatación de pasado\"); por otro, aquellos en los que, a pesar de no haber transcurrido un tiempo significativo, la patología concurrente, por los conocimientos médicos que se tienen, determinan la certeza de que la duración de la incapacidad temporal será de larga evolución (supuesto \" previsión de futuro\"). Sin embargo, como fácilmente se puede comprender, esta doctrina comunitaria comporta dos nuevos problemas hermenéuticos: a) uno cuantitativo (cuánto tiempo es larga duración); y b) otro subjetivo (esencialmente: el conocimiento por el empresario de la enfermedad o su duración). En el caso de despido por discapacidad por enfermedad de larga duración",
+   "info": []
+  },
+  {
+   "ref": "11790151",
+   "db": "AN",
+   "fecha": "20260514",
+   "titulo": "STSJ Andalucía, a 14 de mayo de 2026 - ROJ: STSJ AND 7981/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/c4acd7db3e6ce79da0a8778d75e36f0d/20260713",
+   "roj": "STSJ AND 7981/2026",
+   "ecli": "ECLI:ES:TSJAND:2026:7981",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1416/2026",
+    "Municipio": "Sevilla",
+    "Ponente": "VICTOR MERIDA MUÑOZ",
+    "Nº Recurso": "1631/2024"
+   },
+   "resumen": "2000/78/CE, equiparación que se daba cuando dicha enfermedad \"... diagnosticada médicamente como curable o incurable... acarrea una limitación, derivada... de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trata en la vida profesional en igualdad de condiciones con los demás trabajadores... si esta limitación es de larga duración...\".Debiendo tenerse en cuenta también que \"... el hecho de que el interesado se halle en situación de Incapacidad Temporal, con arreglo al Derecho nacional, de duración incierta, a causa de un accidente laboral no significa por sí solo, que la limitación de su capacidad pueda ser calificada de \"duradera\", con arreglo a la definición de \"discapacidad\" mencionada por esa Directiva... Entre los indicios que permiten considerar",
+   "info": []
+  },
+  {
+   "ref": "11790152",
+   "db": "AN",
+   "fecha": "20260514",
+   "titulo": "STSJ Andalucía, a 14 de mayo de 2026 - ROJ: STSJ AND 7982/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/c1f204fd3fcc6d1aa0a8778d75e36f0d/20260713",
+   "roj": "STSJ AND 7982/2026",
+   "ecli": "ECLI:ES:TSJAND:2026:7982",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1430/2026",
+    "Municipio": "Sevilla",
+    "Ponente": "MARIA INMACULADA LIÑAN ROJO",
+    "Nº Recurso": "1580/2026"
+   },
+   "resumen": "Tutela del derecho de libertad sindical.",
+   "info": []
+  },
+  {
+   "ref": "11790089",
+   "db": "AN",
+   "fecha": "20260507",
+   "titulo": "STSJ Andalucía, a 07 de mayo de 2026 - ROJ: STSJ AND 7899/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/18a4dd902c88e892a0a8778d75e36f0d/20260713",
+   "roj": "STSJ AND 7899/2026",
+   "ecli": "ECLI:ES:TSJAND:2026:7899",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1388/2026",
+    "Municipio": "Sevilla",
+    "Ponente": "CARLOS MANCHO SANCHEZ",
+    "Nº Recurso": "1589/2024"
+   },
+   "resumen": "con discapacidad incluyen a aquellas que tengan deficiencias físicas, mentales, intelectuales o sensoriales a largo plazo que, al interactuar con diversas barreras, puedan impedir su participación plena y efectiva en la sociedad, en igualdad de condiciones con las demás\". Por consiguiente, la Directiva 2000/78, que carece de una definición de discapacidad, debe interpretarse en la medida de lo posible de conformidad con dicha Convención. Era ésta una precisión respecto de la delimitación conceptual que había examinado el Tribunal de Justicia en la STJUE de 11 julio 2006, Chacón Navas, C-13/05, anterior a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración.",
+   "info": []
+  },
+  {
+   "ref": "11731514",
+   "db": "AN",
+   "fecha": "20260505",
+   "titulo": "STSJ Navarra, a 05 de mayo de 2026 - ROJ: STSJ NA 280/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/695b685a81ee6a10a0a8778d75e36f0d/20260522",
+   "roj": "STSJ NA 280/2026",
+   "ecli": "ECLI:ES:TSJNA:2026:280",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "176/2026",
+    "Municipio": "Pamplona/Iruña",
+    "Ponente": "CARLOS GONZALEZ GONZALEZ",
+    "Nº Recurso": "10/2026"
+   },
+   "resumen": "los conceptos de enfermedad y discapacidad a efectos de aplicación de la citada Directiva 2000/78, señaló que \"el concepto de discapacidad se refiere a una limitación derivada de dolencias físicas, mentales o psíquicas y que suponga un obstáculo para que la persona de que se trate participe en la vida profesional\",añadiendo más adelante que \"para que la limitación de que se trate pueda incluirse en el concepto de discapacidad, se requiere la probabilidad de que tal limitación sea de larga duración\".Finalmente, la conclusión que se alcanza en el apartado 51 de la citada resolución, es que \"La prohibición, en materia de despido, de la discriminación por motivos de discapacidad, recogida en los artículos 2, apartado 1 , y 3, apartado 1, letra c), de la Directiva 2000/78 , se opone a un despido",
+   "info": []
+  },
+  {
+   "ref": "11752637",
+   "db": "AN",
+   "fecha": "20260505",
+   "titulo": "STSJ Murcia, a 05 de mayo de 2026 - ROJ: STSJ MU 900/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/0a2ebb648339b1f2a0a8778d75e36f0d/20260610",
+   "roj": "STSJ MU 900/2026",
+   "ecli": "ECLI:ES:TSJMU:2026:900",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "394/2026",
+    "Municipio": "Murcia",
+    "Ponente": "MARIANO GASCON VALERO",
+    "Nº Recurso": "175/2026"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11776901",
+   "db": "AN",
+   "fecha": "20260430",
+   "titulo": "STIS Tarragona, a 30 de abril de 2026 - ROJ: STIS 1469/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/fee64b17581f8274a0a8778d75e36f0d/20260630",
+   "roj": "STIS 1469/2026",
+   "ecli": "ECLI:ES:TIS:2026:1469",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "231/2026",
+    "Municipio": "Reus",
+    "Ponente": "OSCAR MENDIZABAL FERNANDEZ",
+    "Nº Recurso": "568/2025"
+   },
+   "resumen": "que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores y si esta limitación es de larga duración, tal enfermedad puede estar incluida en el concepto de «discapacidad» en el sentido de la Directiva 2000/78 . 42. En cambio, una enfermedad que no suponga una limitación de esta índole no estará comprendida en el concepto de «discapacidad» en el sentido de la Directiva 2000/78 . En efecto, la enfermedad en cuanto tal no puede considerarse un motivo que venga a añadirse a aquellos otros motivos en relación con los cuales la Directiva 2000/78 prohíbe toda discriminación (véase la sentencia",
+   "info": []
+  },
+  {
+   "ref": "11722710",
+   "db": "AN",
+   "fecha": "20260428",
+   "titulo": "STSJ País Vasco, a 28 de abril de 2026 - ROJ: STSJ PV 1448/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/75c0a668fbbf6f90a0a8778d75e36f0d/20260515",
+   "roj": "STSJ PV 1448/2026",
+   "ecli": "ECLI:ES:TSJPV:2026:1448",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "975/2026",
+    "Municipio": "Bilbao",
+    "Ponente": "NURIA PERCHIN BENITO",
+    "Nº Recurso": "147/2026"
+   },
+   "resumen": "email de fecha 05 de Julio de 2024 a las 11:15 horas a lo que la empresa tramita el alta en el régimen general de la Seguridad Social en fecha 06 de Julio de 2024, disfrutando, desde ese día, las vacaciones anteriormente mencionadas finalizando éstas el día 27 de Agosto de 2024 al realizarse el reconocimiento médico por parte del Servicio de Prevención Ajeno de la empresa, preceptivo a la reincorporación del puesto de trabajo después de una baja de larga duración, el cual se realizó en fecha 23 de Julio de 2024. El resultado del reconocimiento médico, del cual Ud. dispone de él pero no obstante se le adjunta a la presente, arroja un resultado de apto con limitaciones, a lo que la empresa, como protocolo interno, realiza un informe de tiempos el cual se adjunta a la presente, resulta que sólo puede realizar un 20% de sus tareas de su profesión de ELECTRICISTA,",
+   "info": []
+  },
+  {
+   "ref": "11741246",
+   "db": "AN",
+   "fecha": "20260424",
+   "titulo": "STSJ Galicia, a 24 de abril de 2026 - ROJ: STSJ GAL 2767/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/ce95aaf143df11b4a0a8778d75e36f0d/20260601",
+   "roj": "STSJ GAL 2767/2026",
+   "ecli": "ECLI:ES:TSJGAL:2026:2767",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1912/2026",
+    "Municipio": "Coruña (A)",
+    "Ponente": "JUAN ANTONIO SAGREDO CAÑAVATE",
+    "Nº Recurso": "5572/2025"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11756735",
+   "db": "AN",
+   "fecha": "20260423",
+   "titulo": "STSJ Andalucía, a 23 de abril de 2026 - ROJ: STSJ AND 6550/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/233d891155f3073ba0a8778d75e36f0d/20260615",
+   "roj": "STSJ AND 6550/2026",
+   "ecli": "ECLI:ES:TSJAND:2026:6550",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1000/2026",
+    "Municipio": "Granada",
+    "Ponente": "FRANCISCO JOSE VILLAR DEL MORAL",
+    "Nº Recurso": "1289/2025"
+   },
+   "resumen": "Despido objetivo por causa productiva, declarado improcedente por falta de acreditación necesidad de amortizar puesto de encargado almacén, el del demandante. Se confirma improcedencia.",
+   "info": []
+  },
+  {
+   "ref": "11727593",
+   "db": "AN",
+   "fecha": "20260423",
+   "titulo": "STSJ Galicia, a 23 de abril de 2026 - ROJ: STSJ GAL 2327/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/c02a77736496664aa0a8778d75e36f0d/20260520",
+   "roj": "STSJ GAL 2327/2026",
+   "ecli": "ECLI:ES:TSJGAL:2026:2327",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1899/2026",
+    "Municipio": "Coruña (A)",
+    "Ponente": "JOSE ANTONIO MERINO PALAZUELO",
+    "Nº Recurso": "5594/2025"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11760682",
+   "db": "AN",
+   "fecha": "20260423",
+   "titulo": "STSJ Madrid, a 23 de abril de 2026 - ROJ: STSJ M 6338/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/e464532225d4f76ca0a8778d75e36f0d/20260617",
+   "roj": "STSJ M 6338/2026",
+   "ecli": "ECLI:ES:TSJM:2026:6338",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "345/2026",
+    "Municipio": "Madrid",
+    "Ponente": "RAQUEL VICENTE ANDRES",
+    "Nº Recurso": "943/2025"
+   },
+   "resumen": "de la Directiva 2000/78/CE por el TJUE y, finalmente, el efecto de la Ley 15/2022, que incorpora expresamente la enfermedad como motivo de discriminación e indica que según la doctrina del TJUE la enfermedad por sí solo no está incluida en la protección de la Directiva 2000/78, pero sí que lo estaría si genera una limitación duradera que impide la participación plena y efectiva en la vida profesional en igualdad de condiciones, por tratarse de una situación equivalente a la discapacidad y por ello una incapacidad temporal de duración incierta no equivale automáticamente a discapacidad, pero puede llegar a serlo si, atendiendo a datos objetivos y médicos, presenta un carácter largo o duradero y añade, no obstante, que tras la entrada en vigor de la Ley 15/2022, integral para la igualdad de trato y la no discriminación, se incluye expresamente la enfermedad",
+   "info": []
+  },
+  {
+   "ref": "11752014",
+   "db": "AN",
+   "fecha": "20260420",
+   "titulo": "STSJ Cataluña, a 20 de abril de 2026 - ROJ: STSJ CAT 4094/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/bc271690fca18a5ca0a8778d75e36f0d/20260610",
+   "roj": "STSJ CAT 4094/2026",
+   "ecli": "ECLI:ES:TSJCAT:2026:4094",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2353/2026",
+    "Municipio": "Barcelona",
+    "Ponente": "AMPARO ILLAN TEBA",
+    "Nº Recurso": "2377/2025"
+   },
+   "resumen": "no se fijaron los objetivos individuales para la misma en dicho año, por hallarse en situación de incapacidad temporal desde el 4-4-2022 hasta el 9-2-2023, por los argumentos que se resumen a continuación: -El sistema consistente en prorratear el bonus en los casos de incapacidad temporal superiores a 90 días constituye un trato discriminatorio por razón de enfermedad o condición de salud, proscrito por el artículo 14 de la Constitución Española y por el artículo 2.1 de la Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación. Señalando el magistrado de instancia que la conducta de la empresa no hace sino perjudicar a los trabajadores que causan bajas de larga duración, lo que atenta directamente contra el derecho a la salud y la integridad moral y dignidad de la persona trabajadora. -El hecho de no",
+   "info": []
+  },
+  {
+   "ref": "11730748",
+   "db": "AN",
+   "fecha": "20260416",
+   "titulo": "STSJ Galicia, a 16 de abril de 2026 - ROJ: STSJ GAL 2609/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/bd67c0df2240b20ca0a8778d75e36f0d/20260522",
+   "roj": "STSJ GAL 2609/2026",
+   "ecli": "ECLI:ES:TSJGAL:2026:2609",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1775/2026",
+    "Municipio": "Coruña (A)",
+    "Ponente": "JUAN ANTONIO SAGREDO CAÑAVATE",
+    "Nº Recurso": "5553/2025"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11728202",
+   "db": "AN",
+   "fecha": "20260409",
+   "titulo": "STSJ Andalucía, a 09 de abril de 2026 - ROJ: STSJ AND 5389/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/181f03a5928827afa0a8778d75e36f0d/20260520",
+   "roj": "STSJ AND 5389/2026",
+   "ecli": "ECLI:ES:TSJAND:2026:5389",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1125/2026",
+    "Municipio": "Sevilla",
+    "Ponente": "CARLOS MANCHO SANCHEZ",
+    "Nº Recurso": "1348/2024"
+   },
+   "resumen": "participación plena y efectiva en la sociedad, en igualdad de condiciones con las demás\". Por consiguiente, la Directiva 2000/78, que carece de una definición de discapacidad, debe interpretarse en la medida de lo posible de conformidad con dicha Convención. Era ésta una precisión respecto de la delimitación conceptual que había examinado el Tribunal de Justicia en la STJUE de 11 julio 2006, Chacón Navas, C-13/05, anterior a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable,",
+   "info": []
+  },
+  {
+   "ref": "11718659",
+   "db": "AN",
+   "fecha": "20260407",
+   "titulo": "STIS La Rioja, a 07 de abril de 2026 - ROJ: STIS 673/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/a629b7d55477792aa0a8778d75e36f0d/20260513",
+   "roj": "STIS 673/2026",
+   "ecli": "ECLI:ES:TIS:2026:673",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "87/2026",
+    "Municipio": "Logroño",
+    "Ponente": "LUISA ISABEL OLLERO VALLES",
+    "Nº Recurso": "854/2024"
+   },
+   "resumen": "MOV.GEOG.Y FUNCIONAL",
+   "info": []
+  },
+  {
+   "ref": "11736744",
+   "db": "AN",
+   "fecha": "20260326",
+   "titulo": "STSJ Canarias, a 26 de marzo de 2026 - ROJ: STSJ ICAN 731/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/c0f55d9cd9969e07a0a8778d75e36f0d/20260527",
+   "roj": "STSJ ICAN 731/2026",
+   "ecli": "ECLI:ES:TSJICAN:2026:731",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "245/2026",
+    "Municipio": "Santa Cruz de Tenerife",
+    "Ponente": "EDUARDO JESUS RAMOS REAL",
+    "Nº Recurso": "536/2025"
+   },
+   "resumen": "plazo\". Por su parte, en la sentencia de 11 de abril de 2013 se resuelve que el concepto de \"discapacidad\" a que se refiere la Directiva 2000/78 \"debe interpretarse en el sentido de que comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración. La naturaleza de las medidas que el empleador ha de adoptar no es determinante para considerar que al estado de salud de una persona le es aplicable este concepto\". Pero esta misma sentencia destaca",
+   "info": []
+  },
+  {
+   "ref": "11708465",
+   "db": "AN",
+   "fecha": "20260326",
+   "titulo": "STSJ Andalucía, a 26 de marzo de 2026 - ROJ: STSJ AND 3821/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/1a7121bea52afb7ca0a8778d75e36f0d/20260505",
+   "roj": "STSJ AND 3821/2026",
+   "ecli": "ECLI:ES:TSJAND:2026:3821",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "793/2026",
+    "Municipio": "Granada",
+    "Ponente": "MARIA DE LAS NIEVES BLANCA SANCHO VILLANOVA",
+    "Nº Recurso": "1824/2025"
+   },
+   "resumen": "la Directiva 2000/78 , que carece de una definición de discapacidad, debe interpretarse en la medida de lo posible de conformidad con dicha Convención. Era ésta una precisión respecto de la delimitación conceptual que había examinado el Tribunal de Justicia en la STJUE de 11 de julio de 2006 Chacón Navas C-13/05 , anterior a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular",
+   "info": []
+  },
+  {
+   "ref": "11708441",
+   "db": "AN",
+   "fecha": "20260326",
+   "titulo": "STSJ Andalucía, a 26 de marzo de 2026 - ROJ: STSJ AND 3797/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/5af7aa470bdba96fa0a8778d75e36f0d/20260505",
+   "roj": "STSJ AND 3797/2026",
+   "ecli": "ECLI:ES:TSJAND:2026:3797",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "809/2026",
+    "Municipio": "Granada",
+    "Ponente": "RAFAELA HORCAS BALLESTEROS",
+    "Nº Recurso": "1098/2025"
+   },
+   "resumen": "sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta sentencia, el TJUE utilizará ya siempre el concepto de discapacidad que surge de la Convención. Así lo ha hecho en las STJUE de 18 marzo 2014, Z, C-363/12; 18 diciembre 2014,",
+   "info": []
+  },
+  {
+   "ref": "11678947",
+   "db": "AN",
+   "fecha": "20260319",
+   "titulo": "STSJ Cantabria, a 19 de marzo de 2026 - ROJ: STSJ CANT 376/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/b6d1939db7846f5ea0a8778d75e36f0d/20260408",
+   "roj": "STSJ CANT 376/2026",
+   "ecli": "ECLI:ES:TSJCANT:2026:376",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "254/2026",
+    "Municipio": "Santander",
+    "Ponente": "ELENA PEREZ PEREZ",
+    "Nº Recurso": "27/2026"
+   },
+   "resumen": "barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores y si esta limitación es de larga duración, tal enfermedad puede estar incluida en el concepto de \"discapacidad\" en el sentido de la Directiva 2000/78\" -apartado 41-; y c) \"En cambio, una enfermedad que no suponga una limitación de esta índole no estará comprendida en el concepto de \"discapacidad\" en el sentido de la Directiva 2000/78\" -apartado 42-. En el mismo sentido se pronuncia la posterior la STJUE de 18 de diciembre de 2014 [asunto C-354/2013 (TJCE 2014, 479)], interpretando la directiva 2000/78 (LCEur 2000, 3383). Esta sentencia establece que la enfermedad puede llegar a ser considerada un factor de discriminación si llega a constituir una discapacidad, pues",
+   "info": []
+  },
+  {
+   "ref": "11692073",
+   "db": "AN",
+   "fecha": "20260317",
+   "titulo": "STSJ Asturias, a 17 de marzo de 2026 - ROJ: STSJ AS 717/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/4088defbe075ccdaa0a8778d75e36f0d/20260420",
+   "roj": "STSJ AS 717/2026",
+   "ecli": "ECLI:ES:TSJAS:2026:717",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "443/2026",
+    "Municipio": "Oviedo",
+    "Ponente": "CATALINA ORDOÑEZ DIAZ",
+    "Nº Recurso": "1996/2025"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11695248",
+   "db": "AN",
+   "fecha": "20260313",
+   "titulo": "STSJ Galicia, a 13 de marzo de 2026 - ROJ: STSJ GAL 1774/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/2ed9f306fe2e0c6ca0a8778d75e36f0d/20260422",
+   "roj": "STSJ GAL 1774/2026",
+   "ecli": "ECLI:ES:TSJGAL:2026:1774",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1240/2026",
+    "Municipio": "Coruña (A)",
+    "Ponente": "JORGE HAY ALBA",
+    "Nº Recurso": "5209/2025"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11690571",
+   "db": "AN",
+   "fecha": "20260312",
+   "titulo": "STSJ Murcia, a 12 de marzo de 2026 - ROJ: STSJ MU 493/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/fdaf9b0b2d58a85aa0a8778d75e36f0d/20260417",
+   "roj": "STSJ MU 493/2026",
+   "ecli": "ECLI:ES:TSJMU:2026:493",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "226/2026",
+    "Municipio": "Murcia",
+    "Ponente": "MARIANO GASCON VALERO",
+    "Nº Recurso": "874/2025"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11708320",
+   "db": "AN",
+   "fecha": "20260305",
+   "titulo": "STSJ Andalucía, a 05 de marzo de 2026 - ROJ: STSJ AND 3675/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/743fd0a10c2790cea0a8778d75e36f0d/20260505",
+   "roj": "STSJ AND 3675/2026",
+   "ecli": "ECLI:ES:TSJAND:2026:3675",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "578/2026",
+    "Municipio": "Granada",
+    "Ponente": "RAFAELA HORCAS BALLESTEROS",
+    "Nº Recurso": "885/2025"
+   },
+   "resumen": "Europea, art. 19 del Tratado de Funcionamiento de la Unión Europea y art. 1 de la Directiva 2000/78) y del propio legislador laboral ( art. 4.2.c del Estatuto de los Trabajadores). Posteriormente, los resultados de esta doctrina se matizaron mediante la aplicación de un concepto amplio de discapacidad que, conforme al art. 1.2 de la Convención de las Naciones Unidas sobre Derechos de las Personas con Discapacidad, incluye, en determinadas condiciones, las enfermedades de \"larga duración\" ( SSTJUE 11.7.2006 -caso Chacón Navas-, 11.4.2013 -caso Ring- y 1.12.2016 -caso Daouidi-). La Ley 15/2022 rompe con esta doctrina: la enfermedad, según su art. 2.1, sí debe considerarse, con carácter general, una causa discriminatoria. Ahora bien, hay que aclarar que se trata de una causa discriminatoria que",
+   "info": []
+  },
+  {
+   "ref": "11673652",
+   "db": "AN",
+   "fecha": "20260226",
+   "titulo": "STSJ Andalucía, a 26 de febrero de 2026 - ROJ: STSJ AND 2973/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/43bcc733bb8addfaa0a8778d75e36f0d/20260331",
+   "roj": "STSJ AND 2973/2026",
+   "ecli": "ECLI:ES:TSJAND:2026:2973",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "640/2026",
+    "Municipio": "Sevilla",
+    "Ponente": "JOSE JOAQUIN PEREZ-BENEYTO ABAD",
+    "Nº Recurso": "793/2024"
+   },
+   "resumen": "de la Directiva 2000/78 a la luz de la Convención de Naciones Unidas sobre personas con discapacidad) entiende que: \"la situación de IT no puede servir para llevar a considerar al trabajador como afecto de una discapacidad como factor de protección frente a la discriminación\" o, más precisamente, \"la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración\" con lo que los factores que, en esencia, precipitan la aplicación de la doctrina Daouidi serían dos: primero, cuándo debe entenderse que se ha producido el acto presuntamente discriminatorio; y, segundo, cómo se delimita el concepto de larga duración y, al respecto, reiteramos lo ya dicho en la STSJA Sevilla 5 de abril 2018 (rec. 1184/2017) ya reseñada. Y, sobre estas cuestiones dado el relato",
+   "info": []
+  },
+  {
+   "ref": "11677666",
+   "db": "AN",
+   "fecha": "20260225",
+   "titulo": "STSJ Comunidad Valenciana, a 25 de febrero de 2026 - ROJ: STSJ CV 648/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/ac3c413eacf432d8a0a8778d75e36f0d/20260407",
+   "roj": "STSJ CV 648/2026",
+   "ecli": "ECLI:ES:TSJCV:2026:648",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "670/2026",
+    "Municipio": "Valencia",
+    "Ponente": "ALEJANDRO RAUSELL BORRELL",
+    "Nº Recurso": "2730/2025"
+   },
+   "resumen": "11 de abril de 2013 (C- 335 y 337/2011) hace dos afirmaciones de interés: 1ª) \"no se aprecia que la Directiva 2000/78 sólo pretenda comprender las discapacidades de nacimiento o debidas a accidentes, excluyendo las causadas por una enfermedad\" -apartado 40-; 2ª) \"procede estimar que, si una enfermedad curable o incurable acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores y si esta limitación es de larga duración, tal enfermedad puede estar incluida en el concepto de \"discapacidad\" en el sentido de la Directiva 2000/78\" -apartado 41-; y c) \"En cambio, una enfermedad que no suponga una limitación de esta índole no estará comprendida",
+   "info": []
+  },
+  {
+   "ref": "11661236",
+   "db": "AN",
+   "fecha": "20260224",
+   "titulo": "STSJ Murcia, a 24 de febrero de 2026 - ROJ: STSJ MU 359/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/403e0a72c851dd11a0a8778d75e36f0d/20260320",
+   "roj": "STSJ MU 359/2026",
+   "ecli": "ECLI:ES:TSJMU:2026:359",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "197/2026",
+    "Municipio": "Murcia",
+    "Ponente": "MARIANO GASCON VALERO",
+    "Nº Recurso": "992/2025"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11659599",
+   "db": "AN",
+   "fecha": "20260224",
+   "titulo": "STSJ Murcia, a 24 de febrero de 2026 - ROJ: STSJ MU 309/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/c41aac35b3d9756ba0a8778d75e36f0d/20260318",
+   "roj": "STSJ MU 309/2026",
+   "ecli": "ECLI:ES:TSJMU:2026:309",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "196/2026",
+    "Municipio": "Murcia",
+    "Ponente": "MARIA DOLORES NOGUEROLES PEÑA",
+    "Nº Recurso": "1076/2025"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11674996",
+   "db": "AN",
+   "fecha": "20260220",
+   "titulo": "STIS Murcia, a 20 de febrero de 2026 - ROJ: STIS 355/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/e9d078453a36997ca0a8778d75e36f0d/20260401",
+   "roj": "STIS 355/2026",
+   "ecli": "ECLI:ES:TIS:2026:355",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "73/2026",
+    "Municipio": "Murcia",
+    "Ponente": "JOSE MANUEL BERMEJO MEDINA",
+    "Nº Recurso": "965/2025"
+   },
+   "resumen": "MOV.GEOG.Y FUNCIONAL",
+   "info": []
+  },
+  {
+   "ref": "11632746",
+   "db": "AN",
+   "fecha": "20260212",
+   "titulo": "STSJ Castilla y León, a 12 de febrero de 2026 - ROJ: STSJ CL 390/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/5db89d0c7e9d4e24a0a8778d75e36f0d/20260226",
+   "roj": "STSJ CL 390/2026",
+   "ecli": "ECLI:ES:TSJCL:2026:390",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "63/2026",
+    "Municipio": "Burgos",
+    "Ponente": "CARLOS JOSE COSME MARTINEZ TORAL",
+    "Nº Recurso": "1002/2025"
+   },
+   "resumen": "Despido bajo rendimiento. Trabajador en IT despedido al día siguiente iniciar baja, empresa reconoce improcedencia. Nulidad despido por discriminación, relación con situación de enfermedad trabajador.",
+   "info": []
+  },
+  {
+   "ref": "11656512",
+   "db": "AN",
+   "fecha": "20260210",
+   "titulo": "STSJ Asturias, a 10 de febrero de 2026 - ROJ: STSJ AS 410/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/978a1ac942b5378ca0a8778d75e36f0d/20260316",
+   "roj": "STSJ AS 410/2026",
+   "ecli": "ECLI:ES:TSJAS:2026:410",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "188/2026",
+    "Municipio": "Oviedo",
+    "Ponente": "MARIA CRISTINA GARCIA FERNANDEZ",
+    "Nº Recurso": "1698/2025"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11633920",
+   "db": "AN",
+   "fecha": "20260203",
+   "titulo": "STSJ Asturias, a 03 de febrero de 2026 - ROJ: STSJ AS 214/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/c9d468d3c5507cb9a0a8778d75e36f0d/20260226",
+   "roj": "STSJ AS 214/2026",
+   "ecli": "ECLI:ES:TSJAS:2026:214",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "130/2026",
+    "Municipio": "Oviedo",
+    "Ponente": "MARIA CRISTINA GARCIA FERNANDEZ",
+    "Nº Recurso": "1687/2025"
+   },
+   "resumen": "Despido inexistente: justificación de la causa ETOP alegada. Pérdidas económicas: la existencia de Tesorería no las contradice, solo afecta a la liquidez. Causa productiva: contratación posterior para puesto diferente. La IT y la discapacidad: requisitos.",
+   "info": []
+  },
+  {
+   "ref": "11631610",
+   "db": "AN",
+   "fecha": "20260129",
+   "titulo": "STSJ Galicia, a 29 de enero de 2026 - ROJ: STSJ GAL 494/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/66bc144660f03b11a0a8778d75e36f0d/20260225",
+   "roj": "STSJ GAL 494/2026",
+   "ecli": "ECLI:ES:TSJGAL:2026:494",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "400/2026",
+    "Municipio": "Coruña (A)",
+    "Ponente": "JOSE ANTONIO MERINO PALAZUELO",
+    "Nº Recurso": "4352/2025"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11630172",
+   "db": "AN",
+   "fecha": "20260128",
+   "titulo": "STSJ Murcia, a 28 de enero de 2026 - ROJ: STSJ MU 104/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/b52f3f226f441ee8a0a8778d75e36f0d/20260224",
+   "roj": "STSJ MU 104/2026",
+   "ecli": "ECLI:ES:TSJMU:2026:104",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "77/2026",
+    "Municipio": "Murcia",
+    "Ponente": "JUANA VERA MARTINEZ",
+    "Nº Recurso": "939/2025"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11635559",
+   "db": "AN",
+   "fecha": "20260127",
+   "titulo": "STSJ Asturias, a 27 de enero de 2026 - ROJ: STSJ AS 250/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/d6577e6f399a2975a0a8778d75e36f0d/20260227",
+   "roj": "STSJ AS 250/2026",
+   "ecli": "ECLI:ES:TSJAS:2026:250",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "78/2026",
+    "Municipio": "Oviedo",
+    "Ponente": "CATALINA ORDOÑEZ DIAZ",
+    "Nº Recurso": "1499/2025"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11630145",
+   "db": "AN",
+   "fecha": "20260120",
+   "titulo": "STSJ Murcia, a 20 de enero de 2026 - ROJ: STSJ MU 77/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/ed990789c51e6ca0a0a8778d75e36f0d/20260224",
+   "roj": "STSJ MU 77/2026",
+   "ecli": "ECLI:ES:TSJMU:2026:77",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "60/2026",
+    "Municipio": "Murcia",
+    "Ponente": "MARIANO GASCON VALERO",
+    "Nº Recurso": "858/2025"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11673417",
+   "db": "AN",
+   "fecha": "20260119",
+   "titulo": "STSJ Canarias, a 19 de enero de 2026 - ROJ: STSJ ICAN 64/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/a6bf559ba1a32e33a0a8778d75e36f0d/20260331",
+   "roj": "STSJ ICAN 64/2026",
+   "ecli": "ECLI:ES:TSJICAN:2026:64",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "32/2026",
+    "Municipio": "Santa Cruz de Tenerife",
+    "Ponente": "EDUARDO JESUS RAMOS REAL",
+    "Nº Recurso": "323/2025"
+   },
+   "resumen": "Conflicto colectivo. Pacto salarial de empresa que establece un complemento de productividad que excluye de su percepción los periodos en los que la persona trabajadora se encuentra en situación de incapacidad temporal por enfermedad común. Discriminación por razón de enfermedad.",
+   "info": []
+  },
+  {
+   "ref": "11606975",
+   "db": "TS",
+   "fecha": "20260116",
+   "titulo": "STS, a 16 de enero de 2026 - ROJ: STS 232/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/a6bcf68d29b1b317a0a8778d75e36f0d/20260205",
+   "roj": "STS 232/2026",
+   "ecli": "ECLI:ES:TS:2026:232",
+   "sala": "Sala de lo Social",
+   "datos": {
+    "Nº de Resolución": "35/2026",
+    "Municipio": "Madrid",
+    "Ponente": "FELIX VICENTE AZON VILAS",
+    "Nº Recurso": "2/2025"
+   },
+   "resumen": "Determinar si es discriminatorio descontar del cómputo para la percepción de la retribución variable aquellas en las que la persona trabajadora estaba en IT o disfrutando de los permisos retribuidos.",
+   "info": []
+  },
+  {
+   "ref": "11872922",
+   "db": "AN",
+   "fecha": "20260114",
+   "titulo": "STSJ Andalucía, a 14 de enero de 2026 - ROJ: STSJ AND 11653/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/d4ec6927d633d1b8a0a8778d75e36f0d/20261002",
+   "roj": "STSJ AND 11653/2026",
+   "ecli": "ECLI:ES:TSJAND:2026:11653",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "5/2026",
+    "Municipio": "Sevilla",
+    "Ponente": "MARIA LAURA VEGA PEDRAZA",
+    "Nº Recurso": "258/2024"
+   },
+   "resumen": "una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, si esta limitación es de larga duración. Dice también el Tribunal que la naturaleza de las medidas que el empleador ha de adoptar no es determinante para considerar que al estado de salud de una persona le es aplicable este concepto. Añade el Tribunal de Justicia que la Directiva 2000/78 se ha de interpretar en el sentido de que se opone a una disposición nacional que establece que un empleador puede poner fin a un contrato de trabajo con un preaviso abreviado si el trabajador discapacitado de que se trate ha estado de baja por enfermedad, manteniendo su remuneración, durante 120 días en los últimos doce",
+   "info": []
+  },
+  {
+   "ref": "11599845",
+   "db": "AN",
+   "fecha": "20260114",
+   "titulo": "STSJ Cataluña, a 14 de enero de 2026 - ROJ: STSJ CAT 112/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/0477e7d3843bd2bea0a8778d75e36f0d/20260130",
+   "roj": "STSJ CAT 112/2026",
+   "ecli": "ECLI:ES:TSJCAT:2026:112",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "153/2026",
+    "Municipio": "Barcelona",
+    "Ponente": "SARA MARIA POSE VIDAL",
+    "Nº Recurso": "3404/2025"
+   },
+   "resumen": "Despido por ineptitud sobrevenida: nulidad asociada a la enfermedad. Carácter indiciario de la misma y su neutralización probatoria con el Informe de prevención y el resto de los aportados a las actuaciones. La obligación de recolocación: supuestos.",
+   "info": []
+  },
+  {
+   "ref": "11616470",
+   "db": "AN",
+   "fecha": "20251218",
+   "titulo": "STSJ Galicia, a 18 de diciembre de 2025 - ROJ: STSJ GAL 8490/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/21f2c9fa35a6e9a3a0a8778d75e36f0d/20260213",
+   "roj": "STSJ GAL 8490/2025",
+   "ecli": "ECLI:ES:TSJGAL:2025:8490",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "5795/2025",
+    "Municipio": "Coruña (A)",
+    "Ponente": "RAQUEL MARIA NAVEIRO SANTOS",
+    "Nº Recurso": "2917/2025"
+   },
+   "resumen": "MODIFICACION CONDIC.LABORALES",
+   "info": []
+  },
+  {
+   "ref": "11593895",
+   "db": "AN",
+   "fecha": "20251217",
+   "titulo": "STSJ Andalucía, a 17 de diciembre de 2025 - ROJ: STSJ AND 20732/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/e848da44ca67904ba0a8778d75e36f0d/20260126",
+   "roj": "STSJ AND 20732/2025",
+   "ecli": "ECLI:ES:TSJAND:2025:20732",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "3714/2025",
+    "Municipio": "Sevilla",
+    "Ponente": "MARIA INMACULADA LIÑAN ROJO",
+    "Nº Recurso": "128/2024"
+   },
+   "resumen": "3.4 y 5 del Estatuto de los Trabajadores , el Convenio nº 158 OIT y la Directiva 2000/78 , doctrina del Tribunal Supremo y del Tribunal de Justicia de la Unión Europea\". De modo que el objeto del recurso consiste en determinar si debe calificarse como despido nulo la extinción de la relación laboral que la empresa decide con efectos de 19 de agosto de 2022, según la carta entregada el día 26 de agosto posterior, a consecuencia de circunstancias objetivas, de índole económica o productiva, decidida por la mercantil justo cuando el trabajador, hallándose en situación de incapacidad temporal desde el día 19 de mayo de 2020 por una dolencia común, que aun cuando sea desconocida por la empleadora, ésta sí tiene constancia de que se trata de un proceso de larga duración al constar reflejado en el parte baja de 16 de",
+   "info": []
+  },
+  {
+   "ref": "11588380",
+   "db": "AN",
+   "fecha": "20251202",
+   "titulo": "STSJ Murcia, a 02 de diciembre de 2025 - ROJ: STSJ MU 2235/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/d12594553a217342a0a8778d75e36f0d/20260121",
+   "roj": "STSJ MU 2235/2025",
+   "ecli": "ECLI:ES:TSJMU:2025:2235",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1184/2025",
+    "Municipio": "Murcia",
+    "Ponente": "JUANA VERA MARTINEZ",
+    "Nº Recurso": "806/2025"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11561348",
+   "db": "AN",
+   "fecha": "20251120",
+   "titulo": "STSJ Andalucía, a 20 de noviembre de 2025 - ROJ: STSJ AND 17715/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/791be1796b65b078a0a8778d75e36f0d/20251219",
+   "roj": "STSJ AND 17715/2025",
+   "ecli": "ECLI:ES:TSJAND:2025:17715",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2602/2025",
+    "Municipio": "Granada",
+    "Ponente": "MARIA DE LAS NIEVES BLANCA SANCHO VILLANOVA",
+    "Nº Recurso": "2902/2024"
+   },
+   "resumen": "Nacional de Ciegos Españoles (ONCE), vía art. 49.1,e) ET. La parte recurrente interpone el presente recurso de suplicación exclusivamente, al amparo de lo dispuesto en el apartado c) del artículo 193 de la Ley Reguladora de la Jurisdicción Social con objeto examinar las infracciones de normas sustantivas y de la jurisprudencia que cita del TS y del TJUE. En concreto, alega que la STJUE 18 de enero 2024 (C-631/22), Ca Na Negreta así como la directiva 2000/78, ha tenido un gran impacto en la regulación de la extinción del contrato por incapacidad permanente, prevista en nuestro ordenamiento jurídico en el art. 49.1.e ET, provocando como no podía ser de otro modo, resoluciones jurisdiccionales aplicando esta doctrina, así como la propuesta de reforma de este precepto por el legislador español.",
+   "info": []
+  },
+  {
+   "ref": "11568507",
+   "db": "AN",
+   "fecha": "20251120",
+   "titulo": "STSJ Castilla y León, a 20 de noviembre de 2025 - ROJ: STSJ CL 4729/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/b0eb4751e975db76a0a8778d75e36f0d/20251230",
+   "roj": "STSJ CL 4729/2025",
+   "ecli": "ECLI:ES:TSJCL:2025:4729",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "928/2025",
+    "Municipio": "Burgos",
+    "Ponente": "MARIA JOSE RENEDO JUAREZ",
+    "Nº Recurso": "750/2025"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11548777",
+   "db": "AN",
+   "fecha": "20251114",
+   "titulo": "STSJ Madrid, a 14 de noviembre de 2025 - ROJ: STSJ M 13357/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/e1bbf1df45a38103a0a8778d75e36f0d/20251209",
+   "roj": "STSJ M 13357/2025",
+   "ecli": "ECLI:ES:TSJM:2025:13357",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "976/2025",
+    "Municipio": "Madrid",
+    "Ponente": "ANGELA MOSTAJO VEIGA",
+    "Nº Recurso": "720/2025"
+   },
+   "resumen": "de una enfermedad período de IT prolongado) 2.- La enfermedad de larga duración permite una relación de causalidad entre ésta y discapacidad. De forma subsidiaria se solicitaba que, en caso de considerar que enfermedad y discapacidad son conceptos diferentes con tratamientos diferentes, se admitiera la enfermedad como una seña identitaria adicional frente a las que proscribe discriminación la Directiva 2000/78. Se afirma que la enfermedad no está contemplada en el ámbito de protección del a Directiva, entre otras cosas, porque si se hubiese pretendido su inclusión así se hubiese hecho constar sin que pueda considerarse como una seña indentitaria que permita por esta vía llevar a cabo un tratamiento igualitario entre ambos conceptos. El TJUE estudia nuevamente la cuestión en la STJUE de 11 de abril de 2013, C-335/11",
+   "info": []
+  },
+  {
+   "ref": "11579735",
+   "db": "AN",
+   "fecha": "20251105",
+   "titulo": "STSJ Murcia, a 05 de noviembre de 2025 - ROJ: STSJ MU 2195/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/f3f7c6602e1bff2ea0a8778d75e36f0d/20260113",
+   "roj": "STSJ MU 2195/2025",
+   "ecli": "ECLI:ES:TSJMU:2025:2195",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1068/2025",
+    "Municipio": "Murcia",
+    "Ponente": "JUANA VERA MARTINEZ",
+    "Nº Recurso": "705/2025"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11523325",
+   "db": "AN",
+   "fecha": "20251030",
+   "titulo": "STSJ Andalucía, a 30 de octubre de 2025 - ROJ: STSJ AND 15861/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/6f36f649de417ab9a0a8778d75e36f0d/20251125",
+   "roj": "STSJ AND 15861/2025",
+   "ecli": "ECLI:ES:TSJAND:2025:15861",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "3149/2025",
+    "Municipio": "Sevilla",
+    "Ponente": "CARLOS MANCHO SANCHEZ",
+    "Nº Recurso": "3284/2025"
+   },
+   "resumen": "basada en el contenido de la Directiva 2000/78 de la Unión Europea, en la interpretación ofrecida por el Tribunal de Justicia de la Unión Europea (TJUE) y de la Convención de Naciones Unidas sobre los derechos de las personas con discapacidad y que expresa cuándo y bajo qué condiciones podrá apreciarse discriminación en el cese de una persona por razón de enfermedad, sobre las que sin embargo guarda silencio la citada ley. Conforme a ello, la mera situación de la trabajadora en incapacidad temporal, sin indicio de tratarse de una situación incapacitante duradera, no puede ser determinante de la nulidad del despido porque no es por sí misma reflejo suficiente de una situación discriminatoria. La necesidad de vincular dicha situación a la de discapacidad, equivalente a enfermedad de larga duración, es una interpretación que, a la luz de la nueva Ley",
+   "info": []
+  },
+  {
+   "ref": "11534917",
+   "db": "AN",
+   "fecha": "20251030",
+   "titulo": "STSJ Castilla y León, a 30 de octubre de 2025 - ROJ: STSJ CL 4320/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/d60306742e44410ca0a8778d75e36f0d/20251128",
+   "roj": "STSJ CL 4320/2025",
+   "ecli": "ECLI:ES:TSJCL:2025:4320",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "831/2025",
+    "Municipio": "Burgos",
+    "Ponente": "CARLOS JOSE COSME MARTINEZ TORAL",
+    "Nº Recurso": "645/2025"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11555768",
+   "db": "AN",
+   "fecha": "20251028",
+   "titulo": "STSJ Comunidad Valenciana, a 28 de octubre de 2025 - ROJ: STSJ CV 4121/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/e50f865f9d416da0a0a8778d75e36f0d/20251215",
+   "roj": "STSJ CV 4121/2025",
+   "ecli": "ECLI:ES:TSJCV:2025:4121",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2792/2025",
+    "Municipio": "Valencia",
+    "Ponente": "ENCARNACION LORENZO HERNANDEZ",
+    "Nº Recurso": "1526/2025"
+   },
+   "resumen": "estimar que, si una enfermedad curable o incurable acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores y si esta limitación es de larga duración, tal enfermedad puede estar incluida en el concepto de \"discapacidad\" en el sentido de la Directiva 2000/78 \" -apartado 41-; y c) \"En cambio, una enfermedad que no suponga una limitación de esta índole no estará comprendida en el concepto de \"discapacidad\" en el sentido de la Directiva 2000/78 \" -apartado 42. Y en relación con el carácter duradero de la limitación, en la STJUE de 1 de diciembre de 2016 (C-395/2015 ) se matiza lo siguiente: \"el carácter «duradero",
+   "info": []
+  },
+  {
+   "ref": "11513035",
+   "db": "AN",
+   "fecha": "20251021",
+   "titulo": "STSJ Murcia, a 21 de octubre de 2025 - ROJ: STSJ MU 1852/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/e6f74d61d91b3998a0a8778d75e36f0d/20251120",
+   "roj": "STSJ MU 1852/2025",
+   "ecli": "ECLI:ES:TSJMU:2025:1852",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1017/2025",
+    "Municipio": "Murcia",
+    "Ponente": "JUANA VERA MARTINEZ",
+    "Nº Recurso": "651/2025"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11535642",
+   "db": "AN",
+   "fecha": "20251020",
+   "titulo": "STSJ Andalucía, a 20 de octubre de 2025 - ROJ: STSJ AND 16824/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/195eb744c5d927c5a0a8778d75e36f0d/20251128",
+   "roj": "STSJ AND 16824/2025",
+   "ecli": "ECLI:ES:TSJAND:2025:16824",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2981/2025",
+    "Municipio": "Sevilla",
+    "Ponente": "CARLOS MANCHO SANCHEZ",
+    "Nº Recurso": "2791/2023"
+   },
+   "resumen": "2000/78, que carece de una definición de discapacidad, debe interpretarse en la medida de lo posible de conformidad con dicha Convención. Era ésta una precisión respecto de la delimitación conceptual que había examinado el Tribunal de Justicia en la STJUE de 11 julio 2006, Chacón Navas, C-13/05, anterior a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar",
+   "info": []
+  },
+  {
+   "ref": "11541871",
+   "db": "AN",
+   "fecha": "20251016",
+   "titulo": "STSJ Andalucía, a 16 de octubre de 2025 - ROJ: STSJ AND 17180/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/4ca68d94086e13b6a0a8778d75e36f0d/20251202",
+   "roj": "STSJ AND 17180/2025",
+   "ecli": "ECLI:ES:TSJAND:2025:17180",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2280/2025",
+    "Municipio": "Granada",
+    "Ponente": "LETICIA ESTEVA RAMOS",
+    "Nº Recurso": "2701/2024"
+   },
+   "resumen": "o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores y si esta limitación es de larga duración, tal enfermedad puede estar incluida en el concepto de \"discapacidad\" en el sentido de la Directiva 2000/78. 42. En cambio, una enfermedad que no suponga una limitación de esta índole no estará comprendida en el concepto de \"discapacidad\" en el sentido de la Directiva 2000/78. En efecto, la enfermedad en cuanto tal no puede considerarse un motivo que venga a añadirse a aquellos otros motivos en relación con los cuales la Directiva 2000/78 prohíbe toda discriminación (véase la sentencia Chacón Navas, antes citada, apartado 57).\" Al historial del análisis de la Directiva 200/78 se añade la STJUEde",
+   "info": []
+  },
+  {
+   "ref": "11541903",
+   "db": "AN",
+   "fecha": "20251016",
+   "titulo": "STSJ Andalucía, a 16 de octubre de 2025 - ROJ: STSJ AND 17212/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/23b502fed0f5ec79a0a8778d75e36f0d/20251202",
+   "roj": "STSJ AND 17212/2025",
+   "ecli": "ECLI:ES:TSJAND:2025:17212",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2250/2025",
+    "Municipio": "Granada",
+    "Ponente": "FRANCISCO JOSE VILLAR DEL MORAL",
+    "Nº Recurso": "2367/2024"
+   },
+   "resumen": "al concepto de discapacidad, se aclara: \"Por consiguiente, la Directiva 2000/78 debe interpretarse en la medida de lo posible de conformidad con dicha Convención. Ello supone que la enfermedad - sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". Por",
+   "info": []
+  },
+  {
+   "ref": "11491438",
+   "db": "AN",
+   "fecha": "20251015",
+   "titulo": "SAN, a 15 de octubre de 2025 - ROJ: SAN 4385/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/b3651f7b7fba46a7a0a8778d75e36f0d/20251104",
+   "roj": "SAN 4385/2025",
+   "ecli": "ECLI:ES:AN:2025:4385",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "140/2025",
+    "Municipio": "Madrid",
+    "Ponente": "RAMON GALLO LLANOS",
+    "Nº Recurso": "238/2025"
+   },
+   "resumen": "Impugnación de despido colectivo con acuerdo.",
+   "info": []
+  },
+  {
+   "ref": "11498713",
+   "db": "AN",
+   "fecha": "20251010",
+   "titulo": "STSJ Madrid, a 10 de octubre de 2025 - ROJ: STSJ M 12166/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/29539f967d6b2fcaa0a8778d75e36f0d/20251110",
+   "roj": "STSJ M 12166/2025",
+   "ecli": "ECLI:ES:TSJM:2025:12166",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "720/2025",
+    "Municipio": "Madrid",
+    "Ponente": "SUSANA MARIA MOLINA GUTIERREZ",
+    "Nº Recurso": "99/2025"
+   },
+   "resumen": "2000/78 de la Unión Europea; 2.1, 2.3, 9.1, 26, 27.1 y 30.1 de la Ley 15/2022, de 12 de julio, Integral para la Igualdad de Trato y la No Discriminación, así como el artículo 55 del Estatuto de los Trabajadores. Razona la actora que no se trata de aplicar una causa objetiva y automática de nulidad, sino de alegar que el despido objetivo por ella sufrido respondió únicamente a su estado de enfermedad y baja laboral de larga duración, lo que resulta del todo discriminatorio. 2.Se opone la compañía demandada a la estimación del recurso por la forma defectuosa con que se construye, pues tras una larga cita de disposiciones que considera infringidas, se limita la actora a reproducir escuetamente lo alegado en su escrito de demanda. TERCERO.1Establecido así el debate, la primera precisión que procede realizar concierne",
+   "info": []
+  },
+  {
+   "ref": "11545634",
+   "db": "AN",
+   "fecha": "20251008",
+   "titulo": "STSJ Comunidad Valenciana, a 08 de octubre de 2025 - ROJ: STSJ CV 3843/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/623b2d428f5ca47ba0a8778d75e36f0d/20251204",
+   "roj": "STSJ CV 3843/2025",
+   "ecli": "ECLI:ES:TSJCV:2025:3843",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2573/2025",
+    "Municipio": "Valencia",
+    "Ponente": "MIGUEL ANGEL BELTRAN ALEU",
+    "Nº Recurso": "1389/2025"
+   },
+   "resumen": "acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores y si esta limitación es de larga duración, tal enfermedad puede estar incluida en el concepto de \"discapacidad\" en el sentido de la Directiva 2000/78 \" -apartado 41-; y c) \"En cambio, una enfermedad que no suponga una limitación de esta índole no estará comprendida en el concepto de \"discapacidad\" en el sentido de la Directiva 2000/78 \" -apartado 42. Y en relación con el carácter duradero de la limitación, en la STJUE de 1 de diciembre de 2016 (C-395/2015",
+   "info": []
+  },
+  {
+   "ref": "11492406",
+   "db": "AN",
+   "fecha": "20251007",
+   "titulo": "STSJ País Vasco, a 07 de octubre de 2025 - ROJ: STSJ PV 3308/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/534a9cf53375da86a0a8778d75e36f0d/20251104",
+   "roj": "STSJ PV 3308/2025",
+   "ecli": "ECLI:ES:TSJPV:2025:3308",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2115/2025",
+    "Municipio": "Bilbao",
+    "Ponente": "JOSE FELIX LAJO GONZALEZ",
+    "Nº Recurso": "1556/2025"
+   },
+   "resumen": "un cambio de puesto puede ser una medida adecuada como ajuste razonable a efectos del artículo 5 de la Directiva 2000/78 , ya que permite a ese trabajador conservar su empleo, garantizando su participación plena y efectiva en la vida profesional con arreglo al principio de igualdad con los demás trabajadores (véase, en este sentido, la sentencia de 10 de febrero de 2022, HR Rail, C-485/20 , EU:C:2022:85, apartados 41 y 43). 45 En este contexto, procede señalar que el artículo 5 de la Directiva 2000/78 no puede obligar al empresario a adoptar medidas que supongan una carga excesiva para él. A este respecto, del considerando 21 de esta Directiva se desprende que, para determinar si las medidas en cuestión dan lugar a una carga",
+   "info": []
+  },
+  {
+   "ref": "11552100",
+   "db": "AN",
+   "fecha": "20251007",
+   "titulo": "STSJ Murcia, a 07 de octubre de 2025 - ROJ: STSJ MU 1988/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/5fa37a7d0fb090e4a0a8778d75e36f0d/20251211",
+   "roj": "STSJ MU 1988/2025",
+   "ecli": "ECLI:ES:TSJMU:2025:1988",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "958/2025",
+    "Municipio": "Murcia",
+    "Ponente": "MARIA DOLORES NOGUEROLES PEÑA",
+    "Nº Recurso": "518/2025"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11505153",
+   "db": "AN",
+   "fecha": "20251007",
+   "titulo": "STSJ Extremadura, a 07 de octubre de 2025 - ROJ: STSJ EXT 1079/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/5bd3a9937c35bdc3a0a8778d75e36f0d/20251114",
+   "roj": "STSJ EXT 1079/2025",
+   "ecli": "ECLI:ES:TSJEXT:2025:1079",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "627/2025",
+    "Municipio": "Cáceres",
+    "Ponente": "ALICIA CANO MURILLO",
+    "Nº Recurso": "515/2025"
+   },
+   "resumen": "EXTINCIÓN CONTRATO TEMPORAL",
+   "info": []
+  },
+  {
+   "ref": "11505139",
+   "db": "AN",
+   "fecha": "20251001",
+   "titulo": "STSJ Extremadura, a 01 de octubre de 2025 - ROJ: STSJ EXT 1064/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/25315b6c7e3ee06ca0a8778d75e36f0d/20251114",
+   "roj": "STSJ EXT 1064/2025",
+   "ecli": "ECLI:ES:TSJEXT:2025:1064",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "614/2025",
+    "Municipio": "Cáceres",
+    "Ponente": "ALICIA CANO MURILLO",
+    "Nº Recurso": "495/2025"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11505752",
+   "db": "AN",
+   "fecha": "20250930",
+   "titulo": "STSJ Murcia, a 30 de septiembre de 2025 - ROJ: STSJ MU 1682/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/1fdc3fe20e9c7375a0a8778d75e36f0d/20251114",
+   "roj": "STSJ MU 1682/2025",
+   "ecli": "ECLI:ES:TSJMU:2025:1682",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "909/2025",
+    "Municipio": "Murcia",
+    "Ponente": "JUANA VERA MARTINEZ",
+    "Nº Recurso": "618/2025"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11527659",
+   "db": "AN",
+   "fecha": "20250926",
+   "titulo": "SJSO Asturias, a 26 de septiembre de 2025 - ROJ: SJSO 2921/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/14de246401a653b6a0a8778d75e36f0d/20251126",
+   "roj": "SJSO 2921/2025",
+   "ecli": "ECLI:ES:JSO:2025:2921",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "379/2025",
+    "Municipio": "Oviedo",
+    "Ponente": "MARIA DEL SOL RUBIO ACEBES",
+    "Nº Recurso": "582/2025"
+   },
+   "resumen": "No Especificada",
+   "info": []
+  },
+  {
+   "ref": "11477388",
+   "db": "AN",
+   "fecha": "20250925",
+   "titulo": "STSJ Galicia, a 25 de septiembre de 2025 - ROJ: STSJ GAL 5984/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/606d10b5df5c724ba0a8778d75e36f0d/20251022",
+   "roj": "STSJ GAL 5984/2025",
+   "ecli": "ECLI:ES:TSJGAL:2025:5984",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "4303/2025",
+    "Municipio": "Coruña (A)",
+    "Ponente": "JORGE HAY ALBA",
+    "Nº Recurso": "2196/2025"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11545468",
+   "db": "AN",
+   "fecha": "20250924",
+   "titulo": "STSJ Canarias, a 24 de septiembre de 2025 - ROJ: STSJ ICAN 3375/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/586796c7b4ca0864a0a8778d75e36f0d/20251204",
+   "roj": "STSJ ICAN 3375/2025",
+   "ecli": "ECLI:ES:TSJICAN:2025:3375",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "683/2025",
+    "Municipio": "Santa Cruz de Tenerife",
+    "Ponente": "CARMEN MARIA RODRIGUEZ CASTRO",
+    "Nº Recurso": "1091/2024"
+   },
+   "resumen": "acarrea una limitación, deriva en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores y si esta limitación es de larga duración, tal enfermedad puede estar incluida en el concepto de « discapacidad» en el sentido de la Directiva 2000/78. 42. En cambio, una enfermedad que no suponga una limitación de esta índole no estará comprendida en el concepto de « discapacidad» en el sentido de la Directiva 2000/78. En efecto, la enfermedad en cuanto tal no puede considerarse un motivo que venga a añadirse a aquellos otros motivos en relación con los cuales la Directiva 2000/78 prohíbe toda discriminación (véase la sentencia Chacón Navas,",
+   "info": []
+  },
+  {
+   "ref": "11487858",
+   "db": "AN",
+   "fecha": "20250918",
+   "titulo": "STSJ Andalucía, a 18 de septiembre de 2025 - ROJ: STSJ AND 14470/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/20a9dc1befe6904ca0a8778d75e36f0d/20251031",
+   "roj": "STSJ AND 14470/2025",
+   "ecli": "ECLI:ES:TSJAND:2025:14470",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1967/2025",
+    "Municipio": "Granada",
+    "Ponente": "RAFAELA HORCAS BALLESTEROS",
+    "Nº Recurso": "2346/2024"
+   },
+   "resumen": "la necesidad de distinguir entre enfermedad y discapacidad. La discapacidad sí es causa discriminatoria; la enfermedad, con carácter general, no. Esta es la solución también del Derecho de la Unión Europea ( art. 21.1 de la Carta de los Derecho Fundamentales de la Unión Europea, art. 19 del Tratado de Funcionamiento de la Unión Europea y art. 1 de la Directiva 2000/78) y del propio legislador laboral ( art. 4.2.c del Estatuto de los Trabajadores). Posteriormente, los resultados de esta doctrina se matizaron mediante la aplicación de un concepto amplio de discapacidad que, conforme al art. 1.2 de la Convención de las Naciones Unidas sobre Derechos de las Personas con Discapacidad, incluye, en determinadas condiciones, las enfermedades de \"larga duración\" ( SSTJUE 11.7.2006 -caso Chacón Navas-, 11.4.2013 -caso Ring- y",
+   "info": []
+  },
+  {
+   "ref": "11471341",
+   "db": "AN",
+   "fecha": "20250910",
+   "titulo": "STSJ Galicia, a 10 de septiembre de 2025 - ROJ: STSJ GAL 5775/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/7d3873011b4f5dcda0a8778d75e36f0d/20251016",
+   "roj": "STSJ GAL 5775/2025",
+   "ecli": "ECLI:ES:TSJGAL:2025:5775",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "4042/2025",
+    "Municipio": "Coruña (A)",
+    "Ponente": "PEDRO FRANCISCO RABANAL CARBAJO",
+    "Nº Recurso": "2008/2025"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11478290",
+   "db": "AN",
+   "fecha": "20250724",
+   "titulo": "SJSO A Coruña, a 24 de julio de 2025 - ROJ: SJSO 2400/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/7a3027f45f3d372aa0a8778d75e36f0d/20251023",
+   "roj": "SJSO 2400/2025",
+   "ecli": "ECLI:ES:JSO:2025:2400",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "370/2025",
+    "Municipio": "Coruña (A)",
+    "Ponente": "MARIA FE LOPEZ JUIZ",
+    "Nº Recurso": "97/2025"
+   },
+   "resumen": "TUTELA DCHOS.FUND",
+   "info": []
+  },
+  {
+   "ref": "11483612",
+   "db": "AN",
+   "fecha": "20250722",
+   "titulo": "STSJ Canarias, a 22 de julio de 2025 - ROJ: STSJ ICAN 3332/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/1be8ca0add2c1365a0a8778d75e36f0d/20251028",
+   "roj": "STSJ ICAN 3332/2025",
+   "ecli": "ECLI:ES:TSJICAN:2025:3332",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "613/2025",
+    "Municipio": "Santa Cruz de Tenerife",
+    "Ponente": "CARMEN MARIA RODRIGUEZ CASTRO",
+    "Nº Recurso": "975/2024"
+   },
+   "resumen": "Contrato temporal por circunstancias de la producción para cubrir las vacaciones. Cese de la trabajadora en IT al finalizar el periodo pactado. Despido improcedente.",
+   "info": []
+  },
+  {
+   "ref": "11429640",
+   "db": "AN",
+   "fecha": "20250717",
+   "titulo": "STSJ Madrid, a 17 de julio de 2025 - ROJ: STSJ M 9738/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/25156bc03aa3b923a0a8778d75e36f0d/20250905",
+   "roj": "STSJ M 9738/2025",
+   "ecli": "ECLI:ES:TSJM:2025:9738",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "539/2025",
+    "Municipio": "Madrid",
+    "Ponente": "MARIA AURORA DE LA CUEVA ALEU",
+    "Nº Recurso": "355/2025"
+   },
+   "resumen": "la Directiva 2000/78 , que carece de una definición de discapacidad, debe interpretarse en la medida de lo posible de conformidad con dicha Convención. Era ésta una precisión respecto de la delimitación conceptual que había examinado el Tribunal de Justicia en la STJUE de 11 julio 2006, Chacón Navas, C-13/05 , anterior a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea",
+   "info": []
+  },
+  {
+   "ref": "11483565",
+   "db": "AN",
+   "fecha": "20250716",
+   "titulo": "STSJ Canarias, a 16 de julio de 2025 - ROJ: STSJ ICAN 3284/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/611e84a478bf13a4a0a8778d75e36f0d/20251028",
+   "roj": "STSJ ICAN 3284/2025",
+   "ecli": "ECLI:ES:TSJICAN:2025:3284",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "588/2025",
+    "Municipio": "Santa Cruz de Tenerife",
+    "Ponente": "EDUARDO JESUS RAMOS REAL",
+    "Nº Recurso": "1086/2024"
+   },
+   "resumen": "Terminación contrato temporal para personas con discapacidad. Prórroga dentro del plazo legal. Contrato acausal. Extinción precisamente el día en que se cumple la duración de la prórroga. Periodos de suspensión del cómputo de la duración del contrato por ERTEs COVID.",
+   "info": []
+  },
+  {
+   "ref": "11434585",
+   "db": "AN",
+   "fecha": "20250716",
+   "titulo": "STSJ Andalucía, a 16 de julio de 2025 - ROJ: STSJ AND 13144/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/b08a81413ad94b06a0a8778d75e36f0d/20250910",
+   "roj": "STSJ AND 13144/2025",
+   "ecli": "ECLI:ES:TSJAND:2025:13144",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1776/2025",
+    "Municipio": "Granada",
+    "Ponente": "RAFAELA HORCAS BALLESTEROS",
+    "Nº Recurso": "2195/2024"
+   },
+   "resumen": "la enfermedad, con carácter general, no. Esta es la solución también del Derecho de la Unión Europea ( art. 21.1 de la Carta de los Derecho Fundamentales de la Unión Europea, art. 19 del Tratado de Funcionamiento de la Unión Europea y art. 1 de la Directiva 2000/78) y del propio legislador laboral ( art. 4.2.c del Estatuto de los Trabajadores). Posteriormente, los resultados de esta doctrina se matizaron mediante la aplicación de un concepto amplio de discapacidad que, conforme al art. 1.2 de la Convención de las Naciones Unidas sobre Derechos de las Personas con Discapacidad, incluye, en determinadas condiciones, las enfermedades de \"larga duración\" ( SSTJUE 11.7.2006 -caso Chacón Navas-, 11.4.2013 -caso Ring- y 1.12.2016 -caso Daouidi-). La Ley 15/2022 rompe con esta doctrina:",
+   "info": []
+  },
+  {
+   "ref": "11408971",
+   "db": "AN",
+   "fecha": "20250715",
+   "titulo": "STSJ País Vasco, a 15 de julio de 2025 - ROJ: STSJ PV 2569/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/5582ef46b3f505e7a0a8778d75e36f0d/20250818",
+   "roj": "STSJ PV 2569/2025",
+   "ecli": "ECLI:ES:TSJPV:2025:2569",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1719/2025",
+    "Municipio": "Bilbao",
+    "Ponente": "JUAN CARLOS BENITO-BUTRON OCHOA",
+    "Nº Recurso": "1251/2025"
+   },
+   "resumen": "Despido o extinción procedente, no nula, de titulada superior estética. Contratación temporal justificada por carga de trabajo en navidades. No discriminación por situación de incapacidad temporal.",
+   "info": []
+  },
+  {
+   "ref": "11453867",
+   "db": "AN",
+   "fecha": "20250711",
+   "titulo": "STSJ Cataluña, a 11 de julio de 2025 - ROJ: STSJ CAT 4645/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/4cd60c7c0a44f0bea0a8778d75e36f0d/20250930",
+   "roj": "STSJ CAT 4645/2025",
+   "ecli": "ECLI:ES:TSJCAT:2025:4645",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "4033/2025",
+    "Municipio": "Barcelona",
+    "Ponente": "NURIA BONO ROMERA",
+    "Nº Recurso": "6889/2024"
+   },
+   "resumen": "a los efectos de la Directiva 2000/78 , esto es, una enfermedad puede estar incluida en el concepto de discapacidad si se trata de una \"enfermedad curable o incurable, derivada de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, impide la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, siempre que la limitación que comporte sea de larga duración ya que en otro caso la enfermedad no estará comprendida en el concepto de discapacidad\".../... Pues bien, los documentos obrantes en las actuaciones (partes de baja y alta) no permiten constatar una dolencia grave, que impida la participación plena y efectiva de la actora en la vida profesional en igualdad de condiciones con los demás trabajadores. Por lo tanto, la doctrina del TJUE no autoriza a",
+   "info": []
+  },
+  {
+   "ref": "11419126",
+   "db": "AN",
+   "fecha": "20250710",
+   "titulo": "STSJ Murcia, a 10 de julio de 2025 - ROJ: STSJ MU 1384/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/385364b245215a2ba0a8778d75e36f0d/20250828",
+   "roj": "STSJ MU 1384/2025",
+   "ecli": "ECLI:ES:TSJMU:2025:1384",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "777/2025",
+    "Municipio": "Murcia",
+    "Ponente": "JUANA VERA MARTINEZ",
+    "Nº Recurso": "416/2025"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11429141",
+   "db": "AN",
+   "fecha": "20250708",
+   "titulo": "STSJ Castilla-La Mancha, a 08 de julio de 2025 - ROJ: STSJ CLM 1781/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/47d12a4310921de3a0a8778d75e36f0d/20250905",
+   "roj": "STSJ CLM 1781/2025",
+   "ecli": "ECLI:ES:TSJCLM:2025:1781",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1045/2025",
+    "Municipio": "Albacete",
+    "Ponente": "MARIA DEL CARMEN RODRIGO SAIZ",
+    "Nº Recurso": "1084/2025"
+   },
+   "resumen": "DERECHOS FUNDAMENTALES",
+   "info": []
+  },
+  {
+   "ref": "11419144",
+   "db": "AN",
+   "fecha": "20250708",
+   "titulo": "STSJ Murcia, a 08 de julio de 2025 - ROJ: STSJ MU 1402/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/22dd399cd93c40b4a0a8778d75e36f0d/20250828",
+   "roj": "STSJ MU 1402/2025",
+   "ecli": "ECLI:ES:TSJMU:2025:1402",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "738/2025",
+    "Municipio": "Murcia",
+    "Ponente": "MARIANO GASCON VALERO",
+    "Nº Recurso": "118/2025"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11433237",
+   "db": "AN",
+   "fecha": "20250708",
+   "titulo": "STSJ Asturias, a 08 de julio de 2025 - ROJ: STSJ AS 2064/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/8757e80facd39b18a0a8778d75e36f0d/20250909",
+   "roj": "STSJ AS 2064/2025",
+   "ecli": "ECLI:ES:TSJAS:2025:2064",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1294/2025",
+    "Municipio": "Oviedo",
+    "Ponente": "CATALINA ORDOÑEZ DIAZ",
+    "Nº Recurso": "273/2025"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11400911",
+   "db": "AN",
+   "fecha": "20250704",
+   "titulo": "STSJ Castilla y León, a 04 de julio de 2025 - ROJ: STSJ CL 2673/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/6196d9fbfbbb9b74a0a8778d75e36f0d/20250808",
+   "roj": "STSJ CL 2673/2025",
+   "ecli": "ECLI:ES:TSJCL:2025:2673",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "579/2025",
+    "Municipio": "Burgos",
+    "Ponente": "CARLOS JOSE COSME MARTINEZ TORAL",
+    "Nº Recurso": "376/2025"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11400926",
+   "db": "AN",
+   "fecha": "20250623",
+   "titulo": "STSJ Extremadura, a 23 de junio de 2025 - ROJ: STSJ EXT 703/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/6701f85f9afaaab9a0a8778d75e36f0d/20250808",
+   "roj": "STSJ EXT 703/2025",
+   "ecli": "ECLI:ES:TSJEXT:2025:703",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "417/2025",
+    "Municipio": "Cáceres",
+    "Ponente": "ALICIA CANO MURILLO",
+    "Nº Recurso": "302/2025"
+   },
+   "resumen": "EXTINCIÓN CONTRATO TEMPORAL",
+   "info": []
+  },
+  {
+   "ref": "11441691",
+   "db": "AN",
+   "fecha": "20250619",
+   "titulo": "STSJ Galicia, a 19 de junio de 2025 - ROJ: STSJ GAL 5326/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/499c7a6614bfefa6a0a8778d75e36f0d/20250917",
+   "roj": "STSJ GAL 5326/2025",
+   "ecli": "ECLI:ES:TSJGAL:2025:5326",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "3255/2025",
+    "Municipio": "Coruña (A)",
+    "Ponente": "JOSE ANTONIO MERINO PALAZUELO",
+    "Nº Recurso": "1350/2025"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11408741",
+   "db": "AN",
+   "fecha": "20250606",
+   "titulo": "STSJ Andalucía, a 06 de junio de 2025 - ROJ: STSJ AND 11286/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/90a734720ed36ae5a0a8778d75e36f0d/20250818",
+   "roj": "STSJ AND 11286/2025",
+   "ecli": "ECLI:ES:TSJAND:2025:11286",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1803/2025",
+    "Municipio": "Sevilla",
+    "Ponente": "MARIA INMACULADA LIÑAN ROJO",
+    "Nº Recurso": "1440/2023"
+   },
+   "resumen": "de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores y si esta limitación es de larga duración, tal enfermedad puede estar incluida en el concepto de \"discapacidad\" en el sentido de la Directiva 2000/78 . 42. En cambio, una enfermedad que no suponga una limitación de esta índole no estará comprendida en el concepto de \"discapacidad\" en el sentido de la Directiva 2000/78 . En efecto, la enfermedad en cuanto tal no puede considerarse un motivo que venga a añadirse a aquellos otros motivos en relación con los cuales la Directiva 2000/78 prohíbe",
+   "info": []
+  },
+  {
+   "ref": "11392665",
+   "db": "AN",
+   "fecha": "20250606",
+   "titulo": "STSJ Cataluña, a 06 de junio de 2025 - ROJ: STSJ CAT 3414/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/03e9dbde45fc7657a0a8778d75e36f0d/20250730",
+   "roj": "STSJ CAT 3414/2025",
+   "ecli": "ECLI:ES:TSJCAT:2025:3414",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "3221/2025",
+    "Municipio": "Barcelona",
+    "Ponente": "MARIA DEL PILAR MARTIN ABELLA",
+    "Nº Recurso": "454/2025"
+   },
+   "resumen": "no es la enfermedad pura y simple, que no está comprendida en la protección contra la discriminación de la Directiva 2000/78, sino que la única que comprende tal protección es la enfermedad que produce una discapacidad (TSJ Cataluña 15-5-14). Así, para que constituya causa de discriminación y se active la correspondiente tutela judicial en caso de que concurra una enfermedad asimilada a discapacidad es preciso que: - que sea una enfermedad diagnosticada, siendo indiferente su calificación como curable o incurable; - que tal enfermedad acarree una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, pueda impedir la participación plena y efectiva en la vida profesional en igualdad de condiciones con los demás trabajadores; - que tal limitación sea de larga duración",
+   "info": []
+  },
+  {
+   "ref": "11406308",
+   "db": "AN",
+   "fecha": "20250605",
+   "titulo": "STSJ Andalucía, a 05 de junio de 2025 - ROJ: STSJ AND 11050/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/ba50aa80d9c9044aa0a8778d75e36f0d/20250813",
+   "roj": "STSJ AND 11050/2025",
+   "ecli": "ECLI:ES:TSJAND:2025:11050",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1779/2025",
+    "Municipio": "Sevilla",
+    "Ponente": "CARLOS MANCHO SANCHEZ",
+    "Nº Recurso": "1600/2023"
+   },
+   "resumen": "o sensoriales a largo plazo que, al interactuar con diversas barreras, puedan impedir su participación plena y efectiva en la sociedad, en igualdad de condiciones con las demás\". Por consiguiente, la Directiva 2000/78, que carece de una definición de discapacidad [como carece la Ley 15/22 de una definición de enfermedad susceptible de generar discriminación], debe interpretarse en la medida de lo posible de conformidad con dicha Convención. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular",
+   "info": []
+  },
+  {
+   "ref": "11406297",
+   "db": "AN",
+   "fecha": "20250605",
+   "titulo": "STSJ Andalucía, a 05 de junio de 2025 - ROJ: STSJ AND 11039/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/cb9deb30171e5957a0a8778d75e36f0d/20250813",
+   "roj": "STSJ AND 11039/2025",
+   "ecli": "ECLI:ES:TSJAND:2025:11039",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1771/2025",
+    "Municipio": "Sevilla",
+    "Ponente": "CARLOS MANCHO SANCHEZ",
+    "Nº Recurso": "1373/2023"
+   },
+   "resumen": "del contenido del informe de la Inspección de Trabajo y Seguridad Social, ya que no se pactó la aplicación de la total antigüedad en la empresa en el absentismo y que el absentismo era un criterio complementario, no único. Añade que la discapacidad adquirida por el actor era conocida por la empresa, encontrándose en un proceso de incapacidad de larga duración, que ha finalizado en su declaración en situación de incapacidad permanente total y que conforme al citado artículo 52 d) no puede despedirse en caso de enfermedad grave o de larga duración. Parte de las cuestiones expuestas no guardan relación con el objeto del litigio, salvo lo que respecta al trato discriminatorio en la aplicación al actor del criterio de selección referido al absentismo del trabajador y su consideración de discapacidad, dados los términos de la demanda, en la que desde luego no hay",
+   "info": []
+  },
+  {
+   "ref": "11398840",
+   "db": "AN",
+   "fecha": "20250603",
+   "titulo": "STSJ Comunidad Valenciana, a 03 de junio de 2025 - ROJ: STSJ CV 1245/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/ac69a899acb52128a0a8778d75e36f0d/20250806",
+   "roj": "STSJ CV 1245/2025",
+   "ecli": "ECLI:ES:TSJCV:2025:1245",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1611/2025",
+    "Municipio": "Valencia",
+    "Ponente": "MIGUEL ANGEL BELTRAN ALEU",
+    "Nº Recurso": "273/2025"
+   },
+   "resumen": "acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores y si esta limitación es de larga duración, tal enfermedad puede estar incluida en el concepto de \"discapacidad\" en el sentido de la Directiva 2000/78 \" -apartado 41-; y c) \"En cambio, una enfermedad que no suponga una limitación de esta índole no estará comprendida en el concepto de \"discapacidad\" en el sentido de la Directiva 2000/78 \" -apartado 42. Y en relación con el carácter duradero de la limitación, en la STJUE de 1 de diciembre de 2016 (C-395/2015",
+   "info": []
+  },
+  {
+   "ref": "11368067",
+   "db": "AN",
+   "fecha": "20250603",
+   "titulo": "STSJ Asturias, a 03 de junio de 2025 - ROJ: STSJ AS 1508/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/befbe691560f8722a0a8778d75e36f0d/20250707",
+   "roj": "STSJ AS 1508/2025",
+   "ecli": "ECLI:ES:TSJAS:2025:1508",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1007/2025",
+    "Municipio": "Oviedo",
+    "Ponente": "LAURA GARCIA-MONGE PIZARRO",
+    "Nº Recurso": "76/2025"
+   },
+   "resumen": "Despido objetivo por causas organizativas y productivas. Improcedente. Falta de motivación de la carta de despido. Subrogación empresarial. Ausencia de indicios de discriminación por enfermedad y discapacidad.",
+   "info": []
+  },
+  {
+   "ref": "11350878",
+   "db": "AN",
+   "fecha": "20250529",
+   "titulo": "STSJ Madrid, a 29 de mayo de 2025 - ROJ: STSJ M 6908/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/6853a4e7288097b0a0a8778d75e36f0d/20250623",
+   "roj": "STSJ M 6908/2025",
+   "ecli": "ECLI:ES:TSJM:2025:6908",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "422/2025",
+    "Municipio": "Madrid",
+    "Ponente": "MARIA AURORA DE LA CUEVA ALEU",
+    "Nº Recurso": "387/2025"
+   },
+   "resumen": "sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta sentencia, el TJUE utilizará ya siempre el concepto de discapacidad que surge de la Convención. Así lo ha hecho en las STJUE de 18 marzo 2014,",
+   "info": []
+  },
+  {
+   "ref": "11372260",
+   "db": "AN",
+   "fecha": "20250526",
+   "titulo": "STSJ Galicia, a 26 de mayo de 2025 - ROJ: STSJ GAL 4461/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/d0940a01253cac48a0a8778d75e36f0d/20250710",
+   "roj": "STSJ GAL 4461/2025",
+   "ecli": "ECLI:ES:TSJGAL:2025:4461",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2810/2025",
+    "Municipio": "Coruña (A)",
+    "Ponente": "JOSE ANTONIO MERINO PALAZUELO",
+    "Nº Recurso": "443/2025"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11373564",
+   "db": "AN",
+   "fecha": "20250523",
+   "titulo": "STSJ Cataluña, a 23 de mayo de 2025 - ROJ: STSJ CAT 2816/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/621a3a5281830760a0a8778d75e36f0d/20250711",
+   "roj": "STSJ CAT 2816/2025",
+   "ecli": "ECLI:ES:TSJCAT:2025:2816",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2914/2025",
+    "Municipio": "Barcelona",
+    "Ponente": "JAVIER NUÑEZ VARGAS",
+    "Nº Recurso": "7332/2024"
+   },
+   "resumen": "o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta sentencia, el TJUE utilizará ya siempre el concepto de discapacidad que surge de la Convención. Así lo ha hecho en las STJUE de 18 marzo 2014, Z, C-363/12; 18 diciembre 2014, FOA, C-",
+   "info": []
+  },
+  {
+   "ref": "11382935",
+   "db": "AN",
+   "fecha": "20250522",
+   "titulo": "STSJ Andalucía, a 22 de mayo de 2025 - ROJ: STSJ AND 8788/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/b4b27290fd527713a0a8778d75e36f0d/20250718",
+   "roj": "STSJ AND 8788/2025",
+   "ecli": "ECLI:ES:TSJAND:2025:8788",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1618/2025",
+    "Municipio": "Sevilla",
+    "Ponente": "CARLOS MANCHO SANCHEZ",
+    "Nº Recurso": "1338/2023"
+   },
+   "resumen": "incluyen a aquellas que tengan deficiencias físicas, mentales, intelectuales o sensoriales a largo plazo que, al interactuar con diversas barreras, puedan impedir su participación plena y efectiva en la sociedad, en igualdad de condiciones con las demás\". Por consiguiente, la Directiva 2000/78, que carece de una definición de discapacidad, debe interpretarse en la medida de lo posible de conformidad con dicha Convención. Era ésta una precisión respecto de la delimitación conceptual que había examinado el Tribunal de Justicia en la STJUE de 11 julio 2006, Chacón Navas, C-13/05, anterior a la incorporación de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto,",
+   "info": []
+  },
+  {
+   "ref": "11362180",
+   "db": "AN",
+   "fecha": "20250521",
+   "titulo": "STSJ Castilla-La Mancha, a 21 de mayo de 2025 - ROJ: STSJ CLM 1199/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/57024303a8ba23bca0a8778d75e36f0d/20250702",
+   "roj": "STSJ CLM 1199/2025",
+   "ecli": "ECLI:ES:TSJCLM:2025:1199",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "726/2025",
+    "Municipio": "Albacete",
+    "Ponente": "MARIA DEL CARMEN RODRIGO SAIZ",
+    "Nº Recurso": "637/2025"
+   },
+   "resumen": "DERECHOS FUNDAMENTALES",
+   "info": []
+  },
+  {
+   "ref": "11371372",
+   "db": "AN",
+   "fecha": "20250520",
+   "titulo": "STSJ País Vasco, a 20 de mayo de 2025 - ROJ: STSJ PV 1984/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/c5a88d21d0ae2ed2a0a8778d75e36f0d/20250709",
+   "roj": "STSJ PV 1984/2025",
+   "ecli": "ECLI:ES:TSJPV:2025:1984",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1233/2025",
+    "Municipio": "Bilbao",
+    "Ponente": "FERNANDO MARIA BREÑOSA ALVAREZ DE MIRANDA",
+    "Nº Recurso": "778/2025"
+   },
+   "resumen": "Despido improcedente y no nulo por discriminación en situación de Incapacidad temporal. Finalización contrato temporal de sustitución y prórroga. Revisión de hechos rechazada. Doctrina IT-Discriminación.",
+   "info": []
+  },
+  {
+   "ref": "11382853",
+   "db": "AN",
+   "fecha": "20250514",
+   "titulo": "STSJ Andalucía, a 14 de mayo de 2025 - ROJ: STSJ AND 8704/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/dd8ef013ba00bacba0a8778d75e36f0d/20250718",
+   "roj": "STSJ AND 8704/2025",
+   "ecli": "ECLI:ES:TSJAND:2025:8704",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1500/2025",
+    "Municipio": "Sevilla",
+    "Ponente": "CARLOS MANCHO SANCHEZ",
+    "Nº Recurso": "1253/2023"
+   },
+   "resumen": "del fallo, que no tienen otro alcance que el de su eliminación o más bien tenerlos por no puestos, según reiterada y constante doctrina jurisprudencial. Como señala la sentencia del Tribunal Supremo de 4 de octubre de 2016 (recurso 21/16), se trata de una conclusión jurídica predeterminante del fallo que supone en sí misma la directa resolución del asunto, lo que constituye justamente el objeto del litigio, añadiendo valoraciones jurídicas que no tienen cabida en la resultancia fáctica. TERCERO:Al amparo del apartado c) del citado artículo 193, alega el recurrente la infracción de losartículos 2.1 de la Directiva 2000/78, 52 a) y 55.5 del Estatuto de los Trabajadores y 18 y 35 de la Constitución. Considera que la situación de larga duración de incapacidad temporal del actor supone",
+   "info": []
+  },
+  {
+   "ref": "11335380",
+   "db": "AN",
+   "fecha": "20250513",
+   "titulo": "STSJ Asturias, a 13 de mayo de 2025 - ROJ: STSJ AS 1312/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/e53895d3d3455995a0a8778d75e36f0d/20250610",
+   "roj": "STSJ AS 1312/2025",
+   "ecli": "ECLI:ES:TSJAS:2025:1312",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "858/2025",
+    "Municipio": "Oviedo",
+    "Ponente": "CATALINA ORDOÑEZ DIAZ",
+    "Nº Recurso": "2730/2024"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11364090",
+   "db": "AN",
+   "fecha": "20250509",
+   "titulo": "STSJ Galicia, a 09 de mayo de 2025 - ROJ: STSJ GAL 4119/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/5aa67b94d9c99a31a0a8778d75e36f0d/20250703",
+   "roj": "STSJ GAL 4119/2025",
+   "ecli": "ECLI:ES:TSJGAL:2025:4119",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2820/2025",
+    "Municipio": "Coruña (A)",
+    "Ponente": "JOSE ANTONIO MERINO PALAZUELO",
+    "Nº Recurso": "745/2025"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11335937",
+   "db": "AN",
+   "fecha": "20250509",
+   "titulo": "STSJ Castilla-La Mancha, a 09 de mayo de 2025 - ROJ: STSJ CLM 1104/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/2e8a22d5b425540ba0a8778d75e36f0d/20250611",
+   "roj": "STSJ CLM 1104/2025",
+   "ecli": "ECLI:ES:TSJCLM:2025:1104",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "685/2025",
+    "Municipio": "Albacete",
+    "Ponente": "MONTSERRAT CONTENTO ASENSIO",
+    "Nº Recurso": "629/2025"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11351572",
+   "db": "AN",
+   "fecha": "20250506",
+   "titulo": "STSJ País Vasco, a 06 de mayo de 2025 - ROJ: STSJ PV 1597/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/dba8dbd7d2b97d48a0a8778d75e36f0d/20250623",
+   "roj": "STSJ PV 1597/2025",
+   "ecli": "ECLI:ES:TSJPV:2025:1597",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1119/2025",
+    "Municipio": "Bilbao",
+    "Ponente": "FERNANDO MARIA BREÑOSA ALVAREZ DE MIRANDA",
+    "Nº Recurso": "643/2025"
+   },
+   "resumen": "trate en la vida profesional en igualdad de condiciones con los demás trabajadores y si esta limitación es de larga duración, tal enfermedad puede estar incluida en el concepto de «discapacidad» en el sentido de la Directiva 2000/78 \". Por tanto, conforme a tal doctrina expuesta podemos señalar que deben darse dos parámetros para examinar el indicio para la calificación de la nulidad del despido: a) la acreditación o, al menos, la aportación de indicios por el/la trabajador/a de un conocimiento por el empleador de la enfermedad que padece, como elemento de la extinción; y b) que el padecimiento del trabajador lo sea de larga duración. Por último, se ha dictado la Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación, en su art. 2.1 y 3 disponen: \"1.",
+   "info": []
+  },
+  {
+   "ref": "11365172",
+   "db": "AN",
+   "fecha": "20250506",
+   "titulo": "STSJ País Vasco, a 06 de mayo de 2025 - ROJ: STSJ PV 1822/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/0f3d0a6ab8a84803a0a8778d75e36f0d/20250703",
+   "roj": "STSJ PV 1822/2025",
+   "ecli": "ECLI:ES:TSJPV:2025:1822",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1120/2025",
+    "Municipio": "Bilbao",
+    "Ponente": "FERNANDO MARIA BREÑOSA ALVAREZ DE MIRANDA",
+    "Nº Recurso": "666/2025"
+   },
+   "resumen": "y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores y si esta limitación es de larga duración, tal enfermedad puede estar incluida en el concepto de «discapacidad» en el sentido de la Directiva 2000/78\". Por tanto, conforme a tal doctrina expuesta podemos señalar que deben darse dos parámetros para examinar el indicio para la calificación de la nulidad del despido: a) la acreditación o, al menos, la aportación de indicios por el/la trabajador/a de un conocimiento por el empleador de la enfermedad que padece, como elemento de la extinción; y b) que el padecimiento del trabajador lo sea de larga duración. Por último, se ha dictado la Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación, en su art. 2.1 y 3 disponen: \"1.",
+   "info": []
+  },
+  {
+   "ref": "11365170",
+   "db": "AN",
+   "fecha": "20250506",
+   "titulo": "STSJ País Vasco, a 06 de mayo de 2025 - ROJ: STSJ PV 1817/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/f4c5d193a5080c93a0a8778d75e36f0d/20250703",
+   "roj": "STSJ PV 1817/2025",
+   "ecli": "ECLI:ES:TSJPV:2025:1817",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1103/2025",
+    "Municipio": "Bilbao",
+    "Ponente": "JOSE FELIX LAJO GONZALEZ",
+    "Nº Recurso": "433/2025"
+   },
+   "resumen": "cuarto motivo del recurso, y con amparo en el artículo 193 c) LRJS, se denuncia por la recurrente la infracción de los artículos 194.4 y ss. TRLGSS, alegando que no está capacitada para desempeñar ninguna profesión, ni la suya propia, destacando las limitaciones que le generan el trastorno depresivo y la fibromialgia. En el quinto motivo del recurso se denuncia la infracción de las STJUE c-335/11 y C- 337/11, y del TS en recursos 160/2016 y 2766/2016, alegando que la enfermedad de larga duración ha sido equiparada a una discapacidad; y que la enfermedad está expresamente protegida por nueva legislación antidiscriminatoria; y que la actora es acreedora de una tutela antidiscriminatoria, prevista en la Directiva 2000/78. La entidad gestora impugna el recurso alegando que las limitaciones son leves,",
+   "info": []
+  },
+  {
+   "ref": "11366468",
+   "db": "AN",
+   "fecha": "20250430",
+   "titulo": "STSJ Andalucía, a 30 de abril de 2025 - ROJ: STSJ AND 7834/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/f65a899dee3e97e3a0a8778d75e36f0d/20250704",
+   "roj": "STSJ AND 7834/2025",
+   "ecli": "ECLI:ES:TSJAND:2025:7834",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1430/2025",
+    "Municipio": "Sevilla",
+    "Ponente": "MARIA INMACULADA LIÑAN ROJO",
+    "Nº Recurso": "1072/2023"
+   },
+   "resumen": "con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores y si esta limitación es de larga duración, tal enfermedad puede estar incluida en el concepto de \"discapacidad\" en el sentido de la Directiva 2000/78 . 42. En cambio, una enfermedad que no suponga una limitación de esta índole no estará comprendida en el concepto de \"discapacidad\" en el sentido de la Directiva 2000/78 . En efecto, la enfermedad en cuanto tal no puede considerarse un motivo que venga a añadirse a aquellos otros motivos en relación con los cuales la Directiva 2000/78 prohíbe toda discriminación (véase la sentencia Chacón Navas, antes",
+   "info": []
+  },
+  {
+   "ref": "11335071",
+   "db": "AN",
+   "fecha": "20250428",
+   "titulo": "STSJ Madrid, a 28 de abril de 2025 - ROJ: STSJ M 6174/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/f29adcdb423af6e3a0a8778d75e36f0d/20250610",
+   "roj": "STSJ M 6174/2025",
+   "ecli": "ECLI:ES:TSJM:2025:6174",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "344/2025",
+    "Municipio": "Madrid",
+    "Ponente": "ALICIA CATALA PELLON",
+    "Nº Recurso": "226/2025"
+   },
+   "resumen": "del sueño, habiendo relatado ella misma haber sufrido un proceso de acoso por parte de un compañero de trabajo que le hizo una falsa denuncia, teniendo pautado un tratamiento farmacológico con antidepresivos y ansiolíticos para mejorar su estado de ánimo y habiendo tenido crisis ansioso depresivas. 2. Todo lo cual, a su juicio, comporta la presencia de indicios razonables y serios para operar la inversión de la carga de la prueba, debiendo calificarse como nulo el despido sobre todo porque, como desarrolla en el motivo segundo del recurso, la extinción del contrato vulnera las previsiones contenidas en la Directiva 2000/78, artículo 14 C.E., 55 ET y la doctrina Daoudi ( TJUE 1-12-16, C 395/15) porque la situación que atraviesa es asimilable a la de una discapacidad al ser altamente incapacitante. 3. En los",
+   "info": []
+  },
+  {
+   "ref": "11363528",
+   "db": "AN",
+   "fecha": "20250424",
+   "titulo": "STSJ Andalucía, a 24 de abril de 2025 - ROJ: STSJ AND 7485/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/e5a25495ed4104d8a0a8778d75e36f0d/20250702",
+   "roj": "STSJ AND 7485/2025",
+   "ecli": "ECLI:ES:TSJAND:2025:7485",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1326/2025",
+    "Municipio": "Sevilla",
+    "Ponente": "TERESA ORELLANA CARRASCO",
+    "Nº Recurso": "999/2023"
+   },
+   "resumen": "con los demás trabajadores y si esta limitación es de larga duración, tal enfermedad puede estar incluida en el concepto de «discapacidad» en el sentido de la Directiva 2000/78. 42. En cambio, una enfermedad que no suponga una limitación de esta índole no estará comprendida en el concepto de «discapacidad» en el sentido de la Directiva 2000/78. En efecto, la enfermedad en cuanto tal no puede considerarse un motivo que venga a añadirse a aquellos otros motivos en relación con los cuales la Directiva 2000/78 prohíbe toda discriminación (véase la sentencia Chacón Navas, antes citada, apartado 57).» Al historial del análisis de la Directiva 2000/78 (LCEur 2000, 3383) se añade la STJUE de 1-12-2016 (395/15), (Daouidi) en respuesta a la cuestión prejudicial planteada por un tribunal español acerca de",
+   "info": []
+  },
+  {
+   "ref": "11322393",
+   "db": "AN",
+   "fecha": "20250415",
+   "titulo": "STSJ Murcia, a 15 de abril de 2025 - ROJ: STSJ MU 738/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/b2ff76ea57a0845aa0a8778d75e36f0d/20250530",
+   "roj": "STSJ MU 738/2025",
+   "ecli": "ECLI:ES:TSJMU:2025:738",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "458/2025",
+    "Municipio": "Murcia",
+    "Ponente": "MARIANO GASCON VALERO",
+    "Nº Recurso": "53/2025"
+   },
+   "resumen": "Despido objetivo por causas económicas se plantea la concurrencia de las causas y si el despido debe de ser declarado nulo por discriminación por razón de enfermedad.",
+   "info": []
+  },
+  {
+   "ref": "11308745",
+   "db": "AN",
+   "fecha": "20250410",
+   "titulo": "STSJ Castilla y León, a 10 de abril de 2025 - ROJ: STSJ CL 1616/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/af395d437e931190a0a8778d75e36f0d/20250520",
+   "roj": "STSJ CL 1616/2025",
+   "ecli": "ECLI:ES:TSJCL:2025:1616",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "333/2025",
+    "Municipio": "Burgos",
+    "Ponente": "CARLOS JOSE COSME MARTINEZ TORAL",
+    "Nº Recurso": "160/2025"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11398547",
+   "db": "AN",
+   "fecha": "20250408",
+   "titulo": "STSJ Comunidad Valenciana, a 08 de abril de 2025 - ROJ: STSJ CV 937/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/9f765eab34250e3fa0a8778d75e36f0d/20250806",
+   "roj": "STSJ CV 937/2025",
+   "ecli": "ECLI:ES:TSJCV:2025:937",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1076/2025",
+    "Municipio": "Valencia",
+    "Ponente": "ENCARNACION LORENZO HERNANDEZ",
+    "Nº Recurso": "3299/2024"
+   },
+   "resumen": "de nacimiento o debidas a accidentes, excluyendo las causadas por una enfermedad\" -apartado 40-; 2ª) \"procede estimar que, si una enfermedad curable o incurable acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores y si esta limitación es de larga duración, tal enfermedad puede estar incluida en el concepto de \"discapacidad\" en el sentido de la Directiva 2000/78\" -apartado 41-; y c) \"En cambio, una enfermedad que no suponga una limitación de esta índole no estará comprendida en el concepto de \"discapacidad\" en el sentido de la Directiva 2000/78\" -apartado 42. Y en relación con el carácter duradero de la limitación,",
+   "info": []
+  },
+  {
+   "ref": "11326820",
+   "db": "AN",
+   "fecha": "20250408",
+   "titulo": "STSJ Murcia, a 08 de abril de 2025 - ROJ: STSJ MU 804/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/85d98217361fea2da0a8778d75e36f0d/20250603",
+   "roj": "STSJ MU 804/2025",
+   "ecli": "ECLI:ES:TSJMU:2025:804",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "411/2025",
+    "Municipio": "Murcia",
+    "Ponente": "JUANA VERA MARTINEZ",
+    "Nº Recurso": "119/2025"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11295480",
+   "db": "AN",
+   "fecha": "20250404",
+   "titulo": "STSJ Aragón, a 04 de abril de 2025 - ROJ: STSJ AR 541/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/418ea9abd3a03284a0a8778d75e36f0d/20250507",
+   "roj": "STSJ AR 541/2025",
+   "ecli": "ECLI:ES:TSJAR:2025:541",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "263/2025",
+    "Municipio": "Zaragoza",
+    "Ponente": "MARIA JOSE HERNANDEZ VITORIA",
+    "Nº Recurso": "208/2025"
+   },
+   "resumen": "Despido: inexistencia. Válida extinción del contrato eventual llegado su término. La enfermedad y/o discapacidad como indicio de discriminación y su neutralización probatoria. Condicionante dimensión del relato fáctico. Fraude de ley en la contratación.",
+   "info": []
+  },
+  {
+   "ref": "11301830",
+   "db": "AN",
+   "fecha": "20250403",
+   "titulo": "STSJ Castilla-La Mancha, a 03 de abril de 2025 - ROJ: STSJ CLM 809/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/6e3a48708ac209a3a0a8778d75e36f0d/20250514",
+   "roj": "STSJ CLM 809/2025",
+   "ecli": "ECLI:ES:TSJCLM:2025:809",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "520/2025",
+    "Municipio": "Albacete",
+    "Ponente": "MARIA DEL CARMEN RODRIGO SAIZ",
+    "Nº Recurso": "196/2025"
+   },
+   "resumen": "Despido imptrocedente. Haber regulador de la indemnización: salario de despido. La enfermedad o la condición de salud como indicio de vulneración de DDFF y su neutralización: finalización de las labores concertadas en el contrato de obra.",
+   "info": []
+  },
+  {
+   "ref": "11326778",
+   "db": "AN",
+   "fecha": "20250401",
+   "titulo": "STSJ Murcia, a 01 de abril de 2025 - ROJ: STSJ MU 759/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/f0331157342ce4c4a0a8778d75e36f0d/20250603",
+   "roj": "STSJ MU 759/2025",
+   "ecli": "ECLI:ES:TSJMU:2025:759",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "380/2025",
+    "Municipio": "Murcia",
+    "Ponente": "JUANA VERA MARTINEZ",
+    "Nº Recurso": "50/2025"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11300275",
+   "db": "AN",
+   "fecha": "20250328",
+   "titulo": "STSJ Castilla-La Mancha, a 28 de marzo de 2025 - ROJ: STSJ CLM 786/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/cc824a587954a919a0a8778d75e36f0d/20250513",
+   "roj": "STSJ CLM 786/2025",
+   "ecli": "ECLI:ES:TSJCLM:2025:786",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "490/2025",
+    "Municipio": "Albacete",
+    "Ponente": "LUISA MARIA GOMEZ GARRIDO",
+    "Nº Recurso": "329/2025"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11279290",
+   "db": "AN",
+   "fecha": "20250321",
+   "titulo": "STSJ Madrid, a 21 de marzo de 2025 - ROJ: STSJ M 3659/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/60880430474db9e5a0a8778d75e36f0d/20250423",
+   "roj": "STSJ M 3659/2025",
+   "ecli": "ECLI:ES:TSJM:2025:3659",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "292/2025",
+    "Municipio": "Madrid",
+    "Ponente": "ANGELA MOSTAJO VEIGA",
+    "Nº Recurso": "1253/2024"
+   },
+   "resumen": "Despido objetivo por causas organizativas y productivas. Concurrencia de la causa. Calificación del despido. Cumplimiento de los requisitos formales. posible discriminación por razón de enfermedad",
+   "info": []
+  },
+  {
+   "ref": "11282250",
+   "db": "AN",
+   "fecha": "20250320",
+   "titulo": "STSJ Galicia, a 20 de marzo de 2025 - ROJ: STSJ GAL 2377/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/7f7f9c384e5d9b4da0a8778d75e36f0d/20250425",
+   "roj": "STSJ GAL 2377/2025",
+   "ecli": "ECLI:ES:TSJGAL:2025:2377",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1619/2025",
+    "Municipio": "Coruña (A)",
+    "Ponente": "JORGE HAY ALBA",
+    "Nº Recurso": "6107/2024"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11349322",
+   "db": "AN",
+   "fecha": "20250313",
+   "titulo": "STSJ Andalucía, a 13 de marzo de 2025 - ROJ: STSJ AND 4814/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/b532fdaf70cd762da0a8778d75e36f0d/20250620",
+   "roj": "STSJ AND 4814/2025",
+   "ecli": "ECLI:ES:TSJAND:2025:4814",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "829/2025",
+    "Municipio": "Sevilla",
+    "Ponente": "FRANCISCO MANUEL DE LA CHICA CARREÑO",
+    "Nº Recurso": "386/2023"
+   },
+   "resumen": "No solo es una suposición o conjetura, sino que además no consta en el relato fáctico que la empresa tuviera conocimiento de que el accidente de trabajo sufrido fuera a dar lugar a una baja de larga duración, equiparable a una discapacidad. Por el contrario, lo que consta es que en el parte de baja que sí se le comunica a la empresa se dice que el proceso es de corta duración. Y ello no es intrascendente sino todo lo contrario, pues mal puede despedir la empresa al trabajador con vulneración del derecho fundamental a la integridad física en su vertiente de no discriminación por discapacidad, si desconoce que el trabajador se encuentra en tal situación de baja de previsible larga duración equiparable a la discapacidad protegida tanto constitucionalmente como por la Directiva 2000/78/CE , del Consejo, de 27 de noviembre de 2000, relativa al establecimiento de",
+   "info": []
+  },
+  {
+   "ref": "11349381",
+   "db": "AN",
+   "fecha": "20250313",
+   "titulo": "STSJ Andalucía, a 13 de marzo de 2025 - ROJ: STSJ AND 4887/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/4a76d5d251f8d4e9a0a8778d75e36f0d/20250620",
+   "roj": "STSJ AND 4887/2025",
+   "ecli": "ECLI:ES:TSJAND:2025:4887",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "861/2025",
+    "Municipio": "Sevilla",
+    "Ponente": "RAFAEL FERNANDEZ LOPEZ",
+    "Nº Recurso": "545/2023"
+   },
+   "resumen": "supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta sentencia, el TJUE utilizará ya siempre el concepto de discapacidad que surge de la Convención. Así lo ha hecho en las STJUE",
+   "info": []
+  },
+  {
+   "ref": "11398488",
+   "db": "AN",
+   "fecha": "20250311",
+   "titulo": "STSJ Comunidad Valenciana, a 11 de marzo de 2025 - ROJ: STSJ CV 873/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/2c537f380481cdcea0a8778d75e36f0d/20250806",
+   "roj": "STSJ CV 873/2025",
+   "ecli": "ECLI:ES:TSJCV:2025:873",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "802/2025",
+    "Municipio": "Valencia",
+    "Ponente": "ENCARNACION LORENZO HERNANDEZ",
+    "Nº Recurso": "3177/2024"
+   },
+   "resumen": "Directiva 2000/78 prohíbe toda discriminación\" -declaración 3) de la parte dispositiva Por su parte la STJUE de 11 de abril de 2013 (C- 335 y 337/2011) hace dos afirmaciones de interés: 1ª) \"no se aprecia que la Directiva 2000/78 sólo pretenda comprender las discapacidades de nacimiento o debidas a accidentes, excluyendo las causadas por una enfermedad\" -apartado 40-; 2ª) \"procede estimar que, si una enfermedad curable o incurable acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores y si esta limitación es de larga duración, tal enfermedad puede estar incluida en el concepto de \"discapacidad\" en el sentido de la Directiva",
+   "info": []
+  },
+  {
+   "ref": "11279634",
+   "db": "AN",
+   "fecha": "20250311",
+   "titulo": "STSJ Murcia, a 11 de marzo de 2025 - ROJ: STSJ MU 534/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/f8876aa9334c956ea0a8778d75e36f0d/20250423",
+   "roj": "STSJ MU 534/2025",
+   "ecli": "ECLI:ES:TSJMU:2025:534",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "305/2025",
+    "Municipio": "Murcia",
+    "Ponente": "JUANA VERA MARTINEZ",
+    "Nº Recurso": "1118/2024"
+   },
+   "resumen": "Despido disciplinario cuya improcedencia ha sido reconocida por la empresa, se plantea si debe de ser calificado como nulo por discriminación por razón de discapacidad, la trabajadora había estado dada de baja por cervicalgia.",
+   "info": []
+  },
+  {
+   "ref": "11251795",
+   "db": "AN",
+   "fecha": "20250310",
+   "titulo": "ATSJ Cataluña, a 10 de marzo de 2025 - ROJ: ATSJ CAT 141/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/9d1d835282aa2937a0a8778d75e36f0d/20250328",
+   "roj": "ATSJ CAT 141/2025",
+   "ecli": "ECLI:ES:TSJCAT:2025:141A",
+   "sala": "",
+   "datos": {
+    "Municipio": "Barcelona",
+    "Ponente": "JAVIER NUÑEZ VARGAS",
+    "Nº Recurso": "2587/2024"
+   },
+   "resumen": "de la ONU pueden invocarse para interpretar las de la Directiva 2000/78, de modo que esta última debe interpretarse, en la medida de lo posible, de conformidad con dicha Convención ( STJUE de 21 de octubre de 2021, Komisia za zashtita ot diskriminatsia, C-824/19, EU:C:2021 :862, apartado 59). 31.- Por tanto, el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\" ( SSTJUE de 18 marzo 2014, Z, C-363/12;",
+   "info": []
+  },
+  {
+   "ref": "11260999",
+   "db": "AN",
+   "fecha": "20250306",
+   "titulo": "STSJ Cataluña, a 06 de marzo de 2025 - ROJ: STSJ CAT 1111/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/7596bd3b64990943a0a8778d75e36f0d/20250404",
+   "roj": "STSJ CAT 1111/2025",
+   "ecli": "ECLI:ES:TSJCAT:2025:1111",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1148/2025",
+    "Municipio": "Barcelona",
+    "Ponente": "JAVIER NUÑEZ VARGAS",
+    "Nº Recurso": "4219/2024"
+   },
+   "resumen": "en el art.2 de la Convención de la ONU sobre los derechos de las personas con discapacidad, de 13 de diciembre de 2006, y que ha sido asumido como parámetro interpretativo por el TEDH y el TC (por todas, STC 51/2021, de 15 de marzo), así como por el TJUE en el ámbito de la Unión, en aplicación de la Directiva 2000/78, exigiendo que las dolencias en cuestión, al interactuar con diversas barreras, puedan impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, siempre que esta limitación sea de larga duración\" [ SSTJUE de 11 abril 2013, HK Danmark (\"Ring y Werge\"), C-335/11 y 337- 11; 18 marzo 2014, Z, C-363/12; 18 diciembre 2014, FOA, C-354/13; 1 diciembre 2016, Daouidi, C-395/15; 9 marzo 2017, Milkova, C-406/15; 18",
+   "info": []
+  },
+  {
+   "ref": "11347934",
+   "db": "AN",
+   "fecha": "20250306",
+   "titulo": "STSJ Andalucía, a 06 de marzo de 2025 - ROJ: STSJ AND 4772/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/bb7169d0b49aa2bfa0a8778d75e36f0d/20250619",
+   "roj": "STSJ AND 4772/2025",
+   "ecli": "ECLI:ES:TSJAND:2025:4772",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "754/2025",
+    "Municipio": "Sevilla",
+    "Ponente": "MARIA ELENA DIAZ ALONSO",
+    "Nº Recurso": "495/2023"
+   },
+   "resumen": "C-337/11 , EU:C:2013:222 , apartado 40). 45.- Por consiguiente, si un accidente acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores y si esta limitación es de larga duración, puede estar incluido en el concepto de «discapacidad» en el sentido de la Directiva 2000/78 (véase, por analogía, la sentencia de 11 de abril de 2013 (TJCE 2013, 122) , HK Danmark, C-335/11 y C-337/11 , EU:C:2013:222 , apartado 41).\". Aplicando la doctrina expuesta procede declarar la nulidad",
+   "info": []
+  },
+  {
+   "ref": "11243624",
+   "db": "AN",
+   "fecha": "20250304",
+   "titulo": "STSJ Cantabria, a 04 de marzo de 2025 - ROJ: STSJ CANT 101/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/4944757a1366b452a0a8778d75e36f0d/20250321",
+   "roj": "STSJ CANT 101/2025",
+   "ecli": "ECLI:ES:TSJCANT:2025:101",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "159/2025",
+    "Municipio": "Santander",
+    "Ponente": "MARIA JESUS FERNANDEZ GARCIA",
+    "Nº Recurso": "91/2025"
+   },
+   "resumen": "Despido: inexistencia. Justificación de la causa de extinción por ineptitud sobrevenida. Carga probatoria y su inversión: indicios de vulneración de DDFF y su neutralización. Interpretación de la norma. Limitaciones funcionales y adaptación del puesto.",
+   "info": []
+  },
+  {
+   "ref": "11338235",
+   "db": "AN",
+   "fecha": "20250227",
+   "titulo": "STSJ Andalucía, a 27 de febrero de 2025 - ROJ: STSJ AND 3510/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/3fdb8f6683517f1ca0a8778d75e36f0d/20250612",
+   "roj": "STSJ AND 3510/2025",
+   "ecli": "ECLI:ES:TSJAND:2025:3510",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "564/2025",
+    "Municipio": "Granada",
+    "Ponente": "BENITO RABOSO DEL AMO",
+    "Nº Recurso": "1225/2024"
+   },
+   "resumen": "que la enfermedad tenga una determinada intensidad, gravedad, o permanencia en el tiempo, separándola así de la noción de discapacidad. No estamos sin embargo ante un supuesto de nulidad objetiva de las previstas también en el art. 55 del ET como el supuesto de embarazo. La ley prevé en su artículo 30 en términos similares a lo establecido en el art. 96.1 de la LRJS que corresponde a quien alegue la discriminación aportar indicios fundados sobre su existencia, y en tal caso corresponderá a la parte demandada la aportación de una justificación objetiva y razonable, suficientemente probada, de las medidas adoptadas y de su proporcionalidad. En definitiva, hasta ahora como consecuencia de la prohibición de discriminación contenida en la Directiva 2000/78 para los casos de discapacidad, los Tribunales venían entendiendo",
+   "info": []
+  },
+  {
+   "ref": "11347747",
+   "db": "AN",
+   "fecha": "20250220",
+   "titulo": "STSJ Andalucía, a 20 de febrero de 2025 - ROJ: STSJ AND 4569/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/46b059eafd3e6dcea0a8778d75e36f0d/20250619",
+   "roj": "STSJ AND 4569/2025",
+   "ecli": "ECLI:ES:TSJAND:2025:4569",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "625/2025",
+    "Municipio": "Sevilla",
+    "Ponente": "MARIA DEL CARMEN LUCENDO GONZALEZ",
+    "Nº Recurso": "218/2023"
+   },
+   "resumen": "sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta sentencia, el TJUE utilizará ya siempre el concepto de discapacidad que surge de la Convención. Así lo ha hecho en las STJUE de 18 marzo 2014,",
+   "info": []
+  },
+  {
+   "ref": "11346173",
+   "db": "AN",
+   "fecha": "20250219",
+   "titulo": "STSJ Andalucía, a 19 de febrero de 2025 - ROJ: STSJ AND 4534/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/63353197179dfeaaa0a8778d75e36f0d/20250618",
+   "roj": "STSJ AND 4534/2025",
+   "ecli": "ECLI:ES:TSJAND:2025:4534",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "540/2025",
+    "Municipio": "Sevilla",
+    "Ponente": "MARIA LAURA VEGA PEDRAZA",
+    "Nº Recurso": "733/2023"
+   },
+   "resumen": "cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, si esta limitación es de larga duración. Dice también el Tribunal que la naturaleza de las medidas que el empleador ha de adoptar no es determinante para considerar que al estado de salud de una persona le es aplicable este concepto. Añade el Tribunal de Justicia que la Directiva 2000/78 se ha de interpretar en el sentido de que se opone a una disposición nacional que establece que un empleador puede poner fin a un contrato de trabajo con un preaviso abreviado si el trabajador discapacitado de que se trate ha estado de baja por enfermedad, manteniendo su remuneración,",
+   "info": []
+  },
+  {
+   "ref": "11280055",
+   "db": "AN",
+   "fecha": "20250214",
+   "titulo": "STSJ Baleares, a 14 de febrero de 2025 - ROJ: STSJ BAL 228/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/ecd8686757c55210a0a8778d75e36f0d/20250424",
+   "roj": "STSJ BAL 228/2025",
+   "ecli": "ECLI:ES:TSJBAL:2025:228",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "83/2025",
+    "Municipio": "Palma de Mallorca",
+    "Ponente": "JOAN AGUSTI MARAGALL",
+    "Nº Recurso": "477/2024"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11251118",
+   "db": "AN",
+   "fecha": "20250210",
+   "titulo": "STSJ Madrid, a 10 de febrero de 2025 - ROJ: STSJ M 2346/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/d223d9febcdbf300a0a8778d75e36f0d/20250327",
+   "roj": "STSJ M 2346/2025",
+   "ecli": "ECLI:ES:TSJM:2025:2346",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "107/2025",
+    "Municipio": "Madrid",
+    "Ponente": "MARIA AURORA DE LA CUEVA ALEU",
+    "Nº Recurso": "937/2024"
+   },
+   "resumen": "de la Convención al ordenamiento jurídico de la UE. Ello supone que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta sentencia, el TJUE utilizará ya siempre el concepto",
+   "info": []
+  },
+  {
+   "ref": "11236447",
+   "db": "AN",
+   "fecha": "20250207",
+   "titulo": "STSJ Cataluña, a 07 de febrero de 2025 - ROJ: STSJ CAT 472/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/c6cd46b9ff9b712fa0a8778d75e36f0d/20250317",
+   "roj": "STSJ CAT 472/2025",
+   "ecli": "ECLI:ES:TSJCAT:2025:472",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "482/2025",
+    "Municipio": "Barcelona",
+    "Ponente": "JAVIER NUÑEZ VARGAS",
+    "Nº Recurso": "3687/2024"
+   },
+   "resumen": "Despido: inexistencia. Ajustada extinción contractual por ineptitud sobrevenida y su relación con los principios informadores de la discapacidad. Doctrina jurisprudencial t Comunitaria. Carga de la prueba y eficacia de los Informes de Prevención ajenos.",
+   "info": []
+  },
+  {
+   "ref": "11318867",
+   "db": "AN",
+   "fecha": "20250206",
+   "titulo": "STSJ Andalucía, a 06 de febrero de 2025 - ROJ: STSJ AND 2415/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/59947833bed21be0a0a8778d75e36f0d/20250528",
+   "roj": "STSJ AND 2415/2025",
+   "ecli": "ECLI:ES:TSJAND:2025:2415",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "322/2025",
+    "Municipio": "Granada",
+    "Ponente": "RAFAELA HORCAS BALLESTEROS",
+    "Nº Recurso": "1062/2024"
+   },
+   "resumen": "sí es causa discriminatoria; la enfermedad, con carácter general, no. Esta es la solución también del Derecho de la Unión Europea ( art. 21.1 de la Carta de los Derecho Fundamentales de la Unión Europea, art. 19 del Tratado de Funcionamiento de la Unión Europea y art. 1 de la Directiva 2000/78) y del propio legislador laboral ( art. 4.2.c del Estatuto de los Trabajadores). Posteriormente, los resultados de esta doctrina se matizaron mediante la aplicación de un concepto amplio de discapacidad que, conforme al art. 1.2 de la Convención de las Naciones Unidas sobre Derechos de las Personas con Discapacidad, incluye, en determinadas condiciones, las enfermedades de \"larga duración\" ( SSTJUE 11.7.2006 -caso Chacón Navas-, 11.4.2013 -caso Ring- y 1.12.2016 -caso Daouidi-). La Ley 15/2022",
+   "info": []
+  },
+  {
+   "ref": "11247560",
+   "db": "AN",
+   "fecha": "20250204",
+   "titulo": "STSJ Asturias, a 04 de febrero de 2025 - ROJ: STSJ AS 399/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/9fc1bd56b5766601a0a8778d75e36f0d/20250325",
+   "roj": "STSJ AS 399/2025",
+   "ecli": "ECLI:ES:TSJAS:2025:399",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "123/2025",
+    "Municipio": "Oviedo",
+    "Ponente": "CATALINA ORDOÑEZ DIAZ",
+    "Nº Recurso": "1840/2024"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11267064",
+   "db": "AN",
+   "fecha": "20250131",
+   "titulo": "SJSO A Coruña, a 31 de enero de 2025 - ROJ: SJSO 653/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/65653789d87e5461a0a8778d75e36f0d/20250409",
+   "roj": "SJSO 653/2025",
+   "ecli": "ECLI:ES:JSO:2025:653",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "32/2025",
+    "Municipio": "Santiago de Compostela",
+    "Ponente": "PAULA MENDEZ DOMINGUEZ",
+    "Nº Recurso": "222/2024"
+   },
+   "resumen": "MOV.GEOG.Y FUNCIONAL",
+   "info": []
+  },
+  {
+   "ref": "11231435",
+   "db": "AN",
+   "fecha": "20250130",
+   "titulo": "STSJ Cataluña, a 30 de enero de 2025 - ROJ: STSJ CAT 330/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/742eb710df80c692a0a8778d75e36f0d/20250312",
+   "roj": "STSJ CAT 330/2025",
+   "ecli": "ECLI:ES:TSJCAT:2025:330",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "272/2025",
+    "Municipio": "Barcelona",
+    "Ponente": "JAVIER NUÑEZ VARGAS",
+    "Nº Recurso": "1986/2024"
+   },
+   "resumen": "y que ha sido asumido como parámetro interpretativo por el TEDH y el TC (por todas, STC 51/2021, de 15 de marzo), así como por el TJUE en el ámbito de la Unión, en aplicación de la Directiva 2000/78, exigiendo que las dolencias en cuestión, al interactuar con diversas barreras, puedan impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, siempre que esta limitación sea de larga duración\" [ SSTJUE de 11 abril 2013, HK Danmark (\"Ring y Werge\"), C-335/11 y 337- 11; 18 marzo 2014, Z, C-363/12; 18 diciembre 2014, FOA, C-354/13; 1 diciembre 2016, Daouidi, C-395/15; 9 marzo 2017, Milkova, C-406/15; 18 enero 2018, Ruiz Conejero, C- 270/16; y 11 septiembre 2019, DW, C-397/18]. En el",
+   "info": []
+  },
+  {
+   "ref": "11217930",
+   "db": "AN",
+   "fecha": "20250129",
+   "titulo": "STSJ Galicia, a 29 de enero de 2025 - ROJ: STSJ GAL 532/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/2e4e7ae4a098e3e5a0a8778d75e36f0d/20250228",
+   "roj": "STSJ GAL 532/2025",
+   "ecli": "ECLI:ES:TSJGAL:2025:532",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "415/2025",
+    "Municipio": "Coruña (A)",
+    "Ponente": "LUIS FERNANDO DE CASTRO MEJUTO",
+    "Nº Recurso": "4883/2024"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11216139",
+   "db": "AN",
+   "fecha": "20250124",
+   "titulo": "STSJ Extremadura, a 24 de enero de 2025 - ROJ: STSJ EXT 59/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/30a7600882d968a5a0a8778d75e36f0d/20250227",
+   "roj": "STSJ EXT 59/2025",
+   "ecli": "ECLI:ES:TSJEXT:2025:59",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "46/2025",
+    "Municipio": "Cáceres",
+    "Ponente": "PEDRO BRAVO GUTIERREZ",
+    "Nº Recurso": "747/2024"
+   },
+   "resumen": "El demandante, con un contrato de trabajo temporal por eventuales circunstancias de la producción, impugna la decisión empresarial de darle de baja en la seguridad social, al considerar que su relación laboral lo ha sido en fraude de ley.",
+   "info": []
+  },
+  {
+   "ref": "11236787",
+   "db": "AN",
+   "fecha": "20250123",
+   "titulo": "STSJ Andalucía, a 23 de enero de 2025 - ROJ: STSJ AND 729/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/7d0fdb2acfb3dda8a0a8778d75e36f0d/20250317",
+   "roj": "STSJ AND 729/2025",
+   "ecli": "ECLI:ES:TSJAND:2025:729",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "169/2025",
+    "Municipio": "Granada",
+    "Ponente": "FRANCISCO JOSE VILLAR DEL MORAL",
+    "Nº Recurso": "848/2024"
+   },
+   "resumen": "las demás. Por tanto, procede estimar que si una enfermedad curable o incurable, acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores y si esta limitación es de larga duración, tal enfermedad puede estar incluida en el concepto de discapacidad en el sentido de la Directiva 2000/78. En cambio, una enfermedad que no suponga una limitación de esta índole no estará comprendida en el concepto de discapacidad de la Directiva 2000/78. La STJUE de 1 de diciembre de 2016 con objeto de valorar en términos de duración la aplicación al caso de la noción de discapacidad elaborada entorno a la Directiva 2000/78 asignándole un",
+   "info": []
+  },
+  {
+   "ref": "11216257",
+   "db": "AN",
+   "fecha": "20250123",
+   "titulo": "STSJ Galicia, a 23 de enero de 2025 - ROJ: STSJ GAL 297/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/f338c3a680078c84a0a8778d75e36f0d/20250227",
+   "roj": "STSJ GAL 297/2025",
+   "ecli": "ECLI:ES:TSJGAL:2025:297",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "312/2025",
+    "Municipio": "Coruña (A)",
+    "Ponente": "JOSE ANTONIO MERINO PALAZUELO",
+    "Nº Recurso": "5122/2024"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11297769",
+   "db": "AN",
+   "fecha": "20250120",
+   "titulo": "STSJ Canarias, a 20 de enero de 2025 - ROJ: STSJ ICAN 71/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/b1ca1cb30ff24ab4a0a8778d75e36f0d/20250509",
+   "roj": "STSJ ICAN 71/2025",
+   "ecli": "ECLI:ES:TSJICAN:2025:71",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "24/2025",
+    "Municipio": "Santa Cruz de Tenerife",
+    "Ponente": "EDUARDO JESUS RAMOS REAL",
+    "Nº Recurso": "221/2024"
+   },
+   "resumen": "Despido objetivo por ineptitud. Nulidad, discriminación por razón de discapacidad. Capitán de la Marina Mercante apto con limitaciones, la empresa no adapta su puesto de trabajo ni ofrece razones organizativas que se lo impidan.",
+   "info": []
+  },
+  {
+   "ref": "11208834",
+   "db": "TS",
+   "fecha": "20250114",
+   "titulo": "ATS, a 14 de enero de 2025 - ROJ: ATS 1464/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/120fc30e94ad8e96a0a8778d75e36f0d/20250221",
+   "roj": "ATS 1464/2025",
+   "ecli": "ECLI:ES:TS:2025:1464A",
+   "sala": "Sala de lo Social",
+   "datos": {
+    "Municipio": "Madrid",
+    "Ponente": "IGNACIO GARCIA-PERROTE ESCARTIN",
+    "Nº Recurso": "1736/2024"
+   },
+   "resumen": "ENTE PÚBLICO DE RADIO TELEVISIÓN DE CASTILLA LA MANCHA. Despido",
+   "info": []
+  },
+  {
+   "ref": "11232320",
+   "db": "AN",
+   "fecha": "20250108",
+   "titulo": "STSJ Andalucía, a 08 de enero de 2025 - ROJ: STSJ AND 124/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/5cafc2d3272473ffa0a8778d75e36f0d/20250312",
+   "roj": "STSJ AND 124/2025",
+   "ecli": "ECLI:ES:TSJAND:2025:124",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "21/2025",
+    "Municipio": "Sevilla",
+    "Ponente": "MARIA INMACULADA LIÑAN ROJO",
+    "Nº Recurso": "4359/2022"
+   },
+   "resumen": "señala que...: \"41. Por consiguiente, procede estimar que, si una enfermedad curable o incurable acarrea una limitación, deriva en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores y si esta limitación es de larga duración, tal enfermedad puede estar incluida en el concepto de \"discapacidad\" en el sentido de la Directiva 2000/78 . 42. En cambio, una enfermedad que no suponga una limitación de esta índole no estará comprendida en el concepto de \"discapacidad\" en el sentido de la Directiva 2000/78 . En efecto, la enfermedad en cuanto tal no puede considerarse un motivo",
+   "info": []
+  },
+  {
+   "ref": "11191400",
+   "db": "AN",
+   "fecha": "20241220",
+   "titulo": "STSJ Murcia, a 20 de diciembre de 2024 - ROJ: STSJ MU 2596/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/47e988a96e797502a0a8778d75e36f0d/20250207",
+   "roj": "STSJ MU 2596/2024",
+   "ecli": "ECLI:ES:TSJMU:2024:2596",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1447/2024",
+    "Municipio": "Murcia",
+    "Ponente": "JUAN MARTINEZ MOYA",
+    "Nº Recurso": "749/2024"
+   },
+   "resumen": "Despido objetivo por causas económicas , se cuestiona si el despido debe de ser declarado nulo por vulneración de derechos fundamentales , derecho a al tutela judicial efectiva, garantía de indemnidad y discriminación por razón de discapacidad",
+   "info": []
+  },
+  {
+   "ref": "11190710",
+   "db": "AN",
+   "fecha": "20241218",
+   "titulo": "STSJ Galicia, a 18 de diciembre de 2024 - ROJ: STSJ GAL 8647/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/efdee1426b00d0d7a0a8778d75e36f0d/20250207",
+   "roj": "STSJ GAL 8647/2024",
+   "ecli": "ECLI:ES:TSJGAL:2024:8647",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "5934/2024",
+    "Municipio": "Coruña (A)",
+    "Ponente": "LUIS FERNANDO DE CASTRO MEJUTO",
+    "Nº Recurso": "4731/2024"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11190660",
+   "db": "AN",
+   "fecha": "20241217",
+   "titulo": "STSJ Galicia, a 17 de diciembre de 2024 - ROJ: STSJ GAL 8596/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/c68ca76dac2e0567a0a8778d75e36f0d/20250207",
+   "roj": "STSJ GAL 8596/2024",
+   "ecli": "ECLI:ES:TSJGAL:2024:8596",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "5919/2024",
+    "Municipio": "Coruña (A)",
+    "Ponente": "LUIS FERNANDO DE CASTRO MEJUTO",
+    "Nº Recurso": "4794/2024"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11197630",
+   "db": "AN",
+   "fecha": "20241216",
+   "titulo": "SJSO Barcelona, a 16 de diciembre de 2024 - ROJ: SJSO 2597/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/134cce339f24b877a0a8778d75e36f0d/20250213",
+   "roj": "SJSO 2597/2024",
+   "ecli": "ECLI:ES:JSO:2024:2597",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "327/2024",
+    "Municipio": "Barcelona",
+    "Ponente": "LOURDES FREIRE FERNANDEZ",
+    "Nº Recurso": "158/2023"
+   },
+   "resumen": "Despido: inexistencia. Desistimiento dentro del período de prueba acordado en armonía con el precontrato. Vulneración de DDFF asociada a la no discrimininación y por razón de discapacidad. Doctrina jurisprudencial y comunitaria. Prueba del fraude de ley.",
+   "info": []
+  },
+  {
+   "ref": "11227264",
+   "db": "AN",
+   "fecha": "20241212",
+   "titulo": "STSJ País Vasco, a 12 de diciembre de 2024 - ROJ: STSJ PV 3598/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/81a8f08e15482934a0a8778d75e36f0d/20250307",
+   "roj": "STSJ PV 3598/2024",
+   "ecli": "ECLI:ES:TSJPV:2024:3598",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2738/2024",
+    "Municipio": "Bilbao",
+    "Ponente": "FERNANDO MARIA BREÑOSA ALVAREZ DE MIRANDA",
+    "Nº Recurso": "2592/2024"
+   },
+   "resumen": "referido sobre el concepto de <> en el sentido de la Directiva 2000/78, señala: \"procede estimar que, si una enfermedad curable o incurable acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores y si esta limitación es de larga duración, tal enfermedad puede estar incluida en el concepto de «discapacidad» en el sentido de la Directiva 2000/78 \". Por tanto, conforme a tal doctrina expuesta podemos señalar que deben darse dos parámetros para examinar el indicio para la calificación de la nulidad del despido: a) la acreditación o, al menos, la aportación de indicios",
+   "info": []
+  },
+  {
+   "ref": "11194891",
+   "db": "AN",
+   "fecha": "20241212",
+   "titulo": "STSJ Andalucía, a 12 de diciembre de 2024 - ROJ: STSJ AND 19978/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/1051d42485b70183a0a8778d75e36f0d/20250211",
+   "roj": "STSJ AND 19978/2024",
+   "ecli": "ECLI:ES:TSJAND:2024:19978",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "3683/2024",
+    "Municipio": "Sevilla",
+    "Ponente": "MARIA DEL CARMEN PEREZ SIBON",
+    "Nº Recurso": "3887/2022"
+   },
+   "resumen": "que la enfermedad -sea curable o incurable- puede equipararse a discapacidad si acarrea limitación, siempre que, además, tal limitación sea de larga duración. En concreto, el Tribunal de la Unión señala que el concepto de discapacidad \"comprende una condición causada por una enfermedad diagnosticada médicamente como curable o incurable, cuando esta enfermedad acarrea una limitación, derivada en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, y si esta limitación es de larga duración\". A partir de esta sentencia, el TJUE utilizará ya siempre el concepto de discapacidad que surge de la Convención. Así lo ha hecho en las STJUE",
+   "info": []
+  },
+  {
+   "ref": "11200155",
+   "db": "AN",
+   "fecha": "20241211",
+   "titulo": "STSJ Madrid, a 11 de diciembre de 2024 - ROJ: STSJ M 16128/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/ea10c07949970e62a0a8778d75e36f0d/20250214",
+   "roj": "STSJ M 16128/2024",
+   "ecli": "ECLI:ES:TSJM:2024:16128",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "983/2024",
+    "Municipio": "Madrid",
+    "Ponente": "MARIA VIRGINIA GARCIA ALARCON",
+    "Nº Recurso": "763/2024"
+   },
+   "resumen": "barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores, si esta limitación es de larga duración. Dice también el Tribunal que la naturaleza de las medidas que el empleador ha de adoptar no es determinante para considerar que al estado de salud de una persona le es aplicable este concepto. Añade el Tribunal de Justicia que la Directiva 2000/78 se ha de interpretar en el sentido de que se opone a una disposición nacional que establece que un empleador puede poner fin a un contrato de trabajo con un preaviso abreviado si el trabajador discapacitado de que se trate ha estado de baja por enfermedad, manteniendo su remuneración, durante 120 días en los últimos doce meses, cuando esas bajas son consecuencia de que el empleador no adoptó",
+   "info": []
+  },
+  {
+   "ref": "11190853",
+   "db": "AN",
+   "fecha": "20241210",
+   "titulo": "STSJ Galicia, a 10 de diciembre de 2024 - ROJ: STSJ GAL 8792/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/c3d1a4b0bcbae493a0a8778d75e36f0d/20250207",
+   "roj": "STSJ GAL 8792/2024",
+   "ecli": "ECLI:ES:TSJGAL:2024:8792",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "5721/2024",
+    "Municipio": "Coruña (A)",
+    "Ponente": "JOSE ELIAS LOPEZ PAZ",
+    "Nº Recurso": "4679/2024"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11157982",
+   "db": "AN",
+   "fecha": "20241125",
+   "titulo": "STSJ Murcia, a 25 de noviembre de 2024 - ROJ: STSJ MU 2427/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/eb843cea1ac5455ea0a8778d75e36f0d/20250110",
+   "roj": "STSJ MU 2427/2024",
+   "ecli": "ECLI:ES:TSJMU:2024:2427",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "532/2024",
+    "Municipio": "Murcia",
+    "Ponente": "MARIA CONSUELO URIS LLORET",
+    "Nº Recurso": "50/2023"
+   },
+   "resumen": "FUNCION PUBLICA",
+   "info": []
+  },
+  {
+   "ref": "11179247",
+   "db": "AN",
+   "fecha": "20241118",
+   "titulo": "SJSO Albacete, a 18 de noviembre de 2024 - ROJ: SJSO 2191/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/e4a32c918000c53ca0a8778d75e36f0d/20250130",
+   "roj": "SJSO 2191/2024",
+   "ecli": "ECLI:ES:JSO:2024:2191",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "417/2024",
+    "Municipio": "Albacete",
+    "Ponente": "MARIA DEL PILAR MARTINEZ MARTINEZ",
+    "Nº Recurso": "125/2024"
+   },
+   "resumen": "TUTELA DCHOS.FUND",
+   "info": []
+  },
+  {
+   "ref": "11144367",
+   "db": "AN",
+   "fecha": "20241115",
+   "titulo": "STSJ Madrid, a 15 de noviembre de 2024 - ROJ: STSJ M 14044/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/db7270b980eebf21a0a8778d75e36f0d/20241226",
+   "roj": "STSJ M 14044/2024",
+   "ecli": "ECLI:ES:TSJM:2024:14044",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1060/2024",
+    "Municipio": "Madrid",
+    "Ponente": "ANGELA MOSTAJO VEIGA",
+    "Nº Recurso": "814/2024"
+   },
+   "resumen": "en dos cuestiones: 1.-existen resoluciones que niegan la nulidad en los casos en los que, como el que ocupaba , se ha declarado improcedente y no nulo un despido efectuado por causa de una enfermedad período de IT prolongado) 2.- La enfermedad de larga duración permite una relación de causalidad entre ésta y discapacidad. De forma subsidiaria se solicitaba que, en caso de considerar que enfermedad y discapacidad son conceptos diferentes con tratamientos diferentes, se admitiera la enfermedad como una seña identitaria adicional frente a las que proscribe discriminación la Directiva 2000/78. Se afirma que la enfermedad no está contemplada en el ámbito de protección del a Directiva, entre otras cosas, porque si se hubiese pretendido su inclusión así se hubiese hecho constar sin que pueda considerarse como una seña indentitaria que",
+   "info": []
+  },
+  {
+   "ref": "11148809",
+   "db": "AN",
+   "fecha": "20241115",
+   "titulo": "STSJ Castilla-La Mancha, a 15 de noviembre de 2024 - ROJ: STSJ CLM 2804/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/9f0d810067a237f9a0a8778d75e36f0d/20250102",
+   "roj": "STSJ CLM 2804/2024",
+   "ecli": "ECLI:ES:TSJCLM:2024:2804",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1773/2024",
+    "Municipio": "Albacete",
+    "Ponente": "LUISA MARIA GOMEZ GARRIDO",
+    "Nº Recurso": "1799/2024"
+   },
+   "resumen": "Despido por malos tratos de palabra en discusión por motivos laborales. El tipo infractor de convenio. Suficiencia informativa de la carta y su jurisprudencial hermenéutica. Despido en el contexto de una previa IT: neutralización de los indicios.",
+   "info": []
+  },
+  {
+   "ref": "11220576",
+   "db": "AN",
+   "fecha": "20241114",
+   "titulo": "STSJ Canarias, a 14 de noviembre de 2024 - ROJ: STSJ ICAN 4082/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/0bbfe47f5631f45da0a8778d75e36f0d/20250303",
+   "roj": "STSJ ICAN 4082/2024",
+   "ecli": "ECLI:ES:TSJICAN:2024:4082",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "886/2024",
+    "Municipio": "Santa Cruz de Tenerife",
+    "Ponente": "CARMEN MARIA RODRIGUEZ CASTRO",
+    "Nº Recurso": "212/2024"
+   },
+   "resumen": "puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores y si esta limitación es de larga duración, tal enfermedad puede estar incluida en el concepto de « discapacidad» en el sentido de la Directiva 2000/78. 42. En cambio, una enfermedad que no suponga una limitación de esta índole no estará comprendida en el concepto de « discapacidad» en el sentido de la Directiva 2000/78. En efecto, la enfermedad en cuanto tal no puede considerarse un motivo que venga a añadirse a aquellos otros motivos en relación con los cuales la Directiva 2000/78 prohíbe toda discriminación (véase la sentencia Chacón Navas, antes citada, apartado 57).» Al historial del análisis de la Directiva 200/78 se añade la STJUE de 1-12-2016 (395/15),",
+   "info": []
+  },
+  {
+   "ref": "11168677",
+   "db": "AN",
+   "fecha": "20241114",
+   "titulo": "STSJ Andalucía, a 14 de noviembre de 2024 - ROJ: STSJ AND 18611/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/471ab42e183a5d09a0a8778d75e36f0d/20250121",
+   "roj": "STSJ AND 18611/2024",
+   "ecli": "ECLI:ES:TSJAND:2024:18611",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "3294/2024",
+    "Municipio": "Sevilla",
+    "Ponente": "MARIA ELENA DIAZ ALONSO",
+    "Nº Recurso": "3671/2022"
+   },
+   "resumen": "físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores y si esta limitación es de larga duración, tal enfermedad puede estar incluida en el concepto de «discapacidad» en el sentido de la Directiva 2000/78 . 42. En cambio, una enfermedad que no suponga una limitación de esta índole no estará comprendida en el concepto de «discapacidad» en el sentido de laDirectiva 2000/78.En efecto, la enfermedad en cuanto tal no puede considerarse un motivo que venga a añadirse a aquellos otros motivos en relación con los cuales la Directiva 2000/78 prohíbe toda discriminación (véase la",
+   "info": []
+  },
+  {
+   "ref": "11150527",
+   "db": "AN",
+   "fecha": "20241114",
+   "titulo": "STSJ Extremadura, a 14 de noviembre de 2024 - ROJ: STSJ EXT 1437/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/1685cda20c11b069a0a8778d75e36f0d/20250103",
+   "roj": "STSJ EXT 1437/2024",
+   "ecli": "ECLI:ES:TSJEXT:2024:1437",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "716/2024",
+    "Municipio": "Cáceres",
+    "Ponente": "ALICIA CANO MURILLO",
+    "Nº Recurso": "532/2024"
+   },
+   "resumen": "DESPIDO OBJETIVO",
+   "info": []
+  },
+  {
+   "ref": "11168645",
+   "db": "AN",
+   "fecha": "20241113",
+   "titulo": "STSJ Andalucía, a 13 de noviembre de 2024 - ROJ: STSJ AND 18580/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/f31679f5d7738022a0a8778d75e36f0d/20250121",
+   "roj": "STSJ AND 18580/2024",
+   "ecli": "ECLI:ES:TSJAND:2024:18580",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "3269/2024",
+    "Municipio": "Sevilla",
+    "Ponente": "MARIA INMACULADA LIÑAN ROJO",
+    "Nº Recurso": "3709/2022"
+   },
+   "resumen": "curable o incurable acarrea una limitación, deriva en particular de dolencias físicas, mentales o psíquicas que, al interactuar con diversas barreras, puede impedir la participación plena y efectiva de la persona de que se trate en la vida profesional en igualdad de condiciones con los demás trabajadores y si esta limitación es de larga duración, tal enfermedad puede estar incluida en el concepto de \"discapacidad\" en el sentido de la Directiva 2000/78 . 42. En cambio, una enfermedad que no suponga una limitación de esta índole no estará comprendida en el concepto de \"discapacidad\" en el sentido de la Directiva 2000/78 . En efecto, la enfermedad en cuanto tal no puede considerarse un motivo que venga a añadirse a aquellos otros motivos en relación con los cuales la",
+   "info": []
+  },
+  {
+   "ref": "11149272",
+   "db": "AN",
+   "fecha": "20241111",
+   "titulo": "STSJ Galicia, a 11 de noviembre de 2024 - ROJ: STSJ GAL 7798/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/324ca3d130454b97a0a8778d75e36f0d/20250102",
+   "roj": "STSJ GAL 7798/2024",
+   "ecli": "ECLI:ES:TSJGAL:2024:7798",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "5176/2024",
+    "Municipio": "Coruña (A)",
+    "Ponente": "MARTA MARIA LOPEZ-ARIAS TESTA",
+    "Nº Recurso": "4203/2024"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11149338",
+   "db": "AN",
+   "fecha": "20241108",
+   "titulo": "STSJ Galicia, a 08 de noviembre de 2024 - ROJ: STSJ GAL 7865/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/6b9af0194ee8ccbda0a8778d75e36f0d/20250102",
+   "roj": "STSJ GAL 7865/2024",
+   "ecli": "ECLI:ES:TSJGAL:2024:7865",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "5155/2024",
+    "Municipio": "Coruña (A)",
+    "Ponente": "JOSE ANTONIO MERINO PALAZUELO",
+    "Nº Recurso": "4177/2024"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11132828",
+   "db": "AN",
+   "fecha": "20241106",
+   "titulo": "STSJ Galicia, a 06 de noviembre de 2024 - ROJ: STSJ GAL 7473/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/a671e034572eabbaa0a8778d75e36f0d/20241213",
+   "roj": "STSJ GAL 7473/2024",
+   "ecli": "ECLI:ES:TSJGAL:2024:7473",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "5014/2024",
+    "Municipio": "Coruña (A)",
+    "Ponente": "LUIS FERNANDO DE CASTRO MEJUTO",
+    "Nº Recurso": "3048/2024"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  }
+ ],
+ "extra": {
+  "total_web": "1549 resultados ( máximo documentos a recuperar 200) paginas: 20"
+ }
+}

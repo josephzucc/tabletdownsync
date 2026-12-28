@@ -1,0 +1,63 @@
+{
+  "format": "aichat-answer-v1",
+  "id": "1d513003a3f24fc0b703910867cd4344",
+  "provider": "chatgpt",
+  "chat_id": "6b27f283-4884-83eb-8783-52f1aff43c7d",
+  "message_id": "local-1d513003a3f24fc0b703910867cd4344-assistant",
+  "evidence": "dom-terminal",
+  "answer_file": "2026-12-20-16-22-19respuesta-chatgpt-1d513003a3f2.md",
+  "capture_source": "dom",
+  "prompt_attribution": "observed-user",
+  "expected_files": [
+    "aichat_chatgpt_1797780090.txt"
+  ],
+  "baseline_mode": null,
+  "continued": false,
+  "structure": {
+    "page_named_download_buttons": 0,
+    "turn_named_download_buttons": 0,
+    "page_exact_file_links": 0,
+    "page_viewer_headers": 0,
+    "page_canvas_export_menus": 0,
+    "page_file_cards": 1,
+    "editor_matches": 1,
+    "send_matches": 0,
+    "user_matches": 1,
+    "answer_matches": 1,
+    "stop_matches": 0,
+    "download_anchors": 0,
+    "lumo_generation_seen": 0,
+    "artifact_cards": 1,
+    "route_chat_id": 1,
+    "draft_chars": 105,
+    "prompt_chars": 105,
+    "draft_verified": 1,
+    "user_echo_verified": 1,
+    "terminal_matches": 1,
+    "editable_candidates": 1,
+    "assistant_testid_candidates": 0,
+    "user_testid_candidates": 0
+  },
+  "sha256": "77caec8bd6eb2c9bec1872eb8c93485c4397a72fd3bfbb0b85874bc0b96eda3c",
+  "prompt_sha256": "5688e3e040c58f734603e353b2b67ac7ea6fa0668c20cff506d5b2834d5adc17",
+  "attachments": [
+    {
+      "name": "aichat_chatgpt_1797780090.txt",
+      "status": "downloaded",
+      "reference_type": "artifact",
+      "native_method": "chatgpt-viewer",
+      "native_requested_at": 1797780138.785,
+      "source": "browser-download-expected-name",
+      "local_file": "2026-12-20-16-22-59chatgpt-1d513003a3f24fc0b703910867cd4344-aichat_chatgpt_1797780090.txt",
+      "bytes": 22,
+      "sha256": "d07969d360e750518ff5f28f539f0f44afa387e68809bbb71e0ded8a7174c77a",
+      "downloaded_name": "aichat_chatgpt_1797780090.txt",
+      "recovered_at": "2026-12-20T15:22:59.639036+00:00"
+    }
+  ],
+  "attachment_coverage": "recognized references only; unknown formats may be missing",
+  "content_warning": false,
+  "step": "ask",
+  "test_run_id": null,
+  "created_at": "2026-12-20T15:22:19.545194+00:00"
+}

@@ -1,0 +1,141 @@
+{
+  "format": "aichat-integrity-v1",
+  "chat_id": "1a24b0b3-3982-8311-8000-09759effa475",
+  "title": "Nicho de consultoría suiza",
+  "captured_at": "2026-12-22T17:10:17.478345+00:00",
+  "integrity": {
+    "api_messages": 91,
+    "normalized_messages": 90,
+    "excluded_messages": 1,
+    "pagination_ended": true,
+    "pagination_end_reason": "no-next-token",
+    "pagination_pages": 1
+  },
+  "raw_snapshot": "2026-12-22-18-02-33kimi-raw-f341e626060a47dd-8180df07022fcdcd.json",
+  "attachments": [
+    {
+      "name": "2026-12-16-20-41-02siguiendo.txt",
+      "id": "1a2850f3-5352-8b39-8000-0000e61f4ef5",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-12-17-11-59-13linkedinactividad.txt",
+      "id": "1a283a9d-4c82-8ee1-8000-00005822af9a",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-12-11-11-45-54Ausrichtung-Netzwerk-SDS.pdf",
+      "id": "1a264b71-7242-83f7-8000-000096be3a52",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "Screenshot_20261210_164402_org.mozilla.firefox.jpg",
+      "id": "1a260a06-b3d2-8ef7-8000-0000e3e91d03",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "Screenshot_20261210_162203_org.mozilla.firefox.jpg",
+      "id": "1a2608d5-f4f2-8a39-8000-00006003ad6d",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "Screenshot_20261210_162128_org.mozilla.firefox.jpg",
+      "id": "1a2608d8-0942-8ce1-8000-0000dc1dc424",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "Screenshot_20261210_162110_org.mozilla.firefox.jpg",
+      "id": "1a2608d5-a452-8a3b-8000-000057f6e12c",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "Screenshot_20261210_141509_org.mozilla.firefox.jpg",
+      "id": "1a260185-b8b2-8d40-8000-0000fe2f1270",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "Screenshot_20261210_141502_org.mozilla.firefox.jpg",
+      "id": "1a260185-b2d2-8e85-8000-0000b52400ce",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "Screenshot_20261210_141500_org.mozilla.firefox.jpg",
+      "id": "1a260185-bf22-8921-8000-0000e622b997",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "Screenshot_20261210_141455_org.mozilla.firefox.jpg",
+      "id": "1a260186-a3d2-8c00-8000-0000201acef7",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "Screenshot_20261210_141453_org.mozilla.firefox.jpg",
+      "id": "1a260186-9402-8760-8000-000038acdaad",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "Screenshot_20261210_141445_org.mozilla.firefox.jpg",
+      "id": "1a260186-9fd2-8d61-8000-000087bf8026",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "Screenshot_20261210_141311_org.mozilla.firefox.jpg",
+      "id": "1a260165-9762-8f86-8000-0000ab7caded",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "Screenshot_20261210_141308_org.mozilla.firefox.jpg",
+      "id": "1a260165-a372-8b30-8000-0000b50f2937",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "Screenshot_20261210_141302_org.mozilla.firefox.jpg",
+      "id": "1a260165-9d72-82d3-8000-000039f546d4",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "Screenshot_20261210_141255.jpg",
+      "id": "1a260166-7092-83ab-8000-00007ee5cb91",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "Screenshot_20261210_140334_org.mozilla.firefox.jpg",
+      "id": "1a2600db-02f2-8cb1-8000-0000fefebe2e",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-12-08linkedinprofileesp.pdf",
+      "id": "1a255436-6fa2-8d87-8000-0000c23e0094",
+      "status": "unsupported_url"
+    }
+  ],
+  "warnings": [
+    "Alternative message branches detected; ordering/branch coverage uncertain",
+    "Additional block interpretation uncertain; preserved in raw snapshot: multiStage",
+    "Additional block interpretation uncertain; preserved in raw snapshot: stage",
+    "Additional block interpretation uncertain; preserved in raw snapshot: tool",
+    "Additional block interpretation uncertain; preserved in raw snapshot: file",
+    "Message without exportable text",
+    "Attachment unavailable: 2026-12-16-20-41-02siguiendo.txt",
+    "Attachment unavailable: 2026-12-17-11-59-13linkedinactividad.txt",
+    "Attachment unavailable: 2026-12-11-11-45-54Ausrichtung-Netzwerk-SDS.pdf",
+    "Attachment unavailable: Screenshot_20261210_164402_org.mozilla.firefox.jpg",
+    "Attachment unavailable: Screenshot_20261210_162203_org.mozilla.firefox.jpg",
+    "Attachment unavailable: Screenshot_20261210_162128_org.mozilla.firefox.jpg",
+    "Attachment unavailable: Screenshot_20261210_162110_org.mozilla.firefox.jpg",
+    "Attachment unavailable: Screenshot_20261210_141509_org.mozilla.firefox.jpg",
+    "Attachment unavailable: Screenshot_20261210_141502_org.mozilla.firefox.jpg",
+    "Attachment unavailable: Screenshot_20261210_141500_org.mozilla.firefox.jpg",
+    "Attachment unavailable: Screenshot_20261210_141455_org.mozilla.firefox.jpg",
+    "Attachment unavailable: Screenshot_20261210_141453_org.mozilla.firefox.jpg",
+    "Attachment unavailable: Screenshot_20261210_141445_org.mozilla.firefox.jpg",
+    "Attachment unavailable: Screenshot_20261210_141311_org.mozilla.firefox.jpg",
+    "Attachment unavailable: Screenshot_20261210_141308_org.mozilla.firefox.jpg",
+    "Attachment unavailable: Screenshot_20261210_141302_org.mozilla.firefox.jpg",
+    "Attachment unavailable: Screenshot_20261210_141255.jpg",
+    "Attachment unavailable: Screenshot_20261210_140334_org.mozilla.firefox.jpg",
+    "Attachment unavailable: 2026-12-08linkedinprofileesp.pdf",
+    "Some binary attachments not downloaded"
+  ],
+  "export_complete": false
+}

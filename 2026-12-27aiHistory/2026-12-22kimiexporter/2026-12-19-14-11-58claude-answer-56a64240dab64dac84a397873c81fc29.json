@@ -1,0 +1,31 @@
+{
+  "format": "aichat-answer-v1",
+  "id": "56a64240dab64dac84a397873c81fc29",
+  "provider": "claude",
+  "chat_id": "1ce2ccf8-06ce-3a90-ae3a-7438bfcdd6fc",
+  "message_id": "local-56a64240dab64dac84a397873c81fc29-assistant",
+  "evidence": "dom-terminal",
+  "answer_file": "2026-12-19-14-11-58respuesta-claude-56a64240dab6.md",
+  "capture_source": "dom",
+  "baseline_mode": "dom-count",
+  "continued": true,
+  "structure": {
+    "editor_matches": 1,
+    "send_matches": 0,
+    "user_matches": 3,
+    "answer_matches": 3,
+    "stop_matches": 0,
+    "download_anchors": 0,
+    "route_chat_id": 1,
+    "editable_candidates": 1,
+    "assistant_testid_candidates": 3,
+    "user_testid_candidates": 10
+  },
+  "sha256": "6557e262945f60cd788841c6bfad2143246038ae4190f82cc00505b31e76cdb5",
+  "attachments": [],
+  "attachment_coverage": "recognized references only; unknown formats may be missing",
+  "content_warning": true,
+  "step": "file",
+  "test_run_id": "e3583f91443540fda328240bcec6b2c4",
+  "created_at": "2026-12-19T13:11:58.631081+00:00"
+}

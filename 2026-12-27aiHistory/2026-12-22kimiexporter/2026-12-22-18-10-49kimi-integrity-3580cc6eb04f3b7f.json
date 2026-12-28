@@ -1,0 +1,34 @@
+{
+  "format": "aichat-integrity-v1",
+  "chat_id": "19fae491-fa72-81f1-8000-0975dee16ee4",
+  "title": "COVID persistente y ocupaciones",
+  "captured_at": "2026-12-22T17:10:49.361033+00:00",
+  "integrity": {
+    "api_messages": 5,
+    "normalized_messages": 4,
+    "excluded_messages": 1,
+    "pagination_ended": true,
+    "pagination_end_reason": "no-next-token",
+    "pagination_pages": 1
+  },
+  "raw_snapshot": "2026-12-22-18-03-07kimi-raw-3580cc6eb04f3b7f-1a23f9ec7f9fa846.json",
+  "attachments": [
+    {
+      "name": "Descripción de los 201 síntomas de la afectación multiorgánica producida en los pacientes afectados por  la COVID-19 persistente.pdf",
+      "id": "19fae48f-7102-8daf-8000-000035a5c3f9",
+      "status": "unsupported_url"
+    }
+  ],
+  "warnings": [
+    "Unexported non-text block: parentId,messageId,exception",
+    "Message without exportable text",
+    "Additional block interpretation uncertain; preserved in raw snapshot: multiStage",
+    "Additional block interpretation uncertain; preserved in raw snapshot: stage",
+    "Additional block interpretation uncertain; preserved in raw snapshot: tool",
+    "Unreadable text block",
+    "Additional block interpretation uncertain; preserved in raw snapshot: file",
+    "Attachment unavailable: Descripción de los 201 síntomas de la afectación multiorgánica producida en los pacientes afectados por  la COVID-19 persistente.pdf",
+    "Some binary attachments not downloaded"
+  ],
+  "export_complete": false
+}

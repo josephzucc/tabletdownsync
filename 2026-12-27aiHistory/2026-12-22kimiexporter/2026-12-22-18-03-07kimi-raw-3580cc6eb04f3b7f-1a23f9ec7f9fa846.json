@@ -1,0 +1,902 @@
+{
+  "format": "aichat-kimi-raw-v1",
+  "chat_id": "19fae491-fa72-81f1-8000-0975dee16ee4",
+  "records": [
+    {
+      "id": "19fae51f-5ee2-8dcb-8000-0a754125fd9a",
+      "parentId": "19fae51f-5ee2-8dca-8000-0a758c03d2d8",
+      "role": "assistant",
+      "status": "MESSAGE_STATUS_COMPLETED",
+      "blocks": [
+        {
+          "id": "1",
+          "parentId": "",
+          "messageId": "19fae51f-5ee2-8dcb-8000-0a754125fd9a",
+          "exception": {
+            "error": {
+              "reason": "REASON_COMPLETION_OVERLOADED",
+              "localizedMessage": {
+                "locale": "en-US",
+                "message": "System is currently busy. Please try again later."
+              },
+              "severity": "SEVERITY_BLOCK_RETRACT"
+            }
+          },
+          "createTime": "2026-07-29T14:40:40.860888603Z"
+        }
+      ],
+      "scenario": "SCENARIO_K2D5",
+      "createTime": "2026-07-29T14:40:34.798744Z",
+      "isGoal": false
+    },
+    {
+      "id": "19fae51f-5ee2-8dca-8000-0a758c03d2d8",
+      "parentId": "19fae491-fa72-81f2-8000-0a75bb309d1b",
+      "childrenMessageIds": [
+        "19fae51f-5ee2-8dcb-8000-0a754125fd9a"
+      ],
+      "role": "user",
+      "status": "MESSAGE_STATUS_COMPLETED",
+      "blocks": [
+        {
+          "text": {
+            "content": "he visto que dices que vas a hacer una busqueda mas especifica para completar el analisis. Que ha sucedido? la estas haciendo? te has detenido?"
+          }
+        }
+      ],
+      "scenario": "SCENARIO_K2D5",
+      "createTime": "2026-07-29T14:40:34.798740Z",
+      "isGoal": false
+    },
+    {
+      "id": "19fae491-fa72-81f2-8000-0a75bb309d1b",
+      "parentId": "19fae491-fa72-81f2-8000-0a7538a176f5",
+      "childrenMessageIds": [
+        "19fae51f-5ee2-8dca-8000-0a758c03d2d8"
+      ],
+      "role": "assistant",
+      "status": "MESSAGE_STATUS_COMPLETED",
+      "blocks": [
+        {
+          "id": "1",
+          "parentId": "",
+          "messageId": "19fae491-fa72-81f2-8000-0a75bb309d1b",
+          "multiStage": {
+            "stages": [
+              {
+                "name": "STAGE_NAME_THINKING",
+                "createTime": "2026-07-29T14:30:59.412164379Z",
+                "status": "STAGE_STATUS_END"
+              }
+            ]
+          },
+          "createTime": "2026-07-29T14:30:59.412166968Z"
+        },
+        {
+          "id": "2",
+          "parentId": "1",
+          "messageId": "19fae491-fa72-81f2-8000-0a75bb309d1b",
+          "stage": {
+            "name": "STAGE_NAME_THINKING",
+            "createTime": "2026-07-29T14:30:59.412164379Z",
+            "status": "STAGE_STATUS_END"
+          },
+          "createTime": "2026-07-29T14:30:59.412170181Z"
+        },
+        {
+          "id": "3",
+          "parentId": "2",
+          "messageId": "19fae491-fa72-81f2-8000-0a75bb309d1b",
+          "createTime": "2026-07-29T14:30:59.412188824Z"
+        },
+        {
+          "id": "4",
+          "parentId": "",
+          "messageId": "19fae491-fa72-81f2-8000-0a75bb309d1b",
+          "text": {
+            "content": "Voy a buscar literatura médica contrastada sobre condiciones que presenten perfiles sintomáticos similares a los grupos de COVID persistente del estudio, para poder establecer paralelos con actividades laborales y no laborales"
+          },
+          "createTime": "2026-07-29T14:31:27.956003483Z"
+        },
+        {
+          "id": "5",
+          "parentId": "",
+          "messageId": "19fae491-fa72-81f2-8000-0a75bb309d1b",
+          "tool": {
+            "toolCallId": "web_search:1",
+            "name": "web_search",
+            "args": "{\"queries\":[\"chronic fatigue syndrome myalgic encephalomyelitis occupational exposure symptoms comparison Long COVID\",\"burnout syndrome musculoskeletal neurological symptoms occupational medicine literature\",\"multiple chemical sensitivity syndrome symptoms overlap Long COVID occupational health\",\"fibromyalgia symptoms asthenia myalgia cognitive dysfunction occupational activities comparison\",\"post viral fatigue syndrome athletes overtraining syndrome symptom similarity medical literature\"]}",
+            "contents": [
+              {
+                "searchResult": {
+                  "id": "1",
+                  "base": {
+                    "title": "ME/CFS and Long COVID share similar symptoms and ... - PMC",
+                    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10278546/",
+                    "siteName": "nih.gov",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/pmc.ncbi.nlm.nih.gov",
+                    "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C8JohmspeoWJtc0v3VpFG5ua63TKyDGwIslKiYIelqu2",
+                    "snippet": "by AL Komaroff · 2023 · Cited by 381 — In this review, we first compare the symptoms of ME/CFS and Long COVID, noting the considerable similarities and the few differences.",
+                    "siteQuality": {
+                      "isTrustedSite": true,
+                      "description": "TrustedSite"
+                    }
+                  },
+                  "refIndex": "web_search:1#0"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "2",
+                  "base": {
+                    "title": "Overtraining Syndrome: A Practical Guide - PMC",
+                    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3435910/",
+                    "siteName": "nih.gov",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/pmc.ncbi.nlm.nih.gov",
+                    "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7CjAB8cAhjgDxhw5vABFORWqdXh524BqhFYZveMRjD9UH",
+                    "snippet": "by JB Kreher · 2012 · Cited by 863 — Fatigue and underperformance are common in athletes. OTS appears to be a maladapted response to excessive exercise without adequate rest, with mood changes. ...",
+                    "siteQuality": {
+                      "isTrustedSite": true,
+                      "description": "TrustedSite"
+                    }
+                  },
+                  "refIndex": "web_search:1#1"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "3",
+                  "base": {
+                    "title": "Overtraining syndrome",
+                    "url": "https://me-pedia.org/wiki/Overtraining_syndrome",
+                    "siteName": "MEpedia",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/me-pedia.org",
+                    "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C9cGVMjrj1Rd9YWRQ2pXN90LWIVwfrf5Y6o49V92nfsF",
+                    "snippet": "Athletes experience minor fatigue and acute reductions in performance as a consequence of the normal training process. When the balance between training stress ...",
+                    "publishTime": "2026-07-27T16:00:00Z"
+                  },
+                  "refIndex": "web_search:1#2"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "4",
+                  "base": {
+                    "title": "RECOVER study finds COVID-19 increases risk of developing ME/CFS",
+                    "url": "https://recovercovid.org/news/recover-study-finds-covid-19-increases-risk-developing-mecfs",
+                    "siteName": "RECOVER COVID Initiative",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/recovercovid.org",
+                    "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C8Gmeoy5cwJNid6BfU64sSjvtgR5f12kE5PTBSiwijAO",
+                    "snippet": "Researchers found that new cases of myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS) were 15 times higher than before the COVID-19 pandemic."
+                  },
+                  "refIndex": "web_search:1#3"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "5",
+                  "base": {
+                    "title": "Chronic Fatigue Syndrome And Long COVID: OT Strategies",
+                    "url": "https://www.occupationaltherapy.com/articles/chronic-fatigue-syndrome-and-long-5718",
+                    "siteName": "OccupationalTherapy.com",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/www.occupationaltherapy.com",
+                    "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C8Vs7qRNzzRUpesA5dBaEvOk6REsPf40SIef8lHDsB92",
+                    "snippet": "The similarities between long COVID and ME/CFS are striking, particularly in the presence of post-exertional malaise, extreme fatigue, ..."
+                  },
+                  "refIndex": "web_search:1#4"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "6",
+                  "base": {
+                    "title": "Long COVID and Myalgic Encephalomyelitis/Chronic Fatigue Syndrome (ME/CFS)—A Systemic Review and Comparison of Clinical Presentation and Symptomatology",
+                    "url": "https://www.mdpi.com/1648-9144/57/5/418",
+                    "siteName": "MDPI",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/mdpi.com",
+                    "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C8rHBHS90MS8okxw0e9SVeKNqeitMzmxjg0kodTZDsB7",
+                    "snippet": "by TL Wong · 2021 · Cited by 582 — There were a few reported long COVID symptoms that were unique from ME/CFS symptoms, including olfactory dysfunction, gustatory dysfunction, ..."
+                  },
+                  "refIndex": "web_search:1#5"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "7",
+                  "base": {
+                    "title": "Novel Insights into Overtraining Syndrome Suggest Chronic Fatigue Syndrome (ME/CFS) Connection",
+                    "url": "https://www.healthrising.org/blog/2019/09/28/overtraining-syndrome-chronic-fatigue-two-similar-diseases/",
+                    "siteName": "Health Rising",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/www.healthrising.org",
+                    "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C7JI7D4LNQBftZD5H3JqdLgs8KvwVobz3cfl60Ggq2Ow",
+                    "snippet": "Overtraining syndrome (OTS) and ME/CFS appear almost identical. Symptoms like fatigue, pain, post-exertional malaise, sleep problems and cognitive issues ..."
+                  },
+                  "refIndex": "web_search:1#6"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "8",
+                  "base": {
+                    "title": "Biochemical and Immunological Markers of Over-Training",
+                    "url": "https://www.jssm.org/jssm-01-31.xml-Fulltext",
+                    "siteName": "jssm.org",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/www.jssm.org",
+                    "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7CiGEnWd6RDfGlFyVxDYeVEMi4SJXKr6K6Qifg5MhLLQU",
+                    "snippet": "by M Gleeson · 2002 · Cited by 395 — In some individuals the underlying cause could be a persistent viral infection, similar to glandular fever, or a type of post-viral fatigue syndrome not unlike ..."
+                  },
+                  "refIndex": "web_search:1#7"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "9",
+                  "base": {
+                    "title": "Long COVID and Myalgic Encephalomyelitis/Chronic ...",
+                    "url": "https://www.health.state.mn.us/diseases/longcovid/docs/lcmecfstoolpcp.pdf",
+                    "siteName": "MN Dept. of Health",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/www.health.state.mn.us",
+                    "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C74mv4IvGgxuICsTx5yvqphbzQILalTK8FzWNWsCwxEv",
+                    "snippet": "Post-exertional malaise among people with long COVID compared to myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS)."
+                  },
+                  "refIndex": "web_search:1#8"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "Chronic Fatigue Syndrome & Long COVID: Similarities and Differences » Global Autoimmune Institute",
+                    "url": "https://www.autoimmuneinstitute.org/covid_timeline/chronic-fatigue-syndrome-long-covid-similarities-and-differences/",
+                    "siteName": "Global Autoimmune Institute",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/www.autoimmuneinstitute.org",
+                    "snippet": "ME/ CFS and long COVID patients suffered from “high levels of fatigue, poor sleep quality, anxiety, and depressive symptoms.”"
+                  }
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "Fatigue and Overtraining Syndrome",
+                    "url": "https://shiresportsmedicine.com.au/resources/fatigue-and-overtraining-syndrome/",
+                    "siteName": "shiresportsmedicine.com.au",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/shiresportsmedicine.com.au",
+                    "snippet": "Overtraining syndrome is characterised by a long-term performance decrement (usually greater than 2 months) not improved with the usual rest and recovery cycle."
+                  }
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "The Impact of COVID-19 Health Measures on Adults With Multiple Chemical Sensitivity: Cross-Sectional Study",
+                    "url": "https://formative.jmir.org/2024/1/e48434",
+                    "siteName": "JMIR Formative Research",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/jmir.org",
+                    "snippet": "by R Bray · 2024 · Cited by 9 — Multiple chemical sensitivity (MCS), also known as toxicant-induced loss of tolerance, has been described as a chronic condition that develops ..."
+                  }
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "Assessing Cognitive and Psychomotor Performance in Patients with Fibromyalgia Syndrome",
+                    "url": "https://link.springer.com/article/10.1007/s40122-014-0028-0",
+                    "siteName": "Springer",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/link.springer.com",
+                    "snippet": "by S Shmygalev · 2014 · Cited by 31 — In addition to pain and fatigue, FMS patients often present with substantial yet subjective physical and cognitive impairments [4–7]. Several ...",
+                    "siteQuality": {
+                      "isTrustedSite": true,
+                      "description": "TrustedSite"
+                    }
+                  }
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "Cognitive and Physical Fatigue Tasks Enhance Pain ... - PMC",
+                    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4310779/",
+                    "siteName": "nih.gov",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/pmc.ncbi.nlm.nih.gov",
+                    "snippet": "by DL Dailey · 2015 · Cited by 125 — People with fibromyalgia had significantly higher increases in pain, cognitive fatigue and physical fatigue when compared to healthy controls",
+                    "siteQuality": {
+                      "isTrustedSite": true,
+                      "description": "TrustedSite"
+                    }
+                  }
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "Post-Viral Fatigue and Over-Training: How to Avoid, How to Cope, How to Recover by Daniel Rees",
+                    "url": "https://www.theathleteplace.com/blog/96521-post-viral-fatigue-and-over-training",
+                    "siteName": "theathleteplace.com",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/www.theathleteplace.com",
+                    "snippet": "Dubbed “long Covid”, the drawn-out symptoms include severe fatigue, breathlessness, and anxiety. relapses of excessive tiredness."
+                  }
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "Cognitive Function & Fibromyalgia",
+                    "url": "https://www.fmaware.org/cognitive-function-fibromyalgia/",
+                    "siteName": "The National Fibromyalgia Association",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/www.fmaware.org",
+                    "snippet": "Many FM patients complain of cognitive (or mental) symptoms such as memory failures (both long-term and short-term), difficulties with attention ..."
+                  }
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "Long COVID-19 and myalgic encephalomyelitis/chronic fatigue syndrome: Similarities and differences of two peas in a pod | Reumatología Clínica",
+                    "url": "https://www.reumatologiaclinica.org/en-long-covid-19-myalgic-encephalomyelitis-chronic-fatigue-articulo-S2173574322001642",
+                    "siteName": "Reumatología Clínica",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/www.reumatologiaclinica.org",
+                    "snippet": "Common symptoms include fatigue, pain, dispnoea, sleep disturbances, physical sequelae, psychological distress, and cognitive impairment"
+                  }
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "What is Long Covid?",
+                    "url": "https://solvecfs.org/me-cfs-long-covid/what-is-long-covid/",
+                    "siteName": "Solve ME/CFS Initiative",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/solvecfs.org",
+                    "snippet": "Long Covid includes a broad range of symptoms that can be disabling, prevent recovery to pre-infection health, and thwart return to the workforce."
+                  }
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "The Overtraining Syndrome: Finding a tool to help diagnose it in athletes",
+                    "url": "https://www.physoc.org/blog/the-overtraining-syndrome-finding-a-tool-to-help-diagnose-it-in-athletes/",
+                    "siteName": "The Physiological Society",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/www.physoc.org",
+                    "snippet": "Overtraining syndrome, characterised by performance declines, prolonged fatigue, and an inability to train or compete, is most common for endurance athletes."
+                  }
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "Fibromyalgia Brain Fog: Cognitive Dysfunction, Memory, and Concentration",
+                    "url": "https://www.rthm.com/resources/blogs/fibromyalgia-cognitive-dysfunction",
+                    "siteName": "RTHM",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/www.rthm.com",
+                    "snippet": "EMA studies have shown that fibromyalgia symptoms rarely remain static; patients often experience severe morning stiffness and cognitive ..."
+                  }
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "Effects of the COVID-19 pandemic on individuals with Chemical Intolerance",
+                    "url": "https://www.medrxiv.org/content/10.1101/2024.05.23.24307835v1.full-text",
+                    "siteName": "medRxiv",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/medrxiv.org",
+                    "snippet": "Similar to the symptoms of COVID-19, the symptoms of CI include fatigue, headache, weakness, rash, mood changes, musculoskeletal pain, ...",
+                    "siteQuality": {
+                      "isTrustedSite": true,
+                      "description": "TrustedSite"
+                    }
+                  }
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "Multiple Chemical Sensitivity: Causes, Symptoms & ...",
+                    "url": "https://my.clevelandclinic.org/health/diseases/multiple-chemical-sensitivity",
+                    "siteName": "Cleveland Clinic",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/my.clevelandclinic.org",
+                    "snippet": "Symptoms could include difficulty breathing, trouble focusing, shaking, sweating, heart palpitations and more. But some experts suggest that ...",
+                    "siteQuality": {
+                      "isTrustedSite": true,
+                      "description": "TrustedSite"
+                    }
+                  }
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "Cognitive Function Specific To Chronic Pain Disorders",
+                    "url": "https://chicagoneuropain.com/blog-the-doctors-notes/cognitive-function-specific-to-chronic-pain-disorders/",
+                    "siteName": "Chicago Institute Neuropathic Pain",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/chicagoneuropain.com",
+                    "snippet": "clinicians often observe that fibromyalgia (FM) patients present more problems with executive functioning than those with neuropathic pain (PNP ..."
+                  }
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "Burnout Syndrome and Work-Related Stress in Physical and Occupational Therapists Working in Different Types of Hospitals: Which Group Is the Most Vulnerable?",
+                    "url": "https://www.mdpi.com/1660-4601/17/14/5001",
+                    "siteName": "MDPI",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/mdpi.com",
+                    "snippet": "by JH Kim · 2020 · Cited by 156 — This study examined burnout and job stress in physical and occupational therapists in various Korean hospital settings. Physical and occupational therapists ..."
+                  }
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "People with Long COVID and Myalgic Encephalomyelitis/Chronic Fatigue Syndrome Exhibit Similarly Impaired Vascular Function",
+                    "url": "https://www.sciencedirect.com/science/article/pii/S0002934323006095",
+                    "siteName": "ScienceDirect",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/sciencedirect.com",
+                    "snippet": "by M Mclaughlin · 2025 · Cited by 37 — The study demonstrates that both long COVID and ME/CFS patients exhibit similarly impaired endothelial function, indicating potential vascular involvement.",
+                    "siteQuality": {
+                      "isTrustedSite": true,
+                      "description": "TrustedSite"
+                    }
+                  }
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "Occupational Burnout",
+                    "url": "https://encyclopedia.pub/entry/34602",
+                    "siteName": "Encyclopedia MDPI",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/encyclopedia.pub",
+                    "snippet": "The core symptoms of the disorder were deemed to be \"exhaustion, cognitive problems, sleep disturbance\". The authors also believed that the ..."
+                  }
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "Occupational Burnout Outbreak",
+                    "url": "https://www.munichre.com/content/dam/munichre/marc/pdf/occupational-burnout-outbreak-septemner-2020.pdf/_jcr_content/renditions/original./occupational-burnout-outbreak-septemner-2020.pdf",
+                    "siteName": "Munich Re",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/www.munichre.com",
+                    "snippet": "Common symptoms include chronic indecision, lack of motivation, frequent mistakes, irritability and a sense of physical, psychological and mental overload."
+                  }
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "Analysis of the prevalence of musculoskeletal disorders and occupational stress in professors of a higher education institution in the state of Pernambuco",
+                    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7879476/",
+                    "siteName": "nih.gov",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/pmc.ncbi.nlm.nih.gov",
+                    "snippet": "by TEN Almeida · 2021 · Cited by 25 — The burn-out syndrome results from chronic workplace stress; it is characterized by the triad emotional exhaustion (EE), depersonalization (DP), and reduced ...",
+                    "siteQuality": {
+                      "isTrustedSite": true,
+                      "description": "TrustedSite"
+                    }
+                  }
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "Burn-out an \"occupational phenomenon\": International Classification of Diseases",
+                    "url": "https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases",
+                    "siteName": "WHO",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/who.int",
+                    "snippet": "It is characterized by three dimensions: feelings of energy depletion or exhaustion; increased mental distance from one's job, or feelings of ...",
+                    "siteQuality": {
+                      "isTrustedSite": true,
+                      "description": "TrustedSite"
+                    }
+                  }
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "Burnout syndrome and accidents in primary healthcare ...",
+                    "url": "https://www.springermedizin.de/burnout-syndrome-and-accidents-in-primary-healthcare-nursing-wor/50864690",
+                    "siteName": "SpringerMedizin.de",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/www.springermedizin.de",
+                    "snippet": "Burnout syndrome is characterized by intense physical and psychological exhaustion related to work. Many professionals are exposed to this condition, ..."
+                  }
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "Burnout phenomenon: neurophysiological factors, clinical features, and aspects of management",
+                    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9478693/",
+                    "siteName": "nih.gov",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/pmc.ncbi.nlm.nih.gov",
+                    "snippet": "by RAG Khammissa · 2022 · Cited by 236 — Burnout syndrome is a distinct “occupational phenomenon” rather than a medical condition, comprising emotional exhaustion, physical fatigue, and cognitive ...",
+                    "siteQuality": {
+                      "isTrustedSite": true,
+                      "description": "TrustedSite"
+                    }
+                  }
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "The impact of multiple chemical sensitivity on people's social and occupational functioning; a systematic review of qualitative research studies",
+                    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0022399919309766",
+                    "siteName": "ScienceDirect",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/sciencedirect.com",
+                    "snippet": "by L Driesen · 2020 · Cited by 36 — MCS is associated with financial, social and occupational losses. reactions include migraines, cognitive impairment, breathing difficulties, nausea, heart ...",
+                    "siteQuality": {
+                      "isTrustedSite": true,
+                      "description": "TrustedSite"
+                    }
+                  }
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "Multiple Chemical Sensitivities - Overview",
+                    "url": "http://www.osha.gov/multiple-chemical-sensitivities",
+                    "siteName": "Occupational Safety and Health Administration",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/osha.gov",
+                    "snippet": "MCS is an adverse physical reaction to low levels of many common chemicals. MCS include allergy, dysfunction of the immune system, neurobiological ...",
+                    "siteQuality": {
+                      "isTrustedSite": true,
+                      "description": "TrustedSite"
+                    }
+                  }
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "Beyond physical exhaustion: Understanding overtraining syndrome through the lens of molecular mechanisms and clinical manifestation",
+                    "url": "https://www.sciencedirect.com/science/article/pii/S2666337625000174",
+                    "siteName": "ScienceDirect",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/sciencedirect.com",
+                    "snippet": "by O Fiala · 2025 · Cited by 60 — Overtraining Syndrome (OTS) is a condition resulting from excessive physical activity without adequate recovery, predominantly affecting elite athletes and ...",
+                    "siteQuality": {
+                      "isTrustedSite": true,
+                      "description": "TrustedSite"
+                    }
+                  }
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "Overtraining Syndrome: Symptoms, Causes & Treatment ...",
+                    "url": "https://my.clevelandclinic.org/health/diseases/overtraining-syndrome",
+                    "siteName": "Cleveland Clinic",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/my.clevelandclinic.org",
+                    "snippet": "Stage 1 overtraining symptoms include: Muscle pain and stiffness. Sports injuries are the most common complication of overtraining syndrome. ...",
+                    "siteQuality": {
+                      "isTrustedSite": true,
+                      "description": "TrustedSite"
+                    }
+                  }
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "Multiple Chemical Sensitivity and the Workplace - PMC - NIH",
+                    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3697784/",
+                    "siteName": "nih.gov",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/pmc.ncbi.nlm.nih.gov",
+                    "snippet": "by A Martini · 2013 · Cited by 37 — Symptoms can affect multiple organs or systems: nervous, cardiovascular, gastrointestinal, respiratory, genitourinary and skeletal-muscular systems, skin, and ...",
+                    "siteQuality": {
+                      "isTrustedSite": true,
+                      "description": "TrustedSite"
+                    }
+                  }
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "Multiple chemical sensitivity syndrome | Consumer Health",
+                    "url": "https://www.ebsco.com/research-starters/consumer-health/multiple-chemical-sensitivity-syndrome",
+                    "siteName": "EBSCO",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/ebsco.com",
+                    "snippet": "Individuals with MCS often experience a range of symptoms, including headaches, chronic fatigue, respiratory issues, and musculoskeletal pain. The severity and ...",
+                    "siteQuality": {
+                      "isTrustedSite": true,
+                      "description": "TrustedSite"
+                    }
+                  }
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "Multiple chemical sensitivity",
+                    "url": "https://me-pedia.org/wiki/Multiple_chemical_sensitivity",
+                    "siteName": "MEpedia",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/me-pedia.org",
+                    "snippet": "Symptoms of MCS can include headache, migraine, neurocognitive deficits, dizziness, fatigue, cardiac arrhythmia, tachycardia, hypotension, hypertension",
+                    "publishTime": "2026-07-24T16:00:00Z"
+                  }
+                }
+              }
+            ],
+            "status": "STATUS_DONE"
+          },
+          "createTime": "2026-07-29T14:31:32.577423232Z"
+        },
+        {
+          "id": "6",
+          "parentId": "",
+          "messageId": "19fae491-fa72-81f2-8000-0a75bb309d1b",
+          "multiStage": {
+            "stages": [
+              {
+                "name": "STAGE_NAME_THINKING",
+                "createTime": "2026-07-29T14:32:00.207221742Z",
+                "status": "STAGE_STATUS_END"
+              }
+            ]
+          },
+          "createTime": "2026-07-29T14:32:00.207222923Z"
+        },
+        {
+          "id": "7",
+          "parentId": "6",
+          "messageId": "19fae491-fa72-81f2-8000-0a75bb309d1b",
+          "stage": {
+            "name": "STAGE_NAME_THINKING",
+            "createTime": "2026-07-29T14:32:00.207221742Z",
+            "status": "STAGE_STATUS_END"
+          },
+          "createTime": "2026-07-29T14:32:00.207224404Z"
+        },
+        {
+          "id": "8",
+          "parentId": "7",
+          "messageId": "19fae491-fa72-81f2-8000-0a75bb309d1b",
+          "createTime": "2026-07-29T14:32:00.207243160Z"
+        },
+        {
+          "id": "9",
+          "parentId": "",
+          "messageId": "19fae491-fa72-81f2-8000-0a75bb309d1b",
+          "text": {
+            "content": " "
+          },
+          "createTime": "2026-07-29T14:32:09.038863429Z"
+        }
+      ],
+      "refs": {
+        "searchChunks": [
+          {
+            "id": "9",
+            "base": {
+              "title": "Long COVID and Myalgic Encephalomyelitis/Chronic ...",
+              "url": "https://www.health.state.mn.us/diseases/longcovid/docs/lcmecfstoolpcp.pdf",
+              "siteName": "MN Dept. of Health",
+              "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/www.health.state.mn.us",
+              "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C74mv4IvGgxuICsTx5yvqphbzQILalTK8FzWNWsCwxEv",
+              "snippet": "Post-exertional malaise among people with long COVID compared to myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS)."
+            },
+            "refIndex": "web_search:1#8"
+          },
+          {
+            "id": "1",
+            "base": {
+              "title": "ME/CFS and Long COVID share similar symptoms and ... - PMC",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10278546/",
+              "siteName": "nih.gov",
+              "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/pmc.ncbi.nlm.nih.gov",
+              "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C8JohmspeoWJtc0v3VpFG5ua63TKyDGwIslKiYIelqu2",
+              "snippet": "by AL Komaroff · 2023 · Cited by 381 — In this review, we first compare the symptoms of ME/CFS and Long COVID, noting the considerable similarities and the few differences.",
+              "siteQuality": {
+                "isTrustedSite": true,
+                "description": "TrustedSite"
+              }
+            },
+            "refIndex": "web_search:1#0"
+          },
+          {
+            "id": "8",
+            "base": {
+              "title": "Biochemical and Immunological Markers of Over-Training",
+              "url": "https://www.jssm.org/jssm-01-31.xml-Fulltext",
+              "siteName": "jssm.org",
+              "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/www.jssm.org",
+              "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7CiGEnWd6RDfGlFyVxDYeVEMi4SJXKr6K6Qifg5MhLLQU",
+              "snippet": "by M Gleeson · 2002 · Cited by 395 — In some individuals the underlying cause could be a persistent viral infection, similar to glandular fever, or a type of post-viral fatigue syndrome not unlike ..."
+            },
+            "refIndex": "web_search:1#7"
+          },
+          {
+            "id": "3",
+            "base": {
+              "title": "Overtraining syndrome",
+              "url": "https://me-pedia.org/wiki/Overtraining_syndrome",
+              "siteName": "MEpedia",
+              "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/me-pedia.org",
+              "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C9cGVMjrj1Rd9YWRQ2pXN90LWIVwfrf5Y6o49V92nfsF",
+              "snippet": "Athletes experience minor fatigue and acute reductions in performance as a consequence of the normal training process. When the balance between training stress ...",
+              "publishTime": "2026-07-27T16:00:00Z"
+            },
+            "refIndex": "web_search:1#2"
+          },
+          {
+            "id": "7",
+            "base": {
+              "title": "Novel Insights into Overtraining Syndrome Suggest Chronic Fatigue Syndrome (ME/CFS) Connection",
+              "url": "https://www.healthrising.org/blog/2019/09/28/overtraining-syndrome-chronic-fatigue-two-similar-diseases/",
+              "siteName": "Health Rising",
+              "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/www.healthrising.org",
+              "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C7JI7D4LNQBftZD5H3JqdLgs8KvwVobz3cfl60Ggq2Ow",
+              "snippet": "Overtraining syndrome (OTS) and ME/CFS appear almost identical. Symptoms like fatigue, pain, post-exertional malaise, sleep problems and cognitive issues ..."
+            },
+            "refIndex": "web_search:1#6"
+          },
+          {
+            "id": "6",
+            "base": {
+              "title": "Long COVID and Myalgic Encephalomyelitis/Chronic Fatigue Syndrome (ME/CFS)—A Systemic Review and Comparison of Clinical Presentation and Symptomatology",
+              "url": "https://www.mdpi.com/1648-9144/57/5/418",
+              "siteName": "MDPI",
+              "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/mdpi.com",
+              "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C8rHBHS90MS8okxw0e9SVeKNqeitMzmxjg0kodTZDsB7",
+              "snippet": "by TL Wong · 2021 · Cited by 582 — There were a few reported long COVID symptoms that were unique from ME/CFS symptoms, including olfactory dysfunction, gustatory dysfunction, ..."
+            },
+            "refIndex": "web_search:1#5"
+          },
+          {
+            "id": "4",
+            "base": {
+              "title": "RECOVER study finds COVID-19 increases risk of developing ME/CFS",
+              "url": "https://recovercovid.org/news/recover-study-finds-covid-19-increases-risk-developing-mecfs",
+              "siteName": "RECOVER COVID Initiative",
+              "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/recovercovid.org",
+              "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C8Gmeoy5cwJNid6BfU64sSjvtgR5f12kE5PTBSiwijAO",
+              "snippet": "Researchers found that new cases of myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS) were 15 times higher than before the COVID-19 pandemic."
+            },
+            "refIndex": "web_search:1#3"
+          },
+          {
+            "id": "5",
+            "base": {
+              "title": "Chronic Fatigue Syndrome And Long COVID: OT Strategies",
+              "url": "https://www.occupationaltherapy.com/articles/chronic-fatigue-syndrome-and-long-5718",
+              "siteName": "OccupationalTherapy.com",
+              "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/www.occupationaltherapy.com",
+              "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C8Vs7qRNzzRUpesA5dBaEvOk6REsPf40SIef8lHDsB92",
+              "snippet": "The similarities between long COVID and ME/CFS are striking, particularly in the presence of post-exertional malaise, extreme fatigue, ..."
+            },
+            "refIndex": "web_search:1#4"
+          },
+          {
+            "id": "2",
+            "base": {
+              "title": "Overtraining Syndrome: A Practical Guide - PMC",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3435910/",
+              "siteName": "nih.gov",
+              "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/pmc.ncbi.nlm.nih.gov",
+              "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7CjAB8cAhjgDxhw5vABFORWqdXh524BqhFYZveMRjD9UH",
+              "snippet": "by JB Kreher · 2012 · Cited by 863 — Fatigue and underperformance are common in athletes. OTS appears to be a maladapted response to excessive exercise without adequate rest, with mood changes. ...",
+              "siteQuality": {
+                "isTrustedSite": true,
+                "description": "TrustedSite"
+              }
+            },
+            "refIndex": "web_search:1#1"
+          }
+        ]
+      },
+      "scenario": "SCENARIO_K2D5",
+      "createTime": "2026-07-29T14:30:55.655639Z",
+      "isGoal": false
+    },
+    {
+      "id": "19fae491-fa72-81f2-8000-0a7538a176f5",
+      "parentId": "19fae491-fa72-81f1-8000-0975dee16ee4",
+      "childrenMessageIds": [
+        "19fae491-fa72-81f2-8000-0a75bb309d1b"
+      ],
+      "role": "user",
+      "status": "MESSAGE_STATUS_COMPLETED",
+      "blocks": [
+        {
+          "text": {
+            "content": "con relacion a los sintomas encontrados mayormente en el estudio medio que adjunte sobre pacientes de covid persistente, y tomando en cuenta los sintomas que componen el porcentaje mayoritario de los pacientes, segun la figura 1, tomando en cuenta esta figura y asociandolos con cada uno de los sintomas que se especifican en el mismo documento, segun tipo de sintomas mas frecuentes, y relacionandolos con activides laborales o no laborales, que actividades laborales o no laborales consideras que pueden tener los mismos sintomas que se indican respecto a los sintomas mas comunes en pacientes de covid persistente, que se haya analizado en estudios medicos y tenga amplia base real y contrastada? por ejemplo se podria decir que los sintomas fisiologicos/fisicos ( falta de aire, falta de fuerza ) podrian tener relacion con la alta exiguencia de deportistas de elite, y la medicina deportiva. Que otras relaciones, o puentes puedes encontrar en la literatura medica internacional, que se haya contrastado con respecto a los grupos de sintomas de la figura 1 mas usuales: 1. Sintomas generales 92%, 2. sintomas neurologicos 86%, etc, etc. Coge estas agrupaciones de sintomas y desgrana todos los sintomas que incluye y compara como te he indicado anteriormente."
+          }
+        },
+        {
+          "file": {
+            "id": "19fae48f-7102-8daf-8000-000035a5c3f9",
+            "meta": {
+              "name": "Descripción de los 201 síntomas de la afectación multiorgánica producida en los pacientes afectados por  la COVID-19 persistente.pdf",
+              "contentType": "application/pdf",
+              "sizeBytes": "260967",
+              "checksum": "9f5ad13c7ca75b8df41af9abb3b01eed1f7acb9479d06288061d5020157835e6",
+              "ext": "pdf",
+              "createTime": "2026-07-29T14:30:45.240678793Z",
+              "type": "FILE_TYPE_DOCUMENT"
+            },
+            "blob": {
+              "signUrl": "https://www.kimi.ai/apiv2-files/sign-obj/kimi-fs%2Ffiles%2Fblob%2F9f5ad13c7ca75b8df41af9abb3b01eed1f7acb9479d06288061d5020157835e6",
+              "previewUrl": "https://www.kimi.ai/apiv2-files/sign-obj/kimi-fs%2Ffiles%2Fblob%2F9f5ad13c7ca75b8df41af9abb3b01eed1f7acb9479d06288061d5020157835e6"
+            },
+            "tokenCount": "13032",
+            "status": "PROCESS_STATUS_SUCCESS"
+          }
+        }
+      ],
+      "scenario": "SCENARIO_K2D5",
+      "labels": [
+        "MESSAGE_LABEL_HAS_FILE"
+      ],
+      "createTime": "2026-07-29T14:30:55.655634Z",
+      "isGoal": false
+    },
+    {
+      "id": "19fae491-fa72-81f1-8000-0975dee16ee4",
+      "parentId": "00000000-0000-0000-0000-000000000000",
+      "childrenMessageIds": [
+        "19fae491-fa72-81f2-8000-0a7538a176f5"
+      ],
+      "role": "system",
+      "status": "MESSAGE_STATUS_UNSPECIFIED",
+      "createTime": "2026-07-29T14:30:55.768908Z",
+      "isGoal": false
+    }
+  ],
+  "normalized_candidate": [
+    {
+      "id": "19fae491-fa72-81f2-8000-0a75bb309d1b",
+      "role": "assistant",
+      "created_at": "2026-07-29T14:30:55.655Z",
+      "content": "Voy a buscar literatura médica contrastada sobre condiciones que presenten perfiles sintomáticos similares a los grupos de COVID persistente del estudio, para poder establecer paralelos con actividades laborales y no laborales\n\n[Sources]\nLong COVID and Myalgic Encephalomyelitis/Chronic ... https://www.health.state.mn.us/diseases/longcovid/docs/lcmecfstoolpcp.pdf\nME/CFS and Long COVID share similar symptoms and ... - PMC https://pmc.ncbi.nlm.nih.gov/articles/PMC10278546/\nBiochemical and Immunological Markers of Over-Training https://www.jssm.org/jssm-01-31.xml-Fulltext\nOvertraining syndrome https://me-pedia.org/wiki/Overtraining_syndrome\nNovel Insights into Overtraining Syndrome Suggest Chronic Fatigue Syndrome (ME/CFS) Connection https://www.healthrising.org/blog/2019/09/28/overtraining-syndrome-chronic-fatigue-two-similar-diseases/\nLong COVID and Myalgic Encephalomyelitis/Chronic Fatigue Syndrome (ME/CFS)—A Systemic Review and Comparison of Clinical Presentation and Symptomatology https://www.mdpi.com/1648-9144/57/5/418\nRECOVER study finds COVID-19 increases risk of developing ME/CFS https://recovercovid.org/news/recover-study-finds-covid-19-increases-risk-developing-mecfs\nChronic Fatigue Syndrome And Long COVID: OT Strategies https://www.occupationaltherapy.com/articles/chronic-fatigue-syndrome-and-long-5718\nOvertraining Syndrome: A Practical Guide - PMC https://pmc.ncbi.nlm.nih.gov/articles/PMC3435910/"
+    },
+    {
+      "id": "19fae491-fa72-81f2-8000-0a7538a176f5",
+      "role": "user",
+      "created_at": "2026-07-29T14:30:55.655Z",
+      "content": "con relacion a los sintomas encontrados mayormente en el estudio medio que adjunte sobre pacientes de covid persistente, y tomando en cuenta los sintomas que componen el porcentaje mayoritario de los pacientes, segun la figura 1, tomando en cuenta esta figura y asociandolos con cada uno de los sintomas que se especifican en el mismo documento, segun tipo de sintomas mas frecuentes, y relacionandolos con activides laborales o no laborales, que actividades laborales o no laborales consideras que pueden tener los mismos sintomas que se indican respecto a los sintomas mas comunes en pacientes de covid persistente, que se haya analizado en estudios medicos y tenga amplia base real y contrastada? por ejemplo se podria decir que los sintomas fisiologicos/fisicos ( falta de aire, falta de fuerza ) podrian tener relacion con la alta exiguencia de deportistas de elite, y la medicina deportiva. Que otras relaciones, o puentes puedes encontrar en la literatura medica internacional, que se haya contrastado con respecto a los grupos de sintomas de la figura 1 mas usuales: 1. Sintomas generales 92%, 2. sintomas neurologicos 86%, etc, etc. Coge estas agrupaciones de sintomas y desgrana todos los sintomas que incluye y compara como te he indicado anteriormente."
+    },
+    {
+      "id": "19fae51f-5ee2-8dcb-8000-0a754125fd9a",
+      "role": "assistant",
+      "created_at": "2026-07-29T14:40:34.798Z",
+      "content": "[No readable text; see raw snapshot]"
+    },
+    {
+      "id": "19fae51f-5ee2-8dca-8000-0a758c03d2d8",
+      "role": "user",
+      "created_at": "2026-07-29T14:40:34.798Z",
+      "content": "he visto que dices que vas a hacer una busqueda mas especifica para completar el analisis. Que ha sucedido? la estas haciendo? te has detenido?"
+    }
+  ]
+}

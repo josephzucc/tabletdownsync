@@ -1,0 +1,32 @@
+{
+  "format": "aichat-integrity-v1",
+  "chat_id": "1a269d35-3812-8a26-8000-0975191f130d",
+  "title": "Plan Suiza y SIMAP",
+  "captured_at": "2026-12-22T17:02:38.184784+00:00",
+  "integrity": {
+    "api_messages": 7,
+    "normalized_messages": 6,
+    "excluded_messages": 1,
+    "pagination_ended": true,
+    "pagination_end_reason": "no-next-token",
+    "pagination_pages": 1
+  },
+  "raw_snapshot": "2026-12-22-18-02-37kimi-raw-55d836a4df4ade0d-4a7f0c22bef240f8.json",
+  "attachments": [
+    {
+      "name": "2026-12-21-10-35-58busqsimap.txt",
+      "id": "1a297f72-f962-8fb2-8000-0000913f9ffc",
+      "status": "unsupported_url"
+    }
+  ],
+  "warnings": [
+    "Additional block interpretation uncertain; preserved in raw snapshot: multiStage",
+    "Additional block interpretation uncertain; preserved in raw snapshot: stage",
+    "Additional block interpretation uncertain; preserved in raw snapshot: tool",
+    "Additional block interpretation uncertain; preserved in raw snapshot: file",
+    "Unexported non-text block: parentId,messageId",
+    "Attachment unavailable: 2026-12-21-10-35-58busqsimap.txt",
+    "Some binary attachments not downloaded"
+  ],
+  "export_complete": false
+}

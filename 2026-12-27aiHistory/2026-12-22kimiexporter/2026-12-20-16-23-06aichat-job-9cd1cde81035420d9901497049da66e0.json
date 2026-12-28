@@ -1,0 +1,83 @@
+{
+  "format": "aichat-job-v1",
+  "id": "9cd1cde81035420d9901497049da66e0",
+  "provider": "gemini",
+  "state": "done",
+  "stage": "saved",
+  "started_at": "2026-12-20T15:23:06.297761+00:00",
+  "chat_id": "33a29afaf8ab3a75",
+  "expected_chat_id": null,
+  "test_run_id": null,
+  "step": "ask",
+  "submission_may_have_occurred": true,
+  "expected_files": [
+    "aichat_gemini_1797780185.md"
+  ],
+  "draft_verified": true,
+  "report": "2026-12-20-16-23-24gemini-answer-9cd1cde81035420d9901497049da66e0.json",
+  "tab_close": "kept",
+  "failure_code": null,
+  "updated_at": "2026-12-20T15:23:24.744185+00:00",
+  "transitions": [
+    {
+      "at": "2026-12-20T15:23:06.297795+00:00",
+      "state": "waiting",
+      "stage": "awaiting-browser"
+    },
+    {
+      "at": "2026-12-20T15:23:08.060451+00:00",
+      "state": "claimed",
+      "stage": "editor"
+    },
+    {
+      "at": "2026-12-20T15:23:12.357561+00:00",
+      "state": "claimed",
+      "stage": "baseline"
+    },
+    {
+      "at": "2026-12-20T15:23:12.596041+00:00",
+      "state": "armed",
+      "stage": "awaiting-chat"
+    },
+    {
+      "at": "2026-12-20T15:23:13.755780+00:00",
+      "state": "armed",
+      "stage": "draft-ready"
+    },
+    {
+      "at": "2026-12-20T15:23:13.813191+00:00",
+      "state": "armed",
+      "stage": "verified-before-submit"
+    },
+    {
+      "at": "2026-12-20T15:23:13.917010+00:00",
+      "state": "armed",
+      "stage": "submitted-once"
+    },
+    {
+      "at": "2026-12-20T15:23:15.151190+00:00",
+      "state": "armed",
+      "stage": "generating"
+    },
+    {
+      "at": "2026-12-20T15:23:19.625093+00:00",
+      "state": "armed",
+      "stage": "manual-confirmation"
+    },
+    {
+      "at": "2026-12-20T15:23:21.183806+00:00",
+      "state": "armed",
+      "stage": "terminal-stabilizing"
+    },
+    {
+      "at": "2026-12-20T15:23:24.187196+00:00",
+      "state": "armed",
+      "stage": "saving-attachments"
+    },
+    {
+      "at": "2026-12-20T15:23:24.744185+00:00",
+      "state": "done",
+      "stage": "saved"
+    }
+  ]
+}

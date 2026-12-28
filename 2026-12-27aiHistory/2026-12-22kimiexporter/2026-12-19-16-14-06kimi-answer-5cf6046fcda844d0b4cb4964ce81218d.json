@@ -1,0 +1,31 @@
+{
+  "format": "aichat-answer-v1",
+  "id": "5cf6046fcda844d0b4cb4964ce81218d",
+  "provider": "kimi",
+  "chat_id": "1a28eddd-5c92-8120-8000-0975b1b7b2ab",
+  "message_id": "1a28eddd-5ca2-8d5b-8000-0a75f205fb2e",
+  "evidence": "api-terminal",
+  "answer_file": "2026-12-19-16-14-06respuesta-kimi-5cf6046fcda8.md",
+  "capture_source": "api",
+  "baseline_mode": null,
+  "continued": false,
+  "structure": {
+    "editor_matches": 1,
+    "composer_candidates": 1,
+    "placeholder_matches": 0,
+    "multiStage": 1,
+    "stage": 1,
+    "think": 1,
+    "text": 1,
+    "sandbox_refs": 0,
+    "download_anchors": 0
+  },
+  "sha256": "093c7ac05b9f7d0eeb76556555dde729d274a9f98bd6e4257e2de0a28c39aa2d",
+  "prompt_sha256": "c6ceb7b70ba5e5bda0512993625714f8bd8ddca2ce7095c91e3b37a60191490d",
+  "attachments": [],
+  "attachment_coverage": "recognized references only; unknown formats may be missing",
+  "content_warning": true,
+  "step": "ask",
+  "test_run_id": "90653f8fdf154c1783da427984043549",
+  "created_at": "2026-12-19T15:14:06.221810+00:00"
+}

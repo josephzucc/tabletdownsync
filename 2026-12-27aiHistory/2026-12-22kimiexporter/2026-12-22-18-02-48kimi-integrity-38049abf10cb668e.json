@@ -1,0 +1,220 @@
+{
+  "format": "aichat-integrity-v1",
+  "chat_id": "1a24c722-7d62-8747-8000-09750d58826a",
+  "title": "Prescripción discriminación",
+  "captured_at": "2026-12-22T17:02:49.519002+00:00",
+  "integrity": {
+    "api_messages": 121,
+    "normalized_messages": 120,
+    "excluded_messages": 1,
+    "pagination_ended": true,
+    "pagination_end_reason": "no-next-token",
+    "pagination_pages": 2
+  },
+  "raw_snapshot": "2026-12-22-18-02-48kimi-raw-38049abf10cb668e-e232f0ddf9946ced.json",
+  "attachments": [
+    {
+      "name": "Screenshot_20261216_200059_org.mozilla.firefox.jpg",
+      "id": "1a2803ad-1712-86d1-8000-00004961e95f",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "Screenshot_20261216_195343_org.mozilla.firefox.jpg",
+      "id": "1a280345-4222-87e3-8000-000042a4a1a2",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "Screenshot_20261216_194931_org.mozilla.firefox.jpg",
+      "id": "1a280305-62a2-85ca-8000-00005a34a1b7",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "Screenshot_20261216_194928_org.mozilla.firefox.jpg",
+      "id": "1a280305-59e2-843b-8000-000076c0a879",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "Screenshot_20261216_193820_org.mozilla.firefox.jpg",
+      "id": "1a280263-ee12-81d5-8000-00008ee5e7af",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "Screenshot_20261216_193816_org.mozilla.firefox.jpg",
+      "id": "1a280263-e902-8528-8000-0000f3e22cbf",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "Screenshot_20261215_185748_org.mozilla.firefox.jpg",
+      "id": "1a27adb1-2a22-87dd-8000-000075a4492a",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "Screenshot_20261215_185742_org.mozilla.firefox.jpg",
+      "id": "1a27adb1-1fb2-8e52-8000-000077af5f7a",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-12-15-11-40-44adjuntoskimidocs.zip",
+      "id": "1a2795bc-f322-8105-8000-0000bb68d320",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-12-13-14-51-24sentenciasadjuntos.zip",
+      "id": "1a26fad1-8602-8987-8000-000051d39c29",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-12-13-14-01-09sentenciasadjuntos.zip",
+      "id": "1a26f892-cda2-8dca-8000-0000f27a7183",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-12-13-12-50-04adjuntossentencias.zip",
+      "id": "1a26f3fa-c2e2-81bb-8000-00000f6baed4",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-12-13-11-07-21STSJ_GAL_6164_2025.pdf",
+      "id": "1a26f098-8742-8f0f-8000-00007752562f",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-12-13-11-07-21STSJ_GAL_5960_2025.pdf",
+      "id": "1a26f098-75f2-84cd-8000-00008973a52a",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-12-13-11-07-21STSJ_CANT_775_2026.pdf",
+      "id": "1a26f098-7782-85c9-8000-00002e0b80ec",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-12-13-11-07-21STS_65_2023.pdf",
+      "id": "1a26f099-dca2-820e-8000-000076d9388b",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-12-13-11-07-21STS_492_2022.pdf",
+      "id": "1a26f099-e0a2-8205-8000-0000f7deb0ae",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-12-13-11-07-21STS_4580_2011.pdf",
+      "id": "1a26f099-e392-8d1e-8000-0000e5a0c983",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-12-13-11-07-21STS_387_2020.pdf",
+      "id": "1a26f09b-4482-8170-8000-00008989b7a4",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-12-13-11-07-21STS_3077_2026.pdf",
+      "id": "1a26f09b-51c2-8ac0-8000-0000f81f6466",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-12-13-11-07-21STS_1660_2024.pdf",
+      "id": "1a26f09b-8812-8503-8000-0000c1ee9591",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-12-13-11-07-21STS_108_2021.pdf",
+      "id": "1a26f09c-ac42-8a1e-8000-000043bd76fa",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-12-13-11-07-21STS_1000_2025.pdf",
+      "id": "1a26f09c-b122-8a29-8000-00007cba1730",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-11-06-20-44-06correoFinal.pdf",
+      "id": "1a2672c9-9052-82a8-8000-0000978bd5ca",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "user_pasted_clipboard_long_content_as_file_#COVIDpersistente,incapacidad,discapacid.txt",
+      "id": "1a2672b0-d4a2-86e4-8000-000007122b68",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "user_pasted_clipboard_long_content_as_file_========================================.txt",
+      "id": "1a2672b5-cc62-8d51-8000-0000be937d60",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "analisis-cendoj-2026-11-06.txt",
+      "id": "1a267206-7122-8240-8000-0000e9a50d9f",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-12-11-23-05-36correos.txt",
+      "id": "1a267252-a432-8c01-8000-0000b7d6e2d2",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-12-11-22-44-10adjuntos_kimi.zip",
+      "id": "1a26713e-cdd2-8e0b-8000-0000060a3920",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-10-28-15-40-14como_elegir_abogado_y_primeros_pasos.txt",
+      "id": "1a24c6f4-4ab2-850f-8000-0000d4cb0560",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-10-03-18-57-00_EXPEDIENTE-MAESTRO-zuccoli-2026-10-03.txt",
+      "id": "1a24c71a-a322-8b33-8000-00006a867a20",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-10-03-18-57-00_revision-tras-la-investigacion.txt",
+      "id": "1a24c71a-a232-8b54-8000-0000bc22709f",
+      "status": "unsupported_url"
+    }
+  ],
+  "warnings": [
+    "Alternative message branches detected; ordering/branch coverage uncertain",
+    "Additional block interpretation uncertain; preserved in raw snapshot: multiStage",
+    "Additional block interpretation uncertain; preserved in raw snapshot: stage",
+    "Additional block interpretation uncertain; preserved in raw snapshot: tool",
+    "Additional block interpretation uncertain; preserved in raw snapshot: file",
+    "Unexported non-text block: parentId,messageId,exception",
+    "Unreadable text block",
+    "Attachment unavailable: Screenshot_20261216_200059_org.mozilla.firefox.jpg",
+    "Attachment unavailable: Screenshot_20261216_195343_org.mozilla.firefox.jpg",
+    "Attachment unavailable: Screenshot_20261216_194931_org.mozilla.firefox.jpg",
+    "Attachment unavailable: Screenshot_20261216_194928_org.mozilla.firefox.jpg",
+    "Attachment unavailable: Screenshot_20261216_193820_org.mozilla.firefox.jpg",
+    "Attachment unavailable: Screenshot_20261216_193816_org.mozilla.firefox.jpg",
+    "Attachment unavailable: Screenshot_20261215_185748_org.mozilla.firefox.jpg",
+    "Attachment unavailable: Screenshot_20261215_185742_org.mozilla.firefox.jpg",
+    "Attachment unavailable: 2026-12-15-11-40-44adjuntoskimidocs.zip",
+    "Attachment unavailable: 2026-12-13-14-51-24sentenciasadjuntos.zip",
+    "Attachment unavailable: 2026-12-13-14-01-09sentenciasadjuntos.zip",
+    "Attachment unavailable: 2026-12-13-12-50-04adjuntossentencias.zip",
+    "Attachment unavailable: 2026-12-13-11-07-21STSJ_GAL_6164_2025.pdf",
+    "Attachment unavailable: 2026-12-13-11-07-21STSJ_GAL_5960_2025.pdf",
+    "Attachment unavailable: 2026-12-13-11-07-21STSJ_CANT_775_2026.pdf",
+    "Attachment unavailable: 2026-12-13-11-07-21STS_65_2023.pdf",
+    "Attachment unavailable: 2026-12-13-11-07-21STS_492_2022.pdf",
+    "Attachment unavailable: 2026-12-13-11-07-21STS_4580_2011.pdf",
+    "Attachment unavailable: 2026-12-13-11-07-21STS_387_2020.pdf",
+    "Attachment unavailable: 2026-12-13-11-07-21STS_3077_2026.pdf",
+    "Attachment unavailable: 2026-12-13-11-07-21STS_1660_2024.pdf",
+    "Attachment unavailable: 2026-12-13-11-07-21STS_108_2021.pdf",
+    "Attachment unavailable: 2026-12-13-11-07-21STS_1000_2025.pdf",
+    "Attachment unavailable: 2026-11-06-20-44-06correoFinal.pdf",
+    "Attachment unavailable: user_pasted_clipboard_long_content_as_file_#COVIDpersistente,incapacidad,discapacid.txt",
+    "Attachment unavailable: user_pasted_clipboard_long_content_as_file_========================================.txt",
+    "Attachment unavailable: analisis-cendoj-2026-11-06.txt",
+    "Attachment unavailable: 2026-12-11-23-05-36correos.txt",
+    "Attachment unavailable: 2026-12-11-22-44-10adjuntos_kimi.zip",
+    "Attachment unavailable: 2026-10-28-15-40-14como_elegir_abogado_y_primeros_pasos.txt",
+    "Attachment unavailable: 2026-10-03-18-57-00_EXPEDIENTE-MAESTRO-zuccoli-2026-10-03.txt",
+    "Attachment unavailable: 2026-10-03-18-57-00_revision-tras-la-investigacion.txt",
+    "Some binary attachments not downloaded"
+  ],
+  "export_complete": false
+}

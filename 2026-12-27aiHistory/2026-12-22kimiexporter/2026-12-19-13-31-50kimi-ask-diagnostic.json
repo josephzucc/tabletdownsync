@@ -1,0 +1,60 @@
+{
+  "format": "aichat-ask-diagnostic-v1",
+  "version": "1.1.23",
+  "trace": [
+    {
+      "state": "waiting",
+      "stage": "awaiting-browser"
+    },
+    {
+      "state": "claimed",
+      "stage": "editor"
+    },
+    {
+      "state": "armed",
+      "stage": "awaiting-chat"
+    },
+    {
+      "state": "armed",
+      "stage": "reading-answer"
+    },
+    {
+      "state": "armed",
+      "stage": "awaiting-completion-proof"
+    },
+    {
+      "state": "armed",
+      "stage": "saving-attachments"
+    },
+    {
+      "state": "done",
+      "stage": "saved"
+    }
+  ],
+  "submission_may_have_occurred": true,
+  "completion_evidence": "api-terminal",
+  "provider": "kimi",
+  "structure": {
+    "editor_matches": 1,
+    "composer_candidates": 1,
+    "placeholder_matches": 0,
+    "multiStage": 1,
+    "stage": 1,
+    "think": 2,
+    "tool": 2,
+    "text": 1,
+    "sandbox_refs": 1,
+    "missing_url": 4,
+    "download_anchors": 0,
+    "preview_cards": 1,
+    "preview_opened": 1,
+    "native_downloads": 1
+  },
+  "attachment_states": {
+    "downloaded": 0,
+    "unsupported_url": 1,
+    "download_failed": 0,
+    "not_requested": 0,
+    "unavailable": 0
+  }
+}

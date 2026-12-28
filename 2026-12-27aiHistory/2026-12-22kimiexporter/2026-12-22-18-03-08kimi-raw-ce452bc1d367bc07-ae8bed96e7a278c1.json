@@ -1,0 +1,879 @@
+{
+  "format": "aichat-kimi-raw-v1",
+  "chat_id": "19fa46de-dfc2-8a64-8000-097574b2f7fa",
+  "records": [
+    {
+      "id": "19fa46fd-bc92-86d6-8000-0a7502a121e7",
+      "parentId": "19fa46fd-bc92-86d5-8000-0a75a281d7b0",
+      "role": "assistant",
+      "status": "MESSAGE_STATUS_COMPLETED",
+      "blocks": [
+        {
+          "id": "1",
+          "parentId": "",
+          "messageId": "19fa46fd-bc92-86d6-8000-0a7502a121e7",
+          "multiStage": {
+            "stages": [
+              {
+                "name": "STAGE_NAME_THINKING",
+                "createTime": "2026-07-27T16:37:02.896353900Z",
+                "status": "STAGE_STATUS_END"
+              }
+            ]
+          },
+          "createTime": "2026-07-27T16:37:02.896355208Z"
+        },
+        {
+          "id": "2",
+          "parentId": "1",
+          "messageId": "19fa46fd-bc92-86d6-8000-0a7502a121e7",
+          "stage": {
+            "name": "STAGE_NAME_THINKING",
+            "createTime": "2026-07-27T16:37:02.896353900Z",
+            "status": "STAGE_STATUS_END"
+          },
+          "createTime": "2026-07-27T16:37:02.896357726Z"
+        },
+        {
+          "id": "3",
+          "parentId": "2",
+          "messageId": "19fa46fd-bc92-86d6-8000-0a7502a121e7",
+          "createTime": "2026-07-27T16:37:02.896367861Z"
+        },
+        {
+          "id": "4",
+          "parentId": "2",
+          "messageId": "19fa46fd-bc92-86d6-8000-0a7502a121e7",
+          "tool": {
+            "toolCallId": "web_search:1",
+            "name": "web_search",
+            "args": "{\"queries\": [\"consultoría tecnológica autónomo Asturias 2026\",\"digitalización ayuntamientos Asturias programas\",\"ecosistema tecnológico Asturias startups empresas\",\"autónomo mudarse Madrid Asturias consejos\",\"ciberseguridad IA consultoría sector público Asturias\"]}",
+            "contents": [
+              {
+                "searchResult": {
+                  "id": "1",
+                  "base": {
+                    "title": "Start in Asturias | El lugar perfecto para crear tu startup",
+                    "url": "https://www.startinasturias.es/",
+                    "siteName": "El lugar perfecto para crear tu startup",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/www.startinasturias.es",
+                    "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C99LlFjYm7GhxzijmCIjZLfvqkVai7AM3DJUXQNuLpRT",
+                    "snippet": "El Centro Europeo de Empresas e Innovación dispone en la actualidad de 3 espacios empresariales diferenciados, para empresas innovadoras, de ciencias de la vida ..."
+                  },
+                  "refIndex": "web_search:1#0"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "2",
+                  "base": {
+                    "title": "Centro Europeo de Empresas e Innovación de Asturias (CEEI) - Asturias Emprende",
+                    "url": "https://asturiasemprende.es/asturias-emprende/nuestros-centros/centro-europeo-de-empresas-e-innovacion-de-asturias-ceei/",
+                    "siteName": "Asturias Emprende",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/asturiasemprende.es",
+                    "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7CiSZWvwM56WW71HJ8JkZocFT29O3XRBwj1i0Ae7ah62n",
+                    "snippet": "El CEEI Asturias: espacio para emprendedores innovadores, incubadora de empresas y apoyo al desarrollo de startups tecnológicas en Asturias."
+                  },
+                  "refIndex": "web_search:1#1"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "3",
+                  "base": {
+                    "title": "15 startups asturianas en el 'Mobile World Congress'",
+                    "url": "https://www.asturex.org/15-startups-asturianas-en-el-mobile-world-congress/",
+                    "siteName": "Asturex",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/www.asturex.org",
+                    "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C7j0pBX75psILb5EvTKzon0Nleimv1ZPpGjejEWMwAzp",
+                    "snippet": "A través de la estrategia “Start in Asturias”, posicionar a Asturias como ecosistema de referencia para startups y promocionar la cobertura ..."
+                  },
+                  "refIndex": "web_search:1#2"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "4",
+                  "base": {
+                    "title": "Empresa de ciberseguridad en Asturias",
+                    "url": "https://cibersafety.com/empresa-ciberseguridad-asturias/",
+                    "siteName": "cibersafety.com",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/cibersafety.com",
+                    "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7CjSokYJTj3yTjW0YUn8nbPuNAE1cckI4uQHZT4Lss1Ql",
+                    "snippet": "Empresa de ciberseguridad en Asturias para empresas y pymes. SOC 24/7 para empresas sin equipo IT interno. Primera consultoría gratuita. con el sector público.",
+                    "publishTime": "2026-06-03T16:00:00Z"
+                  },
+                  "refIndex": "web_search:1#3"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "5",
+                  "base": {
+                    "title": "Acelera Startups Asturias",
+                    "url": "https://www.ceei.es/acelerastartups/",
+                    "siteName": "CEEI",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/www.ceei.es",
+                    "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C9aadGStD5tqoYL1PWJCiCIbSvSqYsuKW25BPekwctnZ",
+                    "snippet": "Acelera Startups Asturias es el programa de aceleración empresarial del CEEI Asturias, diseñado para ayudar a las startups asturianas a escalar rápidamente ..."
+                  },
+                  "refIndex": "web_search:1#4"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "6",
+                  "base": {
+                    "title": "Obtener Kit Digital en Asturias",
+                    "url": "https://millennialsconsulting.es/kit-digital-asturias/",
+                    "siteName": "Millennials Consulting",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/millennialsconsulting.es",
+                    "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C8XRzcvEQP2wsZPQBTUWvEwVtm8JnddYd3ke6vIQb2kJ",
+                    "snippet": "Millennials Consulting es el agente digitalizador en Asturias que necesitas. 30 minutos de consultoría para ayudar a empresas y emprendedores. Copyright 2026 ..."
+                  },
+                  "refIndex": "web_search:1#5"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "7",
+                  "base": {
+                    "title": "Nueve startups en Asturias valoran instalarse en la región",
+                    "url": "https://asturtic.es/nueve-startups-estudian-instalarse-en-asturias-tras-una-semana-de-contactos-empresariales/",
+                    "siteName": "asturtic.es",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/asturtic.es",
+                    "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C8V0cH4OQsgACJduFbVvprga3YjCUbM2Z5lfsd5Fz648",
+                    "snippet": "Nueve startups en Asturias participan esta semana en un programa intensivo para conocer el tejido empresarial, los centros tecnológicos, ...",
+                    "publishTime": "2026-07-14T16:00:00Z"
+                  },
+                  "refIndex": "web_search:1#6"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "8",
+                  "base": {
+                    "title": "Cumplimiento Normativo en Asturias",
+                    "url": "https://www.audidat.com/cumplimiento-normativo-asturias/",
+                    "siteName": "Audidat",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/www.audidat.com",
+                    "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C7iXzGl1PFVIELzPiYAin9Gi7AvcoNpHw6JjmTad0RlD",
+                    "snippet": "Audidat en Asturias te ofrece consultoría local en cumplimiento normativo, ENS, planes de igualdad y protección de datos. Soluciones adaptadas a tu empresa ..."
+                  },
+                  "refIndex": "web_search:1#7"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "9",
+                  "base": {
+                    "title": "Asturias quiere apoyarse en el potencial de la IA para que sus servicios públicos sean «más productivos» - COIICLM",
+                    "url": "https://coiiclm.org/asturias-quiere-apoyarse-en-el-potencial-de-la-ia-para-que-sus-servicios-publicos-sean-mas-productivos/",
+                    "siteName": "COIICLM",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/coiiclm.org",
+                    "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C7uU9shNZ74shTAI8UfEkbraZ24uFg5eNwldfaY42z42",
+                    "snippet": "Asturias quiere apoyarse en el potencial de la IA para que sus servicios públicos. También hacerlo de una manera ética, y analizar en el uso de ...",
+                    "publishTime": "2026-07-12T16:00:00Z"
+                  },
+                  "refIndex": "web_search:1#8"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "10",
+                  "base": {
+                    "title": "Asturias extiende su programa de transformación digital ...",
+                    "url": "https://www.lne.es/oriente/2026/05/12/asturias-extiende-programa-transformacion-digital-130134133.html",
+                    "siteName": "La Nueva España",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/www.lne.es",
+                    "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C8VadptYAVaINFah6SgApKtGwWN1qVa1k7uSw6FqWzvB",
+                    "snippet": "La iniciativa, impulsada por el Gobierno del Principado, ofrecerá asesoramiento gratuito y personalizado a pequeños establecimientos hasta ...",
+                    "publishTime": "2026-05-11T16:00:00Z"
+                  },
+                  "refIndex": "web_search:1#9"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "11",
+                  "base": {
+                    "title": "Guía para mudarse a Madrid fácilmente",
+                    "url": "https://homiii.com/guia-para-mudarse-a-madrid-facilmente/",
+                    "siteName": "Homiii",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/homiii.com",
+                    "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C8VvGUlHtwvOgljQUpBjstbUQRawIDrdx8KR7v1mx1vS",
+                    "snippet": "3 consejos para mudarse a Madrid · Deber tener DNI, NIE, pasaporte o equivalente (TIE para los no europeos) · Deberás empadronarte en Madrid una ..."
+                  },
+                  "refIndex": "web_search:1#10"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "12",
+                  "base": {
+                    "title": "Convocatoria de ayudas a la Transformación Digital 2026 en Asturias - Sistec Consultoría SAP",
+                    "url": "https://sistects.es/convocatoria-de-ayudas-a-la-transformacion-digital-2026-en-asturias/",
+                    "siteName": "Sistec Consultoría SAP",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/sistects.es",
+                    "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C7v4aweOtmOrvYaukk4pQjARO2rcqvdFwtb0G8w10skb",
+                    "snippet": "El objetivo de esta convocatoria es impulsar la digitalización y la mejora de la competitividad de las pymes asturianas mediante la ..."
+                  },
+                  "refIndex": "web_search:1#11"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "13",
+                  "base": {
+                    "title": "Programa de ayudas a la transformación digital en Asturias ...",
+                    "url": "https://www.youtube.com/watch",
+                    "siteName": "youtube.com",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/youtube.com",
+                    "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C8VlCHXBvz5uyN5Sce6KOuuEQWPu8fqhOoukjtuAgWeI",
+                    "snippet": "En esta jornada se dieron a conocer las características y novedades de la convocatoria para 2024 del programa de ayuda dirigida a la ..."
+                  },
+                  "refIndex": "web_search:1#12"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "14",
+                  "base": {
+                    "title": "El programa de Ruta Digital Asturias | Formación digital gratuita",
+                    "url": "https://rutadigitalasturias.com/ruta-digital/",
+                    "siteName": "Ruta Digital Asturias",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/rutadigitalasturias.com",
+                    "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C7Mt4Lg13Xd7vOjmMy2GijbsRrMAoVb4WnMxkFi4oRRU",
+                    "snippet": "Un programa formativo moderno, útil y gratuito para impulsar la digitalización en las zonas rurales de Asturias. About +100 Títulos diferentes"
+                  },
+                  "refIndex": "web_search:1#13"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "15",
+                  "base": {
+                    "title": "DICA - Programa para la Digitalización del Comercio de ...",
+                    "url": "https://dicasturias.es/",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/dicasturias.es",
+                    "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7CiSBCpjb3ArEN7qhrqE3GDnJJWl9YnWC3LR35IQz4yU9",
+                    "snippet": "DICA es una programa del Principado de Asturias que ofrece asesoramiento presencial y gratuito para acompañar al pequeño comercio en su proceso de digitalizaci ..."
+                  },
+                  "refIndex": "web_search:1#14"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "16",
+                  "base": {
+                    "title": "Ecosistema Innovador",
+                    "url": "https://www.ptasturias.es/ecosistema-innovador/",
+                    "siteName": "Parque Tecnológico de Asturias",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/www.ptasturias.es",
+                    "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C8rLathSqYA1AqOtfyVuFkyWy1Idme80VNnrmTkxAd3o",
+                    "snippet": "Además, en el parque se han instalado empresas innovadoras de perfiles muy diversos (startups, PYMEs y multinacionales) que operan en diferentes sectores."
+                  },
+                  "refIndex": "web_search:1#15"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "17",
+                  "base": {
+                    "title": "Kit Digital Asturias 2026 | Solicita tu bono digital",
+                    "url": "https://www.consultoraprincipado.com/servicios/kit-digital/kit-digital-asturias/",
+                    "siteName": "Consultora Principado",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/www.consultoraprincipado.com",
+                    "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C7JxuNWZ7A49vOrbRKivXtgzuowx1jlPvWYKFozfvz2g",
+                    "snippet": "Kit Digital en Asturias: bono digital de hasta 12.000€ para digitalizar tu empresa. Más de 300 subvenciones tramitadas. Plazo abierto hasta agotar fondos."
+                  },
+                  "refIndex": "web_search:1#16"
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "Ayudas para autónomos en Asturias 2026",
+                    "url": "https://fandit.es/subvenciones/autonomos/asturias",
+                    "siteName": "FANDIT",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/fandit.es",
+                    "snippet": "Estas ayudas pueden ser de diferentes tipos, como subvenciones, bonificaciones, créditos o asesoramiento. El objetivo es facilitar el desarrollo económico y ..."
+                  }
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "Las 10 mejores empresas de inteligencia artificial en ... - Sortlist",
+                    "url": "https://www.sortlist.es/s/inteligencia-artificial/principado-de-asturias-principado-de-asturias-es",
+                    "siteName": "Sortlist",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/www.sortlist.es",
+                    "snippet": "Una agencia de inteligencia artificial en Asturias ayuda a empresas locales y regionales a aplicar IA en procesos reales: automatización, análisis de datos, ..."
+                  }
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "SRP: Fondo Asturias Startup (Fase I + Fase II)",
+                    "url": "https://www.idepa.es/detalle-ayuda/-/asset_publisher/EorU9gEBOv3g/content/srp-fondo-asturias-startup-fase-i-fase-ii-",
+                    "siteName": "IDEPA",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/www.idepa.es",
+                    "snippet": "Finalidad. Financiación para la creación y crecimiento de empresas altamente innovadoras con producto/servicio/tecnología propia y diferencial. Modalidad."
+                  }
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "Presidencia crea un comité de expertos para supervisar el uso ético y transparente de la inteligencia artificial en la Administración",
+                    "url": "https://laadministracionaldia.inap.es/noticia.asp",
+                    "siteName": "inap.es",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/laadministracionaldia.inap.es",
+                    "snippet": "Asturias afianza su posición como referente europeo en el uso de la inteligencia artificial (IA) en los servicios públicos. IA en el sector pú ..."
+                  }
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "Programa Kit Digital | España Digital 2026",
+                    "url": "http://espanadigital.gob.es/lineas-de-actuacion/programa-kit-digital",
+                    "siteName": "España Digital 2026",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/espanadigital.gob.es",
+                    "snippet": "El Programa Kit Digital tiene como objetivo subvencionar la implantación de soluciones digitales disponibles en el mercado para conseguir un avance ..."
+                  }
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "Programa de ayudas a la transformación digital. Subvenciones a empresas - Juventud",
+                    "url": "https://juventud.asturias.es/-/subvenciones-a-empresas-para-la-transformaci%C3%B3n-digital",
+                    "siteName": "asturias.es",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/juventud.asturias.es",
+                    "snippet": "Programa de ayudas a la transformación digital. Subvenciones a empresas · Plazo de presentación de solicitudes: · Convoca. Consejería de Ciencia, ..."
+                  }
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "Ayuda al Plan de Transformación Digital de Empresas de Economía Social del Principado de Asturias",
+                    "url": "https://www.idepa.es/detalle-ayuda/-/asset_publisher/EorU9gEBOv3g/content/ayuda-al-plan-de-transformacion-digital-de-empresas-de-economia-social-del-principado-de-asturias",
+                    "siteName": "IDEPA",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/www.idepa.es",
+                    "snippet": "Apoyar la mejora de los procesos productivos y la competitividad de las sociedades cooperativas y sociedades laborales a través de la transformación digital de ..."
+                  }
+                }
+              },
+              {
+                "searchResult": {
+                  "id": "0",
+                  "base": {
+                    "title": "Modernización Administrativa Local del Principado de ...",
+                    "url": "https://administracionelectronica.gob.es/ctt/admlocalastur",
+                    "siteName": "PAe - Portal de la Administración Electrónica",
+                    "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/administracionelectronica.gob.es",
+                    "snippet": "- Creación de un portal de servicios para la Administración Local en Asturias, que facilita el acceso de los usuarios de las diferentes Entidades Locales ( ..."
+                  }
+                }
+              }
+            ],
+            "status": "STATUS_DONE"
+          },
+          "createTime": "2026-07-27T16:37:12.437938460Z"
+        },
+        {
+          "id": "5",
+          "parentId": "2",
+          "messageId": "19fa46fd-bc92-86d6-8000-0a7502a121e7",
+          "createTime": "2026-07-27T16:37:22.775278500Z"
+        },
+        {
+          "id": "6",
+          "parentId": "",
+          "messageId": "19fa46fd-bc92-86d6-8000-0a7502a121e7",
+          "text": {
+            "content": " Voy a darte una respuesta estructurada y práctica, pensada para alguien con tu bagaje: 50 años, 30 de experiencia, formación universitaria, y —lo más importante— el cambio de escala y de ritmo que supone pasar de Madrid a Asturias.\n\n---\n\n## 1. El cambio de mentalidad: de Madrid a Asturias\n\n**Madrid es un mercado de volumen; Asturias es un mercado de relación.** En Madrid puedes vivir de RFPs públicas masivas, concursos abiertos y carteras de clientes grandes. En Asturias, la Administración pública (Principado, ayuntamientos, mancomunidades) funciona con **menor presupuesto per cápita pero mayor proximidad**. El consejo fundamental: olvídate de escalar por volumen y apuesta por escalar por **profundidad y confianza**.\n\n- **El \"quién te recomienda\" pesa más que el \"qué sabes hacer\"** (al menos en la puerta de entrada). Tu currículum de 30 años abre puertas, pero en Asturias se abren con una presentación en persona, no con un PDF.\n- **Los plazos son diferentes.** La burocracia asturiana no es más lenta que la madrileña, pero los ciclos de decisión en entidades más pequeñas dependen de menos personas. Eso es una ventaja si sabes leer el mapa político y técnico de cada ayuntamiento.\n- **No compitas en precio con las grandes consultoras madrileñas** (Indra, everis, etc.) que ya pisan Asturias. Compite en **comprensión del territorio, agilidad y especialización técnica real** (IA aplicada, ciberseguridad práctica, no powerpoints).\n\n---\n\n## 2. Estrategia de entrada al mercado: el \"triángulo de oro\" asturiano\n\nTu mercado natural son tres actores interconectados:\n\n| Actor | Oportunidad | Enfoque |\n|-------|-------------|---------|\n| **Ayuntamientos** (78 concejos, muchos muy pequeños) | Digitalización, ciberseguridad básica, eficiencia administrativa | Servicios estandarizados y replicables. Mancomunidades como puerta de entrada. |\n| **Principado de Asturias** | IA pública (Comité Sendia), transformación digital, ENS | Consultoría estratégica y técnica de alto nivel. |\n| **Sector industrial asturiano** (PYMEs, industria 4.0) | Automatización, ciberseguridad industrial, datos | Kit Digital, ayudas Sekuens, proyectos reales. |\n\n### La vía recomendada: empezar por los **pequeños ayuntamientos y mancomunidades**\n\n- Los ayuntamientos asturianos pequeños (muchos bajo 5.000 habitantes) **no tienen equipo IT interno** y dependen de externalización. Están obligados por la **Ley 39/2015 y el ENS** pero no saben cómo cumplirlo.\n- Tu oferta de valor: **\"Externalización del DPO/IT estratégico + cumplimiento normativo + digitalización\"** para 3-5 ayuntamientos simultáneamente, a través de una mancomunidad o directamente.\n- Esto te da **facturación recurrente estable** mientras construyes credibilidad para proyectos mayores con el Principado.\n\n### La vía de escalado: el **Parque Tecnológico de Asturias (Llanera)** y el **CEEI**\n\n- El CEEI Asturias es el hub del emprendimiento tecnológico regional.citeweb_search:1#1 Aunque tú no eres una startup de 25 años, tu perfil encaja en el ecosistema de **\"deep tech\"** y empresas de base tecnológica que ellos apoyan.\n- El Parque Tecnológico concentra empresas innovadoras, centros de I+D y startups. Estar físicamente allí (incluso con un despacho compartido inicialmente) te da **visibilidad institucional** y acceso a convocatorias conjuntas.\n- La **Agencia Sekuens** gestiona ayudas directas: subvenciones a fondo perdido de hasta **100.000 €** para EBTs en fase I, y préstamos participativos de 50-200K€.citeweb_search:1#0 Si constituyes una SL con perfil EBT (Empresa de Base Tecnológica), tienes vía de financiación pública clara.\n\n---\n\n## 3. Oportunidades concretas que el mercado asturiano te ofrece ahora\n\n### A) El **Comité Sendia** y la IA en la Administración pública asturiana\n\nEl Principado acaba de crear el **Comité de Supervisión Ética, Normativa y de Innovación en IA (Comité Sendia)**.citeweb_search:1#8 Esto no es marketing: están implementando IA real en expedientes de dependencia (13.000 expedientes, ahorro estimado de 8.000 horas).\n\n**Qué significa para ti:**\n- Hay **demanda real y presupuestada** de consultoría en IA aplicada a procesos administrativos.\n- El comité necesita **auditores éticos, asesores técnicos y proveedores de soluciones**. Un perfil como el tuyo (experiencia + formación universitaria + independencia) es exactamente lo que buscan para no depender 100% de las grandes consultoras.\n- Puedes posicionarte como **\"consultor especializado en IA pública responsable\"** — un nicho que en Madrid está saturado pero en Asturias está emergiendo.\n\n### B) El **Programa de Transformación Digital 2026** del Principado\n\nConvocatoria activa con **1.500.000 €** para PYMEs y autónomos, enfocada en Industria 4.0, automatización y digitalización.citeweb_search:1#11 Tú no solo puedes beneficiarte como consultor; puedes **ser el agente que ayuda a otras empresas a acceder a estas ayudas** (modelo de consultoría + gestoría técnica).\n\n### C) El **Kit Digital** (aún activo en 2026)\n\nLa Orden TDF/39/2026 amplió el programa sin fecha límite fija, hasta agotar fondos europeos.citeweb_search:1#16 Cubre soluciones de IA, automatización y ciberseguridad avanzada. Como autónomo en Asturias, puedes:\n- Solicitarlo para tu propia empresa (3.000-12.000 €).\n- Convertirte en **Agente Digitalizador** (si cumples requisitos) y ofrecer los servicios a otros.\n- Usarlo como **puerta de entrada** con clientes: \"Te ayudo a solicitar el Kit Digital y a implementarlo correctamente\".\n\n### D) **Ciberseguridad + ENS para el sector público**\n\nLa contratación pública asturiana exige cada vez más cumplimiento del **Esquema Nacional de Seguridad (ENS)**.citeweb_search:1#7 Los ayuntamientos pequeños no pueden asumir esto internamente. Tu oferta: **auditoría ENS, planes de seguridad, formación y externalización del responsable de seguridad** (figura que muchos ayuntamientos no tienen ni cubierta).\n\n---\n\n## 4. Cómo gestionar el traslado personal y profesional\n\n### Lo logístico\n- **Empadronamiento:** Trámite sencillo, prioritario para acceder a sanidad pública y ayudas regionales.\n- **Seguridad Social:** Si eres autónomo, el traslado de tu alta es automático entre comunidades autónomas, pero informa del cambio de domicilio fiscal.\n- **Colegio profesional:** Si estás colegiado en Madrid (COIIM, etc.), evalúa el traslado al colegio asturiano correspondiente. En consultoría pública, el colegio profesional sigue siendo una red de confianza relevante.\n\n### Lo económico\n- El coste de vida en Asturias (especialmente fuera de Oviedo/Gijón/Avilés) es **significativamente menor** que en Madrid. Eso te da **runway** (margen de maniobra) para montar el negocio sin la presión de los alquileres madrileños.\n- Los clientes asturianos pagan **tarifas más bajas** que los madrileños. Ajusta tus expectativas: un proyecto que en Madrid cobrarías 30.000 €, en Asturias puede ser 18.000-22.000 €. Compensa con **menor coste fijo** y **mayor fidelización**.\n\n### Lo relacional (crítico)\n- **Antes de mudarte definitivamente, haz 3-4 viajes de prospección.** Reuniones con:\n  - CEEI Asturias (presentación de proyecto).\n  - Agencia Sekuens (información de ayudas).\n  - 2-3 ayuntamientos de tamaño medio (Ribadesella, Llanes, Cangas del Narcea, etc.).\n  - La Dirección General de Estrategia Digital del Principado (contacto con el ecosistema Sendia).\n- **No esperes a estar instalado para buscar clientes.** En Asturias, el \"conocer al consultor antes de contratarlo\" es la norma. Empieza a construir relaciones 6 meses antes del traslado.\n\n---\n\n## 5. Modelo de negocio recomendado para tu perfil\n\nDado tu background, te sugiero un modelo híbrido:\n\n| Línea de negocio | Descripción | Cliente objetivo |\n|------------------|-------------|------------------|\n| **Consultoría estratégica** | Planes de digitalización, roadmap de IA, ciberseguridad para dirección | Principado, mancomunidades, ayuntamientos > 10.000 hab. |\n| **Servicios gestionados** | Outsourcing del responsable de seguridad, mantenimiento de sistemas, soporte DPO | Ayuntamientos pequeños, PYMEs industriales |\n| **Formación y capacitación** | Cursos para empleados públicos en IA, ciberseguridad, herramientas digitales | Administraciones, CEEI, cámaras de comercio |\n| **Implementación técnica** | Despliegue de soluciones Kit Digital, automatización de procesos, herramientas IA | PYMEs, comercios (vía DICA/Ruta Digital) |\n\n**Clave:** No vendas \"proyectos\", vende **\"abonos de transformación\"**. Un ayuntamiento paga una cuota mensual/trimestral por tu disponibilidad + proyectos puntuales. Eso estabiliza tu facturación y reduce la incertidumbre del autónomo.\n\n---\n\n## 6. Formas de pensar que te servirán\n\n1. **\"Soy el puente entre Madrid y Asturias, no un competidor local.\"** No intentes ser más asturiano que los asturianos. Tu valor es traer **estándares madrileños** (rigor, experiencia, contactos con administración central) pero aplicarlos con **la proximidad asturiana**.\n\n2. **\"La especialización técnica es mi moat.\"** En Madrid, un consultor de IA es uno de miles. En Asturias, un consultor de IA con 30 años de experiencia previa en sistemas, que entiende la ciberseguridad y sabe hablar con un alcalde, es **prácticamente único**. Esa intersección es tu posicionamiento.\n\n3. **\"Empiezo pequeño, pienso en red.\"** No necesitas una oficina grande ni un equipo. Necesitas **3 clientes recurrentes** el primer año. El resto se construye con reputación.\n\n4. **\"Asturias está invirtiendo en digitalización real, no en marketing.\"** El Comité Sendia, el programa de transformación digital, el Parque Tecnológico... no son anuncios. Hay presupuesto y voluntad política. Tu trabajo es **estar en la mesa donde se deciden los proyectos**, no en la puerta pidiendo entrar.\n\n---\n\n## 7. Próximos pasos concretos que te recomiendo\n\n1. **Contacta con el CEEI Asturias** (ceei@asturias.es o a través de startinasturias.es) y pide una reunión de presentación de proyecto. Llévate un one-pager de tu consultoría.\n2. **Solicita información en la Agencia Sekuens** sobre ayudas para EBTs y el programa de transformación digital 2026.\n3. **Identifica 5 ayuntamientos** de tamaño medio que tengan publicados planes de digitalización o que estén en mancomunidades. Pídeles cita como \"consultor especializado en digitalización y ciberseguridad para administraciones locales\".\n4. **Evalúa constituir una SL** (no autónomo individual) si vas a optar a ayudas de EBT y a contratos públicos de cierto tamaño. La SL da más credibilidad institucional en Asturias para este tipo de consultoría.\n5. **Visita el Parque Tecnológico de Asturias** en Llanera. Incluso si no te instalas allí, entenderás el ecosistema y quién está haciendo qué.\n\n---\n\n¿Te gustaría que profundice en algún aspecto concreto? Por ejemplo, puedo ayudarte a diseñar un **plan de prospección de ayuntamientos asturianos**, analizar las **ayudas específicas para las que podrías optar**, o pensar cómo estructurar tu **oferta de servicios para el Comité Sendia**."
+          },
+          "createTime": "2026-07-27T16:37:32.977907549Z"
+        }
+      ],
+      "refs": {
+        "searchChunks": [
+          {
+            "id": "5",
+            "base": {
+              "title": "Acelera Startups Asturias",
+              "url": "https://www.ceei.es/acelerastartups/",
+              "siteName": "CEEI",
+              "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/www.ceei.es",
+              "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C9aadGStD5tqoYL1PWJCiCIbSvSqYsuKW25BPekwctnZ",
+              "snippet": "Acelera Startups Asturias es el programa de aceleración empresarial del CEEI Asturias, diseñado para ayudar a las startups asturianas a escalar rápidamente ..."
+            },
+            "refIndex": "web_search:1#4"
+          },
+          {
+            "id": "6",
+            "base": {
+              "title": "Obtener Kit Digital en Asturias",
+              "url": "https://millennialsconsulting.es/kit-digital-asturias/",
+              "siteName": "Millennials Consulting",
+              "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/millennialsconsulting.es",
+              "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C8XRzcvEQP2wsZPQBTUWvEwVtm8JnddYd3ke6vIQb2kJ",
+              "snippet": "Millennials Consulting es el agente digitalizador en Asturias que necesitas. 30 minutos de consultoría para ayudar a empresas y emprendedores. Copyright 2026 ..."
+            },
+            "refIndex": "web_search:1#5"
+          },
+          {
+            "id": "1",
+            "base": {
+              "title": "Start in Asturias | El lugar perfecto para crear tu startup",
+              "url": "https://www.startinasturias.es/",
+              "siteName": "El lugar perfecto para crear tu startup",
+              "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/www.startinasturias.es",
+              "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C99LlFjYm7GhxzijmCIjZLfvqkVai7AM3DJUXQNuLpRT",
+              "snippet": "El Centro Europeo de Empresas e Innovación dispone en la actualidad de 3 espacios empresariales diferenciados, para empresas innovadoras, de ciencias de la vida ..."
+            },
+            "refIndex": "web_search:1#0"
+          },
+          {
+            "id": "7",
+            "base": {
+              "title": "Nueve startups en Asturias valoran instalarse en la región",
+              "url": "https://asturtic.es/nueve-startups-estudian-instalarse-en-asturias-tras-una-semana-de-contactos-empresariales/",
+              "siteName": "asturtic.es",
+              "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/asturtic.es",
+              "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C8V0cH4OQsgACJduFbVvprga3YjCUbM2Z5lfsd5Fz648",
+              "snippet": "Nueve startups en Asturias participan esta semana en un programa intensivo para conocer el tejido empresarial, los centros tecnológicos, ...",
+              "publishTime": "2026-07-14T16:00:00Z"
+            },
+            "refIndex": "web_search:1#6"
+          },
+          {
+            "id": "4",
+            "base": {
+              "title": "Empresa de ciberseguridad en Asturias",
+              "url": "https://cibersafety.com/empresa-ciberseguridad-asturias/",
+              "siteName": "cibersafety.com",
+              "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/cibersafety.com",
+              "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7CjSokYJTj3yTjW0YUn8nbPuNAE1cckI4uQHZT4Lss1Ql",
+              "snippet": "Empresa de ciberseguridad en Asturias para empresas y pymes. SOC 24/7 para empresas sin equipo IT interno. Primera consultoría gratuita. con el sector público.",
+              "publishTime": "2026-06-03T16:00:00Z"
+            },
+            "refIndex": "web_search:1#3"
+          },
+          {
+            "id": "11",
+            "base": {
+              "title": "Guía para mudarse a Madrid fácilmente",
+              "url": "https://homiii.com/guia-para-mudarse-a-madrid-facilmente/",
+              "siteName": "Homiii",
+              "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/homiii.com",
+              "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C8VvGUlHtwvOgljQUpBjstbUQRawIDrdx8KR7v1mx1vS",
+              "snippet": "3 consejos para mudarse a Madrid · Deber tener DNI, NIE, pasaporte o equivalente (TIE para los no europeos) · Deberás empadronarte en Madrid una ..."
+            },
+            "refIndex": "web_search:1#10"
+          },
+          {
+            "id": "15",
+            "base": {
+              "title": "DICA - Programa para la Digitalización del Comercio de ...",
+              "url": "https://dicasturias.es/",
+              "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/dicasturias.es",
+              "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7CiSBCpjb3ArEN7qhrqE3GDnJJWl9YnWC3LR35IQz4yU9",
+              "snippet": "DICA es una programa del Principado de Asturias que ofrece asesoramiento presencial y gratuito para acompañar al pequeño comercio en su proceso de digitalizaci ..."
+            },
+            "refIndex": "web_search:1#14"
+          },
+          {
+            "id": "3",
+            "base": {
+              "title": "15 startups asturianas en el 'Mobile World Congress'",
+              "url": "https://www.asturex.org/15-startups-asturianas-en-el-mobile-world-congress/",
+              "siteName": "Asturex",
+              "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/www.asturex.org",
+              "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C7j0pBX75psILb5EvTKzon0Nleimv1ZPpGjejEWMwAzp",
+              "snippet": "A través de la estrategia “Start in Asturias”, posicionar a Asturias como ecosistema de referencia para startups y promocionar la cobertura ..."
+            },
+            "refIndex": "web_search:1#2"
+          },
+          {
+            "id": "17",
+            "base": {
+              "title": "Kit Digital Asturias 2026 | Solicita tu bono digital",
+              "url": "https://www.consultoraprincipado.com/servicios/kit-digital/kit-digital-asturias/",
+              "siteName": "Consultora Principado",
+              "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/www.consultoraprincipado.com",
+              "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C7JxuNWZ7A49vOrbRKivXtgzuowx1jlPvWYKFozfvz2g",
+              "snippet": "Kit Digital en Asturias: bono digital de hasta 12.000€ para digitalizar tu empresa. Más de 300 subvenciones tramitadas. Plazo abierto hasta agotar fondos."
+            },
+            "refIndex": "web_search:1#16"
+          },
+          {
+            "id": "12",
+            "base": {
+              "title": "Convocatoria de ayudas a la Transformación Digital 2026 en Asturias - Sistec Consultoría SAP",
+              "url": "https://sistects.es/convocatoria-de-ayudas-a-la-transformacion-digital-2026-en-asturias/",
+              "siteName": "Sistec Consultoría SAP",
+              "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/sistects.es",
+              "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C7v4aweOtmOrvYaukk4pQjARO2rcqvdFwtb0G8w10skb",
+              "snippet": "El objetivo de esta convocatoria es impulsar la digitalización y la mejora de la competitividad de las pymes asturianas mediante la ..."
+            },
+            "refIndex": "web_search:1#11"
+          },
+          {
+            "id": "14",
+            "base": {
+              "title": "El programa de Ruta Digital Asturias | Formación digital gratuita",
+              "url": "https://rutadigitalasturias.com/ruta-digital/",
+              "siteName": "Ruta Digital Asturias",
+              "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/rutadigitalasturias.com",
+              "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C7Mt4Lg13Xd7vOjmMy2GijbsRrMAoVb4WnMxkFi4oRRU",
+              "snippet": "Un programa formativo moderno, útil y gratuito para impulsar la digitalización en las zonas rurales de Asturias. About +100 Títulos diferentes"
+            },
+            "refIndex": "web_search:1#13"
+          },
+          {
+            "id": "10",
+            "base": {
+              "title": "Asturias extiende su programa de transformación digital ...",
+              "url": "https://www.lne.es/oriente/2026/05/12/asturias-extiende-programa-transformacion-digital-130134133.html",
+              "siteName": "La Nueva España",
+              "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/www.lne.es",
+              "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C8VadptYAVaINFah6SgApKtGwWN1qVa1k7uSw6FqWzvB",
+              "snippet": "La iniciativa, impulsada por el Gobierno del Principado, ofrecerá asesoramiento gratuito y personalizado a pequeños establecimientos hasta ...",
+              "publishTime": "2026-05-11T16:00:00Z"
+            },
+            "refIndex": "web_search:1#9"
+          },
+          {
+            "id": "2",
+            "base": {
+              "title": "Centro Europeo de Empresas e Innovación de Asturias (CEEI) - Asturias Emprende",
+              "url": "https://asturiasemprende.es/asturias-emprende/nuestros-centros/centro-europeo-de-empresas-e-innovacion-de-asturias-ceei/",
+              "siteName": "Asturias Emprende",
+              "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/asturiasemprende.es",
+              "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7CiSZWvwM56WW71HJ8JkZocFT29O3XRBwj1i0Ae7ah62n",
+              "snippet": "El CEEI Asturias: espacio para emprendedores innovadores, incubadora de empresas y apoyo al desarrollo de startups tecnológicas en Asturias."
+            },
+            "refIndex": "web_search:1#1"
+          },
+          {
+            "id": "8",
+            "base": {
+              "title": "Cumplimiento Normativo en Asturias",
+              "url": "https://www.audidat.com/cumplimiento-normativo-asturias/",
+              "siteName": "Audidat",
+              "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/www.audidat.com",
+              "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C7iXzGl1PFVIELzPiYAin9Gi7AvcoNpHw6JjmTad0RlD",
+              "snippet": "Audidat en Asturias te ofrece consultoría local en cumplimiento normativo, ENS, planes de igualdad y protección de datos. Soluciones adaptadas a tu empresa ..."
+            },
+            "refIndex": "web_search:1#7"
+          },
+          {
+            "id": "16",
+            "base": {
+              "title": "Ecosistema Innovador",
+              "url": "https://www.ptasturias.es/ecosistema-innovador/",
+              "siteName": "Parque Tecnológico de Asturias",
+              "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/www.ptasturias.es",
+              "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C8rLathSqYA1AqOtfyVuFkyWy1Idme80VNnrmTkxAd3o",
+              "snippet": "Además, en el parque se han instalado empresas innovadoras de perfiles muy diversos (startups, PYMEs y multinacionales) que operan en diferentes sectores."
+            },
+            "refIndex": "web_search:1#15"
+          },
+          {
+            "id": "9",
+            "base": {
+              "title": "Asturias quiere apoyarse en el potencial de la IA para que sus servicios públicos sean «más productivos» - COIICLM",
+              "url": "https://coiiclm.org/asturias-quiere-apoyarse-en-el-potencial-de-la-ia-para-que-sus-servicios-publicos-sean-mas-productivos/",
+              "siteName": "COIICLM",
+              "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/coiiclm.org",
+              "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C7uU9shNZ74shTAI8UfEkbraZ24uFg5eNwldfaY42z42",
+              "snippet": "Asturias quiere apoyarse en el potencial de la IA para que sus servicios públicos. También hacerlo de una manera ética, y analizar en el uso de ...",
+              "publishTime": "2026-07-12T16:00:00Z"
+            },
+            "refIndex": "web_search:1#8"
+          },
+          {
+            "id": "13",
+            "base": {
+              "title": "Programa de ayudas a la transformación digital en Asturias ...",
+              "url": "https://www.youtube.com/watch",
+              "siteName": "youtube.com",
+              "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/youtube.com",
+              "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C8VlCHXBvz5uyN5Sce6KOuuEQWPu8fqhOoukjtuAgWeI",
+              "snippet": "En esta jornada se dieron a conocer las características y novedades de la convocatoria para 2024 del programa de ayuda dirigida a la ..."
+            },
+            "refIndex": "web_search:1#12"
+          }
+        ]
+      },
+      "references": [
+        {
+          "matchedText": "citeweb_search:1#1",
+          "type": "TYPE_CITE",
+          "items": [
+            {
+              "search": {
+                "id": "2",
+                "base": {
+                  "title": "Centro Europeo de Empresas e Innovación de Asturias (CEEI) - Asturias Emprende",
+                  "url": "https://asturiasemprende.es/asturias-emprende/nuestros-centros/centro-europeo-de-empresas-e-innovacion-de-asturias-ceei/",
+                  "siteName": "Asturias Emprende",
+                  "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/asturiasemprende.es",
+                  "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7CiSZWvwM56WW71HJ8JkZocFT29O3XRBwj1i0Ae7ah62n",
+                  "snippet": "El CEEI Asturias: espacio para emprendedores innovadores, incubadora de empresas y apoyo al desarrollo de startups tecnológicas en Asturias."
+                },
+                "refIndex": "web_search:1#1"
+              }
+            }
+          ]
+        },
+        {
+          "matchedText": "citeweb_search:1#0",
+          "type": "TYPE_CITE",
+          "items": [
+            {
+              "search": {
+                "id": "1",
+                "base": {
+                  "title": "Start in Asturias | El lugar perfecto para crear tu startup",
+                  "url": "https://www.startinasturias.es/",
+                  "siteName": "El lugar perfecto para crear tu startup",
+                  "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/www.startinasturias.es",
+                  "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C99LlFjYm7GhxzijmCIjZLfvqkVai7AM3DJUXQNuLpRT",
+                  "snippet": "El Centro Europeo de Empresas e Innovación dispone en la actualidad de 3 espacios empresariales diferenciados, para empresas innovadoras, de ciencias de la vida ..."
+                },
+                "refIndex": "web_search:1#0"
+              }
+            }
+          ]
+        },
+        {
+          "matchedText": "citeweb_search:1#8",
+          "type": "TYPE_CITE",
+          "items": [
+            {
+              "search": {
+                "id": "9",
+                "base": {
+                  "title": "Asturias quiere apoyarse en el potencial de la IA para que sus servicios públicos sean «más productivos» - COIICLM",
+                  "url": "https://coiiclm.org/asturias-quiere-apoyarse-en-el-potencial-de-la-ia-para-que-sus-servicios-publicos-sean-mas-productivos/",
+                  "siteName": "COIICLM",
+                  "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/coiiclm.org",
+                  "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C7uU9shNZ74shTAI8UfEkbraZ24uFg5eNwldfaY42z42",
+                  "snippet": "Asturias quiere apoyarse en el potencial de la IA para que sus servicios públicos. También hacerlo de una manera ética, y analizar en el uso de ...",
+                  "publishTime": "2026-07-12T16:00:00Z"
+                },
+                "refIndex": "web_search:1#8"
+              }
+            }
+          ]
+        },
+        {
+          "matchedText": "citeweb_search:1#11",
+          "type": "TYPE_CITE",
+          "items": [
+            {
+              "search": {
+                "id": "12",
+                "base": {
+                  "title": "Convocatoria de ayudas a la Transformación Digital 2026 en Asturias - Sistec Consultoría SAP",
+                  "url": "https://sistects.es/convocatoria-de-ayudas-a-la-transformacion-digital-2026-en-asturias/",
+                  "siteName": "Sistec Consultoría SAP",
+                  "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/sistects.es",
+                  "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C7v4aweOtmOrvYaukk4pQjARO2rcqvdFwtb0G8w10skb",
+                  "snippet": "El objetivo de esta convocatoria es impulsar la digitalización y la mejora de la competitividad de las pymes asturianas mediante la ..."
+                },
+                "refIndex": "web_search:1#11"
+              }
+            }
+          ]
+        },
+        {
+          "matchedText": "citeweb_search:1#16",
+          "type": "TYPE_CITE",
+          "items": [
+            {
+              "search": {
+                "id": "17",
+                "base": {
+                  "title": "Kit Digital Asturias 2026 | Solicita tu bono digital",
+                  "url": "https://www.consultoraprincipado.com/servicios/kit-digital/kit-digital-asturias/",
+                  "siteName": "Consultora Principado",
+                  "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/www.consultoraprincipado.com",
+                  "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C7JxuNWZ7A49vOrbRKivXtgzuowx1jlPvWYKFozfvz2g",
+                  "snippet": "Kit Digital en Asturias: bono digital de hasta 12.000€ para digitalizar tu empresa. Más de 300 subvenciones tramitadas. Plazo abierto hasta agotar fondos."
+                },
+                "refIndex": "web_search:1#16"
+              }
+            }
+          ]
+        },
+        {
+          "matchedText": "citeweb_search:1#7",
+          "type": "TYPE_CITE",
+          "items": [
+            {
+              "search": {
+                "id": "8",
+                "base": {
+                  "title": "Cumplimiento Normativo en Asturias",
+                  "url": "https://www.audidat.com/cumplimiento-normativo-asturias/",
+                  "siteName": "Audidat",
+                  "iconUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/www.audidat.com",
+                  "coverUrl": "https://kimi-web-img.moonshot.cn/prod-data/icon-cache-img/search-source-card/eGPOViXsZEtnCRKc0r7uC7C7iXzGl1PFVIELzPiYAin9Gi7AvcoNpHw6JjmTad0RlD",
+                  "snippet": "Audidat en Asturias te ofrece consultoría local en cumplimiento normativo, ENS, planes de igualdad y protección de datos. Soluciones adaptadas a tu empresa ..."
+                },
+                "refIndex": "web_search:1#7"
+              }
+            }
+          ]
+        }
+      ],
+      "scenario": "SCENARIO_K2D5",
+      "createTime": "2026-07-27T16:37:02.025846Z",
+      "isGoal": false
+    },
+    {
+      "id": "19fa46fd-bc92-86d5-8000-0a75a281d7b0",
+      "parentId": "19fa46de-dfc2-8a65-8000-0a75905d38f4",
+      "childrenMessageIds": [
+        "19fa46fd-bc92-86d6-8000-0a7502a121e7"
+      ],
+      "role": "user",
+      "status": "MESSAGE_STATUS_COMPLETED",
+      "blocks": [
+        {
+          "text": {
+            "content": "Soy un informatico de 50 anos, con 30 anos de experiencia en programacion y formacion universitaria en espana. he vivido 30 anos en la comunidad de madrid y estoy pensando mudarme a asturias. Quiero dedicarme de forma empresario autonomo a la consultorio en inteligencia artificial, ciberseguridad y digitalizacion para ayuntamientos y la comunidad autonoma. Que ideas, consejos, estrategias utiles, caminos o formas de pensar me puedes sugerir para que el cambio entre madrid y asturias se haga lo mejor posible y mi incorporacion al mercado de consultoria de asturias sea lo mejor posible?"
+          }
+        }
+      ],
+      "scenario": "SCENARIO_K2D5",
+      "createTime": "2026-07-27T16:37:02.025843Z",
+      "isGoal": false
+    },
+    {
+      "id": "19fa46de-dfc2-8a65-8000-0a75905d38f4",
+      "parentId": "19fa46de-dfc2-8a65-8000-0a751e5fcff9",
+      "childrenMessageIds": [
+        "19fa46fd-bc92-86d5-8000-0a75a281d7b0"
+      ],
+      "role": "assistant",
+      "status": "MESSAGE_STATUS_COMPLETED",
+      "blocks": [
+        {
+          "id": "1",
+          "parentId": "",
+          "messageId": "19fa46de-dfc2-8a65-8000-0a75905d38f4",
+          "multiStage": {
+            "stages": [
+              {
+                "name": "STAGE_NAME_THINKING",
+                "createTime": "2026-07-27T16:34:56.529083771Z",
+                "status": "STAGE_STATUS_END"
+              }
+            ]
+          },
+          "createTime": "2026-07-27T16:34:56.529085326Z"
+        },
+        {
+          "id": "2",
+          "parentId": "1",
+          "messageId": "19fa46de-dfc2-8a65-8000-0a75905d38f4",
+          "stage": {
+            "name": "STAGE_NAME_THINKING",
+            "createTime": "2026-07-27T16:34:56.529083771Z",
+            "status": "STAGE_STATUS_END"
+          },
+          "createTime": "2026-07-27T16:34:56.529087736Z"
+        },
+        {
+          "id": "3",
+          "parentId": "2",
+          "messageId": "19fa46de-dfc2-8a65-8000-0a75905d38f4",
+          "createTime": "2026-07-27T16:34:56.529099043Z"
+        },
+        {
+          "id": "4",
+          "parentId": "",
+          "messageId": "19fa46de-dfc2-8a65-8000-0a75905d38f4",
+          "text": {
+            "content": "No veo ninguna pregunta previa en esta conversación. Es posible que haya habido un problema técnico o que estés pensando en otra sesión.\n\n¿Puedes repetirme la pregunta? Estoy aquí para ayudarte."
+          },
+          "createTime": "2026-07-27T16:35:03.821851396Z"
+        }
+      ],
+      "scenario": "SCENARIO_K2D5",
+      "createTime": "2026-07-27T16:34:55.612403Z",
+      "isGoal": false
+    },
+    {
+      "id": "19fa46de-dfc2-8a65-8000-0a751e5fcff9",
+      "parentId": "19fa46de-dfc2-8a64-8000-097574b2f7fa",
+      "childrenMessageIds": [
+        "19fa46de-dfc2-8a65-8000-0a75905d38f4"
+      ],
+      "role": "user",
+      "status": "MESSAGE_STATUS_COMPLETED",
+      "blocks": [
+        {
+          "text": {
+            "content": "te he hecho recien una pregunta y no me la has respondido"
+          }
+        }
+      ],
+      "scenario": "SCENARIO_K2D5",
+      "createTime": "2026-07-27T16:34:55.612400Z",
+      "isGoal": false
+    },
+    {
+      "id": "19fa46de-dfc2-8a64-8000-097574b2f7fa",
+      "parentId": "00000000-0000-0000-0000-000000000000",
+      "childrenMessageIds": [
+        "19fa46de-dfc2-8a65-8000-0a751e5fcff9"
+      ],
+      "role": "system",
+      "status": "MESSAGE_STATUS_UNSPECIFIED",
+      "createTime": "2026-07-27T16:34:55.714518Z",
+      "isGoal": false
+    }
+  ],
+  "normalized_candidate": [
+    {
+      "id": "19fa46de-dfc2-8a65-8000-0a75905d38f4",
+      "role": "assistant",
+      "created_at": "2026-07-27T16:34:55.612Z",
+      "content": "No veo ninguna pregunta previa en esta conversación. Es posible que haya habido un problema técnico o que estés pensando en otra sesión.\n\n¿Puedes repetirme la pregunta? Estoy aquí para ayudarte."
+    },
+    {
+      "id": "19fa46de-dfc2-8a65-8000-0a751e5fcff9",
+      "role": "user",
+      "created_at": "2026-07-27T16:34:55.612Z",
+      "content": "te he hecho recien una pregunta y no me la has respondido"
+    },
+    {
+      "id": "19fa46fd-bc92-86d6-8000-0a7502a121e7",
+      "role": "assistant",
+      "created_at": "2026-07-27T16:37:02.025Z",
+      "content": " Voy a darte una respuesta estructurada y práctica, pensada para alguien con tu bagaje: 50 años, 30 de experiencia, formación universitaria, y —lo más importante— el cambio de escala y de ritmo que supone pasar de Madrid a Asturias.\n\n---\n\n## 1. El cambio de mentalidad: de Madrid a Asturias\n\n**Madrid es un mercado de volumen; Asturias es un mercado de relación.** En Madrid puedes vivir de RFPs públicas masivas, concursos abiertos y carteras de clientes grandes. En Asturias, la Administración pública (Principado, ayuntamientos, mancomunidades) funciona con **menor presupuesto per cápita pero mayor proximidad**. El consejo fundamental: olvídate de escalar por volumen y apuesta por escalar por **profundidad y confianza**.\n\n- **El \"quién te recomienda\" pesa más que el \"qué sabes hacer\"** (al menos en la puerta de entrada). Tu currículum de 30 años abre puertas, pero en Asturias se abren con una presentación en persona, no con un PDF.\n- **Los plazos son diferentes.** La burocracia asturiana no es más lenta que la madrileña, pero los ciclos de decisión en entidades más pequeñas dependen de menos personas. Eso es una ventaja si sabes leer el mapa político y técnico de cada ayuntamiento.\n- **No compitas en precio con las grandes consultoras madrileñas** (Indra, everis, etc.) que ya pisan Asturias. Compite en **comprensión del territorio, agilidad y especialización técnica real** (IA aplicada, ciberseguridad práctica, no powerpoints).\n\n---\n\n## 2. Estrategia de entrada al mercado: el \"triángulo de oro\" asturiano\n\nTu mercado natural son tres actores interconectados:\n\n| Actor | Oportunidad | Enfoque |\n|-------|-------------|---------|\n| **Ayuntamientos** (78 concejos, muchos muy pequeños) | Digitalización, ciberseguridad básica, eficiencia administrativa | Servicios estandarizados y replicables. Mancomunidades como puerta de entrada. |\n| **Principado de Asturias** | IA pública (Comité Sendia), transformación digital, ENS | Consultoría estratégica y técnica de alto nivel. |\n| **Sector industrial asturiano** (PYMEs, industria 4.0) | Automatización, ciberseguridad industrial, datos | Kit Digital, ayudas Sekuens, proyectos reales. |\n\n### La vía recomendada: empezar por los **pequeños ayuntamientos y mancomunidades**\n\n- Los ayuntamientos asturianos pequeños (muchos bajo 5.000 habitantes) **no tienen equipo IT interno** y dependen de externalización. Están obligados por la **Ley 39/2015 y el ENS** pero no saben cómo cumplirlo.\n- Tu oferta de valor: **\"Externalización del DPO/IT estratégico + cumplimiento normativo + digitalización\"** para 3-5 ayuntamientos simultáneamente, a través de una mancomunidad o directamente.\n- Esto te da **facturación recurrente estable** mientras construyes credibilidad para proyectos mayores con el Principado.\n\n### La vía de escalado: el **Parque Tecnológico de Asturias (Llanera)** y el **CEEI**\n\n- El CEEI Asturias es el hub del emprendimiento tecnológico regional.citeweb_search:1#1 Aunque tú no eres una startup de 25 años, tu perfil encaja en el ecosistema de **\"deep tech\"** y empresas de base tecnológica que ellos apoyan.\n- El Parque Tecnológico concentra empresas innovadoras, centros de I+D y startups. Estar físicamente allí (incluso con un despacho compartido inicialmente) te da **visibilidad institucional** y acceso a convocatorias conjuntas.\n- La **Agencia Sekuens** gestiona ayudas directas: subvenciones a fondo perdido de hasta **100.000 €** para EBTs en fase I, y préstamos participativos de 50-200K€.citeweb_search:1#0 Si constituyes una SL con perfil EBT (Empresa de Base Tecnológica), tienes vía de financiación pública clara.\n\n---\n\n## 3. Oportunidades concretas que el mercado asturiano te ofrece ahora\n\n### A) El **Comité Sendia** y la IA en la Administración pública asturiana\n\nEl Principado acaba de crear el **Comité de Supervisión Ética, Normativa y de Innovación en IA (Comité Sendia)**.citeweb_search:1#8 Esto no es marketing: están implementando IA real en expedientes de dependencia (13.000 expedientes, ahorro estimado de 8.000 horas).\n\n**Qué significa para ti:**\n- Hay **demanda real y presupuestada** de consultoría en IA aplicada a procesos administrativos.\n- El comité necesita **auditores éticos, asesores técnicos y proveedores de soluciones**. Un perfil como el tuyo (experiencia + formación universitaria + independencia) es exactamente lo que buscan para no depender 100% de las grandes consultoras.\n- Puedes posicionarte como **\"consultor especializado en IA pública responsable\"** — un nicho que en Madrid está saturado pero en Asturias está emergiendo.\n\n### B) El **Programa de Transformación Digital 2026** del Principado\n\nConvocatoria activa con **1.500.000 €** para PYMEs y autónomos, enfocada en Industria 4.0, automatización y digitalización.citeweb_search:1#11 Tú no solo puedes beneficiarte como consultor; puedes **ser el agente que ayuda a otras empresas a acceder a estas ayudas** (modelo de consultoría + gestoría técnica).\n\n### C) El **Kit Digital** (aún activo en 2026)\n\nLa Orden TDF/39/2026 amplió el programa sin fecha límite fija, hasta agotar fondos europeos.citeweb_search:1#16 Cubre soluciones de IA, automatización y ciberseguridad avanzada. Como autónomo en Asturias, puedes:\n- Solicitarlo para tu propia empresa (3.000-12.000 €).\n- Convertirte en **Agente Digitalizador** (si cumples requisitos) y ofrecer los servicios a otros.\n- Usarlo como **puerta de entrada** con clientes: \"Te ayudo a solicitar el Kit Digital y a implementarlo correctamente\".\n\n### D) **Ciberseguridad + ENS para el sector público**\n\nLa contratación pública asturiana exige cada vez más cumplimiento del **Esquema Nacional de Seguridad (ENS)**.citeweb_search:1#7 Los ayuntamientos pequeños no pueden asumir esto internamente. Tu oferta: **auditoría ENS, planes de seguridad, formación y externalización del responsable de seguridad** (figura que muchos ayuntamientos no tienen ni cubierta).\n\n---\n\n## 4. Cómo gestionar el traslado personal y profesional\n\n### Lo logístico\n- **Empadronamiento:** Trámite sencillo, prioritario para acceder a sanidad pública y ayudas regionales.\n- **Seguridad Social:** Si eres autónomo, el traslado de tu alta es automático entre comunidades autónomas, pero informa del cambio de domicilio fiscal.\n- **Colegio profesional:** Si estás colegiado en Madrid (COIIM, etc.), evalúa el traslado al colegio asturiano correspondiente. En consultoría pública, el colegio profesional sigue siendo una red de confianza relevante.\n\n### Lo económico\n- El coste de vida en Asturias (especialmente fuera de Oviedo/Gijón/Avilés) es **significativamente menor** que en Madrid. Eso te da **runway** (margen de maniobra) para montar el negocio sin la presión de los alquileres madrileños.\n- Los clientes asturianos pagan **tarifas más bajas** que los madrileños. Ajusta tus expectativas: un proyecto que en Madrid cobrarías 30.000 €, en Asturias puede ser 18.000-22.000 €. Compensa con **menor coste fijo** y **mayor fidelización**.\n\n### Lo relacional (crítico)\n- **Antes de mudarte definitivamente, haz 3-4 viajes de prospección.** Reuniones con:\n  - CEEI Asturias (presentación de proyecto).\n  - Agencia Sekuens (información de ayudas).\n  - 2-3 ayuntamientos de tamaño medio (Ribadesella, Llanes, Cangas del Narcea, etc.).\n  - La Dirección General de Estrategia Digital del Principado (contacto con el ecosistema Sendia).\n- **No esperes a estar instalado para buscar clientes.** En Asturias, el \"conocer al consultor antes de contratarlo\" es la norma. Empieza a construir relaciones 6 meses antes del traslado.\n\n---\n\n## 5. Modelo de negocio recomendado para tu perfil\n\nDado tu background, te sugiero un modelo híbrido:\n\n| Línea de negocio | Descripción | Cliente objetivo |\n|------------------|-------------|------------------|\n| **Consultoría estratégica** | Planes de digitalización, roadmap de IA, ciberseguridad para dirección | Principado, mancomunidades, ayuntamientos > 10.000 hab. |\n| **Servicios gestionados** | Outsourcing del responsable de seguridad, mantenimiento de sistemas, soporte DPO | Ayuntamientos pequeños, PYMEs industriales |\n| **Formación y capacitación** | Cursos para empleados públicos en IA, ciberseguridad, herramientas digitales | Administraciones, CEEI, cámaras de comercio |\n| **Implementación técnica** | Despliegue de soluciones Kit Digital, automatización de procesos, herramientas IA | PYMEs, comercios (vía DICA/Ruta Digital) |\n\n**Clave:** No vendas \"proyectos\", vende **\"abonos de transformación\"**. Un ayuntamiento paga una cuota mensual/trimestral por tu disponibilidad + proyectos puntuales. Eso estabiliza tu facturación y reduce la incertidumbre del autónomo.\n\n---\n\n## 6. Formas de pensar que te servirán\n\n1. **\"Soy el puente entre Madrid y Asturias, no un competidor local.\"** No intentes ser más asturiano que los asturianos. Tu valor es traer **estándares madrileños** (rigor, experiencia, contactos con administración central) pero aplicarlos con **la proximidad asturiana**.\n\n2. **\"La especialización técnica es mi moat.\"** En Madrid, un consultor de IA es uno de miles. En Asturias, un consultor de IA con 30 años de experiencia previa en sistemas, que entiende la ciberseguridad y sabe hablar con un alcalde, es **prácticamente único**. Esa intersección es tu posicionamiento.\n\n3. **\"Empiezo pequeño, pienso en red.\"** No necesitas una oficina grande ni un equipo. Necesitas **3 clientes recurrentes** el primer año. El resto se construye con reputación.\n\n4. **\"Asturias está invirtiendo en digitalización real, no en marketing.\"** El Comité Sendia, el programa de transformación digital, el Parque Tecnológico... no son anuncios. Hay presupuesto y voluntad política. Tu trabajo es **estar en la mesa donde se deciden los proyectos**, no en la puerta pidiendo entrar.\n\n---\n\n## 7. Próximos pasos concretos que te recomiendo\n\n1. **Contacta con el CEEI Asturias** (ceei@asturias.es o a través de startinasturias.es) y pide una reunión de presentación de proyecto. Llévate un one-pager de tu consultoría.\n2. **Solicita información en la Agencia Sekuens** sobre ayudas para EBTs y el programa de transformación digital 2026.\n3. **Identifica 5 ayuntamientos** de tamaño medio que tengan publicados planes de digitalización o que estén en mancomunidades. Pídeles cita como \"consultor especializado en digitalización y ciberseguridad para administraciones locales\".\n4. **Evalúa constituir una SL** (no autónomo individual) si vas a optar a ayudas de EBT y a contratos públicos de cierto tamaño. La SL da más credibilidad institucional en Asturias para este tipo de consultoría.\n5. **Visita el Parque Tecnológico de Asturias** en Llanera. Incluso si no te instalas allí, entenderás el ecosistema y quién está haciendo qué.\n\n---\n\n¿Te gustaría que profundice en algún aspecto concreto? Por ejemplo, puedo ayudarte a diseñar un **plan de prospección de ayuntamientos asturianos**, analizar las **ayudas específicas para las que podrías optar**, o pensar cómo estructurar tu **oferta de servicios para el Comité Sendia**.\n\n[Sources]\nAcelera Startups Asturias https://www.ceei.es/acelerastartups/\nObtener Kit Digital en Asturias https://millennialsconsulting.es/kit-digital-asturias/\nStart in Asturias | El lugar perfecto para crear tu startup https://www.startinasturias.es/\nNueve startups en Asturias valoran instalarse en la región https://asturtic.es/nueve-startups-estudian-instalarse-en-asturias-tras-una-semana-de-contactos-empresariales/\nEmpresa de ciberseguridad en Asturias https://cibersafety.com/empresa-ciberseguridad-asturias/\nGuía para mudarse a Madrid fácilmente https://homiii.com/guia-para-mudarse-a-madrid-facilmente/\nDICA - Programa para la Digitalización del Comercio de ... https://dicasturias.es/\n15 startups asturianas en el 'Mobile World Congress' https://www.asturex.org/15-startups-asturianas-en-el-mobile-world-congress/\nKit Digital Asturias 2026 | Solicita tu bono digital https://www.consultoraprincipado.com/servicios/kit-digital/kit-digital-asturias/\nConvocatoria de ayudas a la Transformación Digital 2026 en Asturias - Sistec Consultoría SAP https://sistects.es/convocatoria-de-ayudas-a-la-transformacion-digital-2026-en-asturias/\nEl programa de Ruta Digital Asturias | Formación digital gratuita https://rutadigitalasturias.com/ruta-digital/\nAsturias extiende su programa de transformación digital ... https://www.lne.es/oriente/2026/05/12/asturias-extiende-programa-transformacion-digital-130134133.html\nCentro Europeo de Empresas e Innovación de Asturias (CEEI) - Asturias Emprende https://asturiasemprende.es/asturias-emprende/nuestros-centros/centro-europeo-de-empresas-e-innovacion-de-asturias-ceei/\nCumplimiento Normativo en Asturias https://www.audidat.com/cumplimiento-normativo-asturias/\nEcosistema Innovador https://www.ptasturias.es/ecosistema-innovador/\nAsturias quiere apoyarse en el potencial de la IA para que sus servicios públicos sean «más productivos» - COIICLM https://coiiclm.org/asturias-quiere-apoyarse-en-el-potencial-de-la-ia-para-que-sus-servicios-publicos-sean-mas-productivos/\nPrograma de ayudas a la transformación digital en Asturias ... https://www.youtube.com/watch?v=zq_8J-tNIsk"
+    },
+    {
+      "id": "19fa46fd-bc92-86d5-8000-0a75a281d7b0",
+      "role": "user",
+      "created_at": "2026-07-27T16:37:02.025Z",
+      "content": "Soy un informatico de 50 anos, con 30 anos de experiencia en programacion y formacion universitaria en espana. he vivido 30 anos en la comunidad de madrid y estoy pensando mudarme a asturias. Quiero dedicarme de forma empresario autonomo a la consultorio en inteligencia artificial, ciberseguridad y digitalizacion para ayuntamientos y la comunidad autonoma. Que ideas, consejos, estrategias utiles, caminos o formas de pensar me puedes sugerir para que el cambio entre madrid y asturias se haga lo mejor posible y mi incorporacion al mercado de consultoria de asturias sea lo mejor posible?"
+    }
+  ]
+}

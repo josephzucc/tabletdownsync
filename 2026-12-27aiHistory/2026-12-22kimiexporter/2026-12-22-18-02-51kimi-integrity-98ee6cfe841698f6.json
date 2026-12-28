@@ -1,0 +1,22 @@
+{
+  "format": "aichat-integrity-v1",
+  "chat_id": "1a27b393-34e2-8995-8000-097557b12831",
+  "title": "Compartir a Termux",
+  "captured_at": "2026-12-22T17:02:51.432288+00:00",
+  "integrity": {
+    "api_messages": 5,
+    "normalized_messages": 4,
+    "excluded_messages": 1,
+    "pagination_ended": true,
+    "pagination_end_reason": "no-next-token",
+    "pagination_pages": 1
+  },
+  "raw_snapshot": "2026-12-22-18-02-51kimi-raw-98ee6cfe841698f6-8bbc42cc197f7261.json",
+  "attachments": [],
+  "warnings": [
+    "Additional block interpretation uncertain; preserved in raw snapshot: multiStage",
+    "Additional block interpretation uncertain; preserved in raw snapshot: stage",
+    "Additional block interpretation uncertain; preserved in raw snapshot: tool"
+  ],
+  "export_complete": false
+}

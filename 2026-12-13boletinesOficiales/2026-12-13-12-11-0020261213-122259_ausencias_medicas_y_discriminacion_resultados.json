@@ -1,0 +1,265 @@
+{
+ "consulta": {
+  "descripcion": "busqueda: \"ausencias médicas\" Y \"discriminación\"",
+  "filtros": {
+   "texto": "\"ausencias médicas\" Y \"discriminación\""
+  },
+  "fecha": "13/12/2026 12:22",
+  "aplicados_en_web": {}
+ },
+ "resultados": [
+  {
+   "ref": "11857435",
+   "db": "AN",
+   "fecha": "20260908",
+   "titulo": "STSJ Cataluña, a 08 de septiembre de 2026 - ROJ: STSJ CAT 7061/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/ae1f316737326103a0a8778d75e36f0d/20260922",
+   "roj": "STSJ CAT 7061/2026",
+   "ecli": "ECLI:ES:TSJCAT:2026:7061",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "4626/2026",
+    "Municipio": "Barcelona",
+    "Ponente": "NURIA BONO ROMERA",
+    "Nº Recurso": "6280/2025"
+   },
+   "resumen": "Despido nulo. Decisión extintiva irregularmente amparada en un período de prueba que no responde a las exigencia cronológico-objetivas dispuestas por el legislador en el contexto de una IT iniciada pocos días antes de producirse la misma.",
+   "info": []
+  },
+  {
+   "ref": "11903103",
+   "db": "AN",
+   "fecha": "20260831",
+   "titulo": "STIS La Rioja, a 31 de agosto de 2026 - ROJ: STIS 3652/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/406fd64b2d1b3b97a0a8778d75e36f0d/20261027",
+   "roj": "STIS 3652/2026",
+   "ecli": "ECLI:ES:TIS:2026:3652",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "257/2026",
+    "Municipio": "Logroño",
+    "Ponente": "EMMA PORTO GARCIA",
+    "Nº Recurso": "517/2025"
+   },
+   "resumen": "MOV.GEOG.Y FUNCIONAL",
+   "info": []
+  },
+  {
+   "ref": "11791001",
+   "db": "AN",
+   "fecha": "20260603",
+   "titulo": "STSJ Galicia, a 03 de junio de 2026 - ROJ: STSJ GAL 4022/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/a4f5c02f664c6cfaa0a8778d75e36f0d/20260714",
+   "roj": "STSJ GAL 4022/2026",
+   "ecli": "ECLI:ES:TSJGAL:2026:4022",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2545/2026",
+    "Municipio": "Coruña (A)",
+    "Ponente": "JUAN ANTONIO SAGREDO CAÑAVATE",
+    "Nº Recurso": "689/2026"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11741165",
+   "db": "AN",
+   "fecha": "20260504",
+   "titulo": "STSJ Extremadura, a 04 de mayo de 2026 - ROJ: STSJ EXT 600/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/b99d7ad948971c1aa0a8778d75e36f0d/20260601",
+   "roj": "STSJ EXT 600/2026",
+   "ecli": "ECLI:ES:TSJEXT:2026:600",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "332/2026",
+    "Municipio": "Cáceres",
+    "Ponente": "PEDRO MANUEL IZQUIERDO LOPEZ-CEPERO",
+    "Nº Recurso": "239/2026"
+   },
+   "resumen": "DESPIDO DISCIPLINARIO",
+   "info": []
+  },
+  {
+   "ref": "11747911",
+   "db": "AN",
+   "fecha": "20260430",
+   "titulo": "STSJ Andalucía, a 30 de abril de 2026 - ROJ: STSJ AND 6358/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/161428aae37f9dd0a0a8778d75e36f0d/20260605",
+   "roj": "STSJ AND 6358/2026",
+   "ecli": "ECLI:ES:TSJAND:2026:6358",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1291/2026",
+    "Municipio": "Sevilla",
+    "Ponente": "CARLOS MANCHO SANCHEZ",
+    "Nº Recurso": "1517/2024"
+   },
+   "resumen": "en la falta de justificación de los hechos imputados, ya que los mismos se califican en la carta de despido en base a los artículos 73.4 y 74.12 del II convenio colectivo de Contact Center, que sin embargo no se refieren al régimen disciplinario, remitiéndose la carta de despido a una disminución de rendimiento en febrero y marzo de 2022, cuando la actora se encontraba en incapacidad temporal, sin que conste cuál fuese el rendimiento normal y no pudiendo establecerse los objetivos pretendidos para el mismo, no por la empleadora, sino por un tercero (su cliente). Aprecia asimismo que tras reincorporarse la actora el 30 de mayo de 2023 después de un proceso de incapacidad temporal y vacaciones, no se le facilitó una formación suficiente respecto a la nueva campaña de recuperación de clientes a la que fue asignada el 14 de junio de 2023, habiendo tenido ausencias médicas justificadas.",
+   "info": []
+  },
+  {
+   "ref": "8822633",
+   "db": "TS",
+   "fecha": "20190530",
+   "titulo": "ATS, a 30 de mayo de 2019 - ROJ: ATS 6883/2019",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/663b417e268e7041/20190701",
+   "roj": "ATS 6883/2019",
+   "ecli": "ECLI:ES:TS:2019:6883A",
+   "sala": "Sala de lo Social",
+   "datos": {
+    "Municipio": "Madrid",
+    "Ponente": "ANGEL ANTONIO BLASCO PELLICER",
+    "Nº Recurso": "3316/2018"
+   },
+   "resumen": "Permisos retribuidos. Horario flexible. Falta de relación precisa y circunstanciada. Falta de contradicción.",
+   "info": []
+  },
+  {
+   "ref": "8665469",
+   "db": "TS",
+   "fecha": "20190109",
+   "titulo": "STS, a 09 de enero de 2019 - ROJ: STS 377/2019",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/8c567010a4b20bd9/20190221",
+   "roj": "STS 377/2019",
+   "ecli": "ECLI:ES:TS:2019:377",
+   "sala": "Sala de lo Social",
+   "datos": {
+    "Nº de Resolución": "7/2019",
+    "Municipio": "Madrid",
+    "Ponente": "ANTONIO VICENTE SEMPERE NAVARRO",
+    "Nº Recurso": "108/2018"
+   },
+   "resumen": "Despido colectivo por terminación de contrata. No vulnera la buena fe. No hay discriminación por obviar a los trabajadores con contrato para obra o servicio. No concurre cesión ilegal. No sucesión de empresa. Desestima y voto particular.",
+   "info": []
+  },
+  {
+   "ref": "8368044",
+   "db": "AN",
+   "fecha": "20180222",
+   "titulo": "STSJ Asturias, a 22 de febrero de 2018 - ROJ: STSJ AS 770/2018",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/6696d58acc22c0d4/20180503",
+   "roj": "STSJ AS 770/2018",
+   "ecli": "ECLI:ES:TSJAS:2018:770",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "2/2018",
+    "Municipio": "Oviedo",
+    "Ponente": "JESUS MARIA MARTIN MORILLO",
+    "Nº Recurso": "2/2018"
+   },
+   "resumen": "OTROS DCHOS. LABORALES",
+   "info": []
+  },
+  {
+   "ref": "8140105",
+   "db": "AN",
+   "fecha": "20170710",
+   "titulo": "STSJ Madrid, a 10 de julio de 2017 - ROJ: STSJ M 8201/2017",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/bbcc923ef44c5ab5/20170913",
+   "roj": "STSJ M 8201/2017",
+   "ecli": "ECLI:ES:TSJM:2017:8201",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "497/2017",
+    "Municipio": "Madrid",
+    "Ponente": "CONCEPCION ROSARIO URESTE GARCIA",
+    "Nº Recurso": "342/2017"
+   },
+   "resumen": "refiere la resolución combatida la existencia de otras situaciones concurrentes de naturaleza familiar (fallecimiento del padre de la actora que provocó una profunda depresión y enfermedad de alzhéimer de su madre). Tampoco la anterior conclusión resulta enervada con la actitud empresarial que denuncia la demandante acerca de la falta de intervención en la crítica de algunos compañeros sobre la forma de vestir de la anterior o la negativa a saludarle, pues ningún elemento permite sustentar el conocimiento de tal situación por el empleador y sus mandos, ni la entidad ni concreción alguna de esos hechos. Restaría referirnos a otros datos como el control de horario o absentismo, o el cambio en la ubicación, que no puede reputarse obedezca a hostigamiento o la discriminación que se denuncia. Sobre las ausencias médicas, el sistema de presentación del justificante",
+   "info": []
+  },
+  {
+   "ref": "6952501",
+   "db": "AN",
+   "fecha": "20131129",
+   "titulo": "STSJ Madrid, a 29 de noviembre de 2013 - ROJ: STSJ M 17766/2013",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/01d12c117089307e/20140206",
+   "roj": "STSJ M 17766/2013",
+   "ecli": "ECLI:ES:TSJM:2013:17766",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1012/2013",
+    "Municipio": "Madrid",
+    "Ponente": "MARIA BEGOÑA HERNANI FERNANDEZ",
+    "Nº Recurso": "1841/2013"
+   },
+   "resumen": "Modalidad especial de tutela de los derechos fundamentales. Acoso laboral. Recurso de suplicación: carácter extraordinario. Requisitos formales. Nulidad de actuaciones. Indefensión. Incongruencia. Reforma de hechos probados. Carga de la prueba. Indicios",
+   "info": []
+  },
+  {
+   "ref": "6817656",
+   "db": "AN",
+   "fecha": "20130708",
+   "titulo": "STSJ Murcia, a 08 de julio de 2013 - ROJ: STSJ MU 1912/2013",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/ffbedc7929319418/20130806",
+   "roj": "STSJ MU 1912/2013",
+   "ecli": "ECLI:ES:TSJMU:2013:1912",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "741/2013",
+    "Municipio": "Murcia",
+    "Ponente": "RUBEN ANTONIO JIMENEZ FERNANDEZ",
+    "Nº Recurso": "355/2013"
+   },
+   "resumen": "Demanda de extinción indemnizada del contrato por falta de ocupación efectiva e infracción de derechos fundamentales. Carga de la prueba y justificación por la empresa de la menor carga de trabajo por las circunstancias personales del actor.",
+   "info": []
+  },
+  {
+   "ref": "6381136",
+   "db": "AN",
+   "fecha": "20111213",
+   "titulo": "STSJ País Vasco, a 13 de diciembre de 2011 - ROJ: STSJ PV 3938/2011",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/c50abf2e4b538ea5/20120523",
+   "roj": "STSJ PV 3938/2011",
+   "ecli": "ECLI:ES:TSJPV:2011:3938",
+   "sala": "",
+   "datos": {
+    "Municipio": "Bilbao",
+    "Ponente": "JUAN CARLOS BENITO-BUTRON OCHOA",
+    "Nº Recurso": "2894/2011"
+   },
+   "resumen": "la demanda presentada por D. frente a la empresa TALLERES FYL SA, ABSOLVIENDO a la misma de las pretensiones frente a ella ejercitadas. TERCERO .- Frente a dicha resolución se interpuso el Recurso de Suplicación, que fue impugnado de contrario. . PRIMERO.- La sentencia de instancia ha desestimado la pretensión del trabajador demandante que con categoría profesional de oficial de 2ª (ya no discutido) ha sido despedido disciplinariamente el 24 de marzo de 2011, reconociendo su improcedencia (por disminución de rendimiento), que peticiona la existencia de un despido nulo por garantía de indemnidad en relación a las reclamaciones quejas y denuncias presentadas en la Inspección de Trabajo y en el Ayuntamiento, en un contexto de situación coetánea de incapacidad temporal y ausencias médicas, que se discute subsidiariamente si es el móvil",
+   "info": []
+  },
+  {
+   "ref": "5598827",
+   "db": "AN",
+   "fecha": "20100310",
+   "titulo": "STSJ Cataluña, a 10 de marzo de 2010 - ROJ: STSJ CAT 2831/2010",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/12bc96a45c0a87d3/20100527",
+   "roj": "STSJ CAT 2831/2010",
+   "ecli": "ECLI:ES:TSJCAT:2010:2831",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "1985/2010",
+    "Municipio": "Barcelona",
+    "Ponente": "JACOBO QUINTANS GARCIA",
+    "Nº Recurso": "7650/2009"
+   },
+   "resumen": "y porque no era tarea suya. SEXTO. El 23-5-08 solicitó al Sr. (representante de la empresa en Lérida) y a la Sra. (coordinadora de zona en Cataluña Sur), intermediación de la empresa porque la demandante había presentado un justificante médico que aconsejaba evitar coger pesos y se negaba con base en el mismo a subir diariamente cajas con teléfonos desde el almacén, lo que había motivado la disconformidad de otras dependientas con dicha tarea, alegando una de ellas que también tenía problemas en una muñeca. SÉPTIMO. El 6-6-08 el Sr envió un correo electrónico al Sr. y a Doña. , manifestando que la actora \"durante todo este mes de Mayo ha causado falta por numerosas ausencias médicas alegando que tiene problemas en la espalda que le impiden coger peso y que por ello tiene que someterse a pruebas médicas. (...). Por",
+   "info": []
+  },
+  {
+   "ref": "1794337",
+   "db": "AN",
+   "fecha": "20041013",
+   "titulo": "STSJ Cataluña, a 13 de octubre de 2004 - ROJ: STSJ CAT 11215/2004",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/3d94ca50dd7184e2/20041211",
+   "roj": "STSJ CAT 11215/2004",
+   "ecli": "ECLI:ES:TSJCAT:2004:11215",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "6956/2004",
+    "Municipio": "Barcelona",
+    "Ponente": "MARIA DEL CARMEN QUESADA PEREZ",
+    "Nº Recurso": "4719/2004"
+   },
+   "resumen": "diferente a la que pretende reflejar la recurrente en la narración fáctica. Solicita igualmente se adicione al ordinal séptimo, que constata que a partir del día 10.6.03 la actora no se reincorporó a su puesto de trabajo, que la actora ha informado continuamente al encargado Don. , a la empresa y al departamento de personal de su situación personal, física y mental, de mujer embarazada con riesgo de aborto, aquejada de dorsolumbalgia rebelde con empeoramiento por el avance de la gestación, de sus accidentes sufridos, y de todas las ausencias médicas realizadas, mediante las oportunas llamadas telefónicas realizadas a la empresa. Tal adición la basa en los documentos obrantes a los folios 29 a 39 de las actuaciones consistentes en facturas telefónicas con las que pretende acreditar las pretendidas llamadas, cuando el siguiente ordinal constata que únicamente",
+   "info": []
+  }
+ ],
+ "extra": {
+  "total_web": "14 resultados paginas: 2"
+ }
+}

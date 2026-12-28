@@ -1,0 +1,80 @@
+{
+  "format": "aichat-history-v1",
+  "id": "61a597bfe5884d68bafe758902793573",
+  "state": "done",
+  "provider": "kimi",
+  "expected_id": null,
+  "scope": "history",
+  "files": true,
+  "debug": true,
+  "reasoning": false,
+  "catalog_fast": false,
+  "close_requested": true,
+  "chat_id": "_history_",
+  "tab_close": "closed",
+  "progress": {
+    "stage": "discovery",
+    "done": 0,
+    "total": 0
+  },
+  "catalog": "/storage/emulated/0/Download/DownloadSync/2026-12-22aiHistory/2026-12-22kimiexporter/kimi-catalog.json",
+  "expected_chats": 19,
+  "errors": [],
+  "partial": 19,
+  "message_count": 362,
+  "warning_counts": {
+    "additional-blocks": 19,
+    "attachments": 8,
+    "unparsed-content": 8,
+    "branches": 5
+  },
+  "protection_reasons": {
+    "older-chat-date": 13,
+    "uncertain-replacement": 1
+  },
+  "stats": {
+    "added": 0,
+    "updated": 0,
+    "unchanged": 5,
+    "protected": 14
+  },
+  "history_pagination": {
+    "end_reason": "empty-object",
+    "variant": "web-camel",
+    "pages": 2
+  },
+  "coverage": {
+    "pin_status": "ok",
+    "history_count": 19,
+    "pin_unknown": 0,
+    "projects_skipped": 0,
+    "sidebar_count": 0,
+    "pinned_count": 3,
+    "total": 19,
+    "pin_http": 200,
+    "pin_shape": "{resources:array(3){chat:object}}",
+    "pinned_in_history": 3,
+    "pinned_outside_history": 0,
+    "pin_api_count": 3,
+    "sidebar_only": 0
+  },
+  "report_file": "2026-12-22-18-10-13kimi-history-61a597bfe5884d68bafe758902793573.json",
+  "complete": false,
+  "title": "Kimi history and pinned chats",
+  "archive": "/storage/emulated/0/Download/DownloadSync/2026-12-22aiHistory/2026-12-22kimiexporter/kimi.json",
+  "warnings": [
+    "19 uncertain chats; 0 failed chats"
+  ],
+  "catalog_snapshot": "2026-12-22-18-10-51kimi-catalog.json",
+  "last_browser_poll": {
+    "chat_id": "_history_",
+    "time": "2026-12-22T17:10:10.702665+00:00",
+    "extension_version": "1.1.31"
+  },
+  "last_browser_signal": {
+    "time": "2026-12-22T17:10:05.755978+00:00",
+    "state": "Kimi activation failed: URL constructor: undefined is not a valid URL.",
+    "extension_version": "1.1.31"
+  },
+  "processed_chats": 19
+}

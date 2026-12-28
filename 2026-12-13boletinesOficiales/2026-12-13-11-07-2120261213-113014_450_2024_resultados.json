@@ -1,0 +1,232 @@
+{
+ "consulta": {
+  "descripcion": "busqueda: 450/2024",
+  "filtros": {
+   "texto": "450/2024",
+   "roj": "STS"
+  },
+  "fecha": "13/12/2026 11:30",
+  "aplicados_en_web": {}
+ },
+ "resultados": [
+  {
+   "ref": "11871513",
+   "db": "TS",
+   "fecha": "20260922",
+   "titulo": "STS, a 22 de septiembre de 2026 - ROJ: STS 3902/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/f62fea0f63b3fa04a0a8778d75e36f0d/20261001",
+   "roj": "STS 3902/2026",
+   "ecli": "ECLI:ES:TS:2026:3902",
+   "sala": "Sala de lo Social",
+   "datos": {
+    "Nº de Resolución": "744/2026",
+    "Municipio": "Madrid",
+    "Ponente": "ANTONIO VICENTE SEMPERE NAVARRO",
+    "Nº Recurso": "897/2025"
+   },
+   "resumen": "Supresión por nuevo convenio colectivo de los beneficios sociales que disfrutaban los jubilados y familiares del Grupo Endesa. Cosa juzgada.",
+   "info": []
+  },
+  {
+   "ref": "11697418",
+   "db": "TS",
+   "fecha": "20260409",
+   "titulo": "STS, a 09 de abril de 2026 - ROJ: STS 1656/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/bca4a4f178a7e3a3a0a8778d75e36f0d/20260423",
+   "roj": "STS 1656/2026",
+   "ecli": "ECLI:ES:TS:2026:1656",
+   "sala": "Sala de lo Social",
+   "datos": {
+    "Nº de Resolución": "350/2026",
+    "Municipio": "Madrid",
+    "Ponente": "IGNACIO GARCIA-PERROTE ESCARTIN",
+    "Nº Recurso": "16/2025"
+   },
+   "resumen": "RCUD. Rusa Santander S.L.U. Compensación de la retribución de las horas extraordinarias realizadas con el plus de actividad. Falta de contradicción. Reitera criterio.",
+   "info": []
+  },
+  {
+   "ref": "11615317",
+   "db": "TS",
+   "fecha": "20260128",
+   "titulo": "STS, a 28 de enero de 2026 - ROJ: STS 287/2026",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/60248f5edab056a5a0a8778d75e36f0d/20260212",
+   "roj": "STS 287/2026",
+   "ecli": "ECLI:ES:TS:2026:287",
+   "sala": "Sala de lo Social",
+   "datos": {
+    "Nº de Resolución": "96/2026",
+    "Municipio": "Madrid",
+    "Ponente": "FELIX VICENTE AZON VILAS",
+    "Nº Recurso": "4369/2024"
+   },
+   "resumen": "RCUD. Reclamación a la empresa Rusa Santander SLU como horas extraordinarias horas de presencia por considerar que no quedan abonadas por el plus de disponibilidad según el Acuerdo de 2005. Falta de contradicción.",
+   "info": []
+  },
+  {
+   "ref": "11380656",
+   "db": "TS",
+   "fecha": "20250624",
+   "titulo": "STS, a 24 de junio de 2025 - ROJ: STS 3323/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/efe3562086737f3ea0a8778d75e36f0d/20250717",
+   "roj": "STS 3323/2025",
+   "ecli": "ECLI:ES:TS:2025:3323",
+   "sala": "Sala de lo Social",
+   "datos": {
+    "Nº de Resolución": "620/2025",
+    "Municipio": "Madrid",
+    "Ponente": "SEBASTIAN MORALO GALLEGO",
+    "Nº Recurso": "591/2024"
+   },
+   "resumen": "Modificación sustancial de las condiciones de trabajo: declaración de nulidad de la medida por alterar los cuadrantes horarios y no acudir al art. 41 del TRLET. Se condena al pago de una indemnización por daños morales de 400 euros para cada trabajador.",
+   "info": []
+  },
+  {
+   "ref": "11241848",
+   "db": "TS",
+   "fecha": "20250227",
+   "titulo": "STS, a 27 de febrero de 2025 - ROJ: STS 1000/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/3ae8f766e013513ea0a8778d75e36f0d/20250320",
+   "roj": "STS 1000/2025",
+   "ecli": "ECLI:ES:TS:2025:1000",
+   "sala": "Sala de lo Social",
+   "datos": {
+    "Nº de Resolución": "156/2025",
+    "Municipio": "Madrid",
+    "Ponente": "CONCEPCION ROSARIO URESTE GARCIA",
+    "Nº Recurso": "1607/2022"
+   },
+   "resumen": "Determinar el dies a quopara la prescripción de la acción de reclamación de daños y perjuicios por vulneración de derechos fundamentales respecto de un despido que ha sido declarado nulo.",
+   "info": []
+  },
+  {
+   "ref": "11108331",
+   "db": "TS",
+   "fecha": "20241105",
+   "titulo": "STS, a 05 de noviembre de 2024 - ROJ: STS 5494/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/1c9d2555ed724ea1a0a8778d75e36f0d/20241121",
+   "roj": "STS 5494/2024",
+   "ecli": "ECLI:ES:TS:2024:5494",
+   "sala": "Sala de lo Civil",
+   "datos": {
+    "Nº de Resolución": "1450/2024",
+    "Municipio": "Madrid",
+    "Ponente": "FRANCISCO MARIN CASTAN",
+    "Nº Recurso": "4478/2020"
+   },
+   "resumen": "Ley 57/1968. Acción contra aseguradora en reclamación de las cantidades entregadas a cuenta. Plazo de prescripción de la acción: es el general del art. 1964 CC y no el de dos años del art. 23 LCS. Reiteración de doctrina.",
+   "info": []
+  },
+  {
+   "ref": "11048145",
+   "db": "TS",
+   "fecha": "20240917",
+   "titulo": "STS, a 17 de septiembre de 2024 - ROJ: STS 4455/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/7913a4c5caffee47a0a8778d75e36f0d/20240927",
+   "roj": "STS 4455/2024",
+   "ecli": "ECLI:ES:TS:2024:4455",
+   "sala": "Sala de lo Contencioso",
+   "datos": {
+    "Nº de Resolución": "1450/2024",
+    "Municipio": "Madrid",
+    "Ponente": "PABLO MARIA LUCAS MURILLO DE LA CUEVA",
+    "Nº Recurso": "9105/2023"
+   },
+   "resumen": "La asistencia sanitaria a un beneficiario MUFACE por Covid-19 no es actuación de \"salud pública\" y queda comprendida en la Cartera de Servicios del Sistema Nacional de Salud. Ha de ser pagada por las mutualidades.",
+   "info": []
+  },
+  {
+   "ref": "10916348",
+   "db": "TS",
+   "fecha": "20240523",
+   "titulo": "STS, a 23 de mayo de 2024 - ROJ: STS 2652/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/3dd3855b890abbb1a0a8778d75e36f0d/20240603",
+   "roj": "STS 2652/2024",
+   "ecli": "ECLI:ES:TS:2024:2652",
+   "sala": "Sala de lo Penal",
+   "datos": {
+    "Nº de Resolución": "450/2024",
+    "Municipio": "Madrid",
+    "Ponente": "LEOPOLDO PUENTE SEGURA",
+    "Nº Recurso": "10326/2023"
+   },
+   "resumen": "Aplicación retroactiva de la ley penal más favorable; aplicación en bloque.",
+   "info": []
+  },
+  {
+   "ref": "10864171",
+   "db": "TS",
+   "fecha": "20240403",
+   "titulo": "STS, a 03 de abril de 2024 - ROJ: STS 1680/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/edf13baf00ce7763a0a8778d75e36f0d/20240415",
+   "roj": "STS 1680/2024",
+   "ecli": "ECLI:ES:TS:2024:1680",
+   "sala": "Sala de lo Civil",
+   "datos": {
+    "Nº de Resolución": "450/2024",
+    "Municipio": "Madrid",
+    "Ponente": "IGNACIO SANCHO GARGALLO",
+    "Nº Recurso": "2591/2021"
+   },
+   "resumen": "Cláusula suelo. Acuerdo posterior que suprime la cláusula e incluye una renuncia de acciones genérica. Validez del acuerdo novatorio porque supera el control de transparencia. Nulidad de la cláusula de renuncia de acciones. Costas.",
+   "info": []
+  },
+  {
+   "ref": "10864284",
+   "db": "TS",
+   "fecha": "20240313",
+   "titulo": "STS, a 13 de marzo de 2024 - ROJ: STS 1778/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/f2634e401774ccd9a0a8778d75e36f0d/20240415",
+   "roj": "STS 1778/2024",
+   "ecli": "ECLI:ES:TS:2024:1778",
+   "sala": "Sala de lo Contencioso",
+   "datos": {
+    "Nº de Resolución": "450/2024",
+    "Municipio": "Madrid",
+    "Ponente": "WENCESLAO FRANCISCO OLEA GODOY",
+    "Nº Recurso": "830/2022"
+   },
+   "resumen": "Responsabilidad patrimonial por daños derivados de las medidas de contención adoptadas tras la declaración del primer estado de alarma durante la pandemia COVID-19. Desestimación del recurso.",
+   "info": []
+  },
+  {
+   "ref": "10856310",
+   "db": "TS",
+   "fecha": "20240308",
+   "titulo": "STS, a 08 de marzo de 2024 - ROJ: STS 1660/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/fa36ba3492c0fa72a0a8778d75e36f0d/20240408",
+   "roj": "STS 1660/2024",
+   "ecli": "ECLI:ES:TS:2024:1660",
+   "sala": "Sala de lo Social",
+   "datos": {
+    "Nº de Resolución": "450/2024",
+    "Municipio": "Madrid",
+    "Ponente": "CONCEPCION ROSARIO URESTE GARCIA",
+    "Nº Recurso": "103/2022"
+   },
+   "resumen": "Tutela de derechos fundamentales: cuestión a resolver es si el sindicato actuante puede ejercitar una demanda de tutela de la libertad sindical colectiva, cuando es parte de otros procedimientos de tutela individual por idéntica causa como coadyuvante.",
+   "info": []
+  },
+  {
+   "ref": "10798310",
+   "db": "TS",
+   "fecha": "20240205",
+   "titulo": "STS, a 05 de febrero de 2024 - ROJ: STS 450/2024",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/b9d86a3f7d0b0c44a0a8778d75e36f0d/20240215",
+   "roj": "STS 450/2024",
+   "ecli": "ECLI:ES:TS:2024:450",
+   "sala": "Sala de lo Civil",
+   "datos": {
+    "Nº de Resolución": "137/2024",
+    "Municipio": "Madrid",
+    "Ponente": "MARIA DE LOS ANGELES PARRA LUCAN",
+    "Nº Recurso": "7546/2021"
+   },
+   "resumen": "Préstamo hipotecario con consumidores. Novación de la cláusula suelo y renuncia de acciones. Validez del acuerdo novatorio porque supera el control de transparencia. Nulidad de la cláusula de renuncia de acciones. Costas.",
+   "info": []
+  }
+ ],
+ "extra": {
+  "total_web": "12 resultados paginas: 2"
+ }
+}

@@ -1,0 +1,35 @@
+{
+  "format": "aichat-tabs-v1",
+  "tabs": [
+    {
+      "tab_id": 10493,
+      "provider": "chatgpt",
+      "chat_id": "6b1c0a45-f89c-83ed-bf22-42e62ae56156",
+      "title": "Exportar chats de Kimi"
+    },
+    {
+      "tab_id": 10505,
+      "provider": "claude",
+      "chat_id": null,
+      "title": "New session - Claude"
+    },
+    {
+      "tab_id": 10575,
+      "provider": "kimi",
+      "chat_id": null,
+      "title": "Kimi AI Official Site | K3.1 Pro Launches with Upgraded Coding & Agentic Capabilities"
+    }
+  ],
+  "conversations": [
+    {
+      "provider": "claude",
+      "chat_id": "ffd95c85-c874-3a68-8d99-1eedad76876d",
+      "title": "AICHAT_CLAUDE_4180A3FE"
+    },
+    {
+      "provider": "claude",
+      "chat_id": "9dfa6778-4a42-4559-b1f8-605972da83cc",
+      "title": "Your first chat with Claude"
+    }
+  ]
+}

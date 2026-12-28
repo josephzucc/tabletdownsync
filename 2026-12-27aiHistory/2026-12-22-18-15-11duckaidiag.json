@@ -1,0 +1,225 @@
+{
+  "fecha": "2026-12-22 18:15:11",
+  "version_duck": "1.3",
+  "origenes": [
+    {
+      "url": "https://duck.ai/",
+      "origen": "https://duck.ai",
+      "ok": true,
+      "error": null,
+      "savedAIChats": "dict",
+      "claves_savedAIChats": [
+        "chats",
+        "version"
+      ],
+      "chats": 23,
+      "chats_indexeddb": 178,
+      "campos_chat": [
+        "chatId",
+        "lastEdit",
+        "messages",
+        "metadata",
+        "model",
+        "pinned",
+        "title"
+      ],
+      "campos_mensaje": [
+        "content",
+        "createdAt",
+        "generationTimestamp",
+        "messageId",
+        "model",
+        "origin",
+        "parts",
+        "role",
+        "status"
+      ],
+      "localStorage": [
+        {
+          "clave": "duckaiDiagnosticsErrorTrail",
+          "tam": 112
+        },
+        {
+          "clave": "duckaiPinnedChatsOnboardingDismissed",
+          "tam": 4
+        },
+        {
+          "clave": "duckaiRetentionBrowserPromo",
+          "tam": 83
+        },
+        {
+          "clave": "duckaiDefaultModelNudge",
+          "tam": 67
+        },
+        {
+          "clave": "preferredDuckaiModel",
+          "tam": 5
+        },
+        {
+          "clave": "duckaiStreamsTestVersion",
+          "tam": 5
+        },
+        {
+          "clave": "duckaiFileUploadDisclaimerShown",
+          "tam": 4
+        },
+        {
+          "clave": "origin_conversions",
+          "tam": 26
+        },
+        {
+          "clave": "duckaiReasoningMode",
+          "tam": 11
+        },
+        {
+          "clave": "aichatPromoDismissal",
+          "tam": 524
+        },
+        {
+          "clave": "duckaiResponseFeedbackSeen",
+          "tam": 4
+        },
+        {
+          "clave": "duckaiStreamsTestCredentials",
+          "tam": 2258
+        },
+        {
+          "clave": "duckaiChatLimitIncreaseSeen",
+          "tam": 4
+        },
+        {
+          "clave": "duckaiLastVisitDate",
+          "tam": 10
+        },
+        {
+          "clave": "duckaiSyncVersion",
+          "tam": 5
+        },
+        {
+          "clave": "duckaiHasAgreedToTerms",
+          "tam": 4
+        },
+        {
+          "clave": "isRecentChatsOn",
+          "tam": 3
+        },
+        {
+          "clave": "duckaiReasoningUsed",
+          "tam": 4
+        },
+        {
+          "clave": "savedAIChats",
+          "tam": 85054
+        },
+        {
+          "clave": "duckaiSyncLastModifiedOnRemote",
+          "tam": 20
+        },
+        {
+          "clave": "duckaiSyncRetryQueue",
+          "tam": 2
+        },
+        {
+          "clave": "duckaiApproxLocationPermitted",
+          "tam": 4
+        },
+        {
+          "clave": "duckaiChatStorageAlertDismissedBucket",
+          "tam": 1
+        },
+        {
+          "clave": "aiChatPromptSuggestions",
+          "tam": 24
+        },
+        {
+          "clave": "timeLastSubmittedFeedback",
+          "tam": 24
+        },
+        {
+          "clave": "duckaiModelLeavingSoonDismissed",
+          "tam": 45
+        },
+        {
+          "clave": "duckaiExportChatSyncPromptDontAskAgain",
+          "tam": 4
+        }
+      ],
+      "otras_claves": [
+        "aiChatPromptSuggestions",
+        "aichatPromoDismissal",
+        "duckaiApproxLocationPermitted",
+        "duckaiChatLimitIncreaseSeen",
+        "duckaiChatStorageAlertDismissedBucket",
+        "duckaiDefaultModelNudge",
+        "duckaiDiagnosticsErrorTrail",
+        "duckaiExportChatSyncPromptDontAskAgain",
+        "duckaiFileUploadDisclaimerShown",
+        "duckaiHasAgreedToTerms",
+        "duckaiLastVisitDate",
+        "duckaiModelLeavingSoonDismissed",
+        "duckaiPinnedChatsOnboardingDismissed",
+        "duckaiReasoningMode",
+        "duckaiReasoningUsed",
+        "duckaiResponseFeedbackSeen",
+        "duckaiRetentionBrowserPromo",
+        "duckaiStreamsTestVersion",
+        "duckaiSyncLastModifiedOnRemote",
+        "duckaiSyncRetryQueue",
+        "duckaiSyncVersion",
+        "isRecentChatsOn",
+        "preferredDuckaiModel"
+      ],
+      "indexedDB": {
+        "error": null,
+        "bases": [
+          {
+            "nombre": "savedAIChatData",
+            "error": null,
+            "almacenes": [
+              {
+                "nombre": "chat-images",
+                "n": 9,
+                "forma": null
+              },
+              {
+                "nombre": "pre-canonical-chats",
+                "n": 78,
+                "forma": "{chatId:string, retainedAt:string, schemaVersion:string, record:{title:string, model:string, messages:array(6)[object], chatId:string, lastEdit:Date, lastEditType:string, pinned:boolean, fileRefs:array(0)[], reasoningMode:string, syncUploadState:string, syncLastModified:Date, revision:string, clientLastModifiedHlc:string, pendingSyncFetch:boolean}}"
+              },
+              {
+                "nombre": "saved-chats",
+                "n": 101,
+                "forma": "{version:string, chatId:string, title:string, model:string, pinned:boolean, lastEdit:string, messages:array(6)[{id:string, role:string, meta:object, createdAt:string, content:array}], reasoningMode:string, fileRefs:array(0)[], lastEditType:string, syncUploadState:string, syncLastModified:Date, revision:string, parentRevision:string, clientLastModifiedHlc:string, pendingSyncFetch:boolean}"
+              },
+              {
+                "nombre": "sync-credentials",
+                "n": 4,
+                "forma": null
+              },
+              {
+                "nombre": "sync-state",
+                "n": 2,
+                "forma": null
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "chats_por_fuente": {
+    "indexedDB:savedAIChatData/saved-chats": 100,
+    "localStorage": 23
+  },
+  "registros_idb_omitidos": [
+    {
+      "almacen": "saved-chats",
+      "registro": [
+        "chatId",
+        "version"
+      ]
+    }
+  ],
+  "total_chats": 123,
+  "indexeddb_con_datos": 2
+}

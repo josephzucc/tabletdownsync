@@ -1,0 +1,305 @@
+{
+  "format": "aichat-catalog-v1",
+  "fetched_at": "2026-12-19T12:23:34.189832+00:00",
+  "chats": [
+    {
+      "id": "1a28e105-c712-8f08-8000-0975b1dc308f",
+      "title": "AICHAT_KIMI_1F7BD398",
+      "pinned": false,
+      "created_at": "2026-12-19T11:29:26.714Z",
+      "updated_at": "2026-12-19T11:30:22.062Z",
+      "last_activity_at": "2026-12-19T11:30:07.198Z",
+      "activity_source": "messages",
+      "sources": [
+        "history-api"
+      ]
+    },
+    {
+      "id": "1a28e0c4-91d2-8d19-8000-0975c7403d23",
+      "title": "Crear TXT descargable",
+      "pinned": false,
+      "created_at": "2026-12-19T11:24:59.634Z",
+      "updated_at": "2026-12-19T11:25:21.916Z",
+      "last_activity_at": "2026-12-19T11:24:59.551Z",
+      "activity_source": "messages",
+      "sources": [
+        "history-api"
+      ]
+    },
+    {
+      "id": "1a28dcc1-84a2-81c6-8000-097525e5bce3",
+      "title": "Descargar TXT AICHAT",
+      "pinned": false,
+      "created_at": "2026-12-19T10:14:52.829Z",
+      "updated_at": "2026-12-19T10:15:10.008Z",
+      "last_activity_at": "2026-12-19T10:14:52.748Z",
+      "activity_source": "messages",
+      "sources": [
+        "history-api"
+      ]
+    },
+    {
+      "id": "1a28dc78-b252-8f10-8000-097536653c6d",
+      "title": "Palabra recordada",
+      "pinned": false,
+      "created_at": "2026-12-19T10:09:54.535Z",
+      "updated_at": "2026-12-19T10:10:36.816Z",
+      "last_activity_at": "2026-12-19T10:10:29.059Z",
+      "activity_source": "messages",
+      "sources": [
+        "history-api"
+      ]
+    },
+    {
+      "id": "1a288dff-b0f2-84fd-8000-0975820a6e22",
+      "title": "AutoTask",
+      "pinned": false,
+      "created_at": "2026-12-18T11:18:29.969Z",
+      "updated_at": "2026-12-19T09:46:21.178Z",
+      "last_activity_at": "2026-12-19T09:45:57.783Z",
+      "activity_source": "messages",
+      "sources": [
+        "history-api"
+      ]
+    },
+    {
+      "id": "1a289bbf-4032-859b-8000-09757e20af1f",
+      "title": "Gestión de IA colaborativas",
+      "pinned": false,
+      "created_at": "2026-12-18T15:18:46.094Z",
+      "updated_at": "2026-12-18T18:18:39.256Z",
+      "last_activity_at": "2026-12-18T18:17:36.597Z",
+      "activity_source": "messages",
+      "sources": [
+        "history-api"
+      ]
+    },
+    {
+      "id": "1a28a376-f242-8057-8000-0975c7c53571",
+      "title": "Clasificación de Empleos",
+      "pinned": false,
+      "created_at": "2026-12-18T17:33:38.546Z",
+      "updated_at": "2026-12-18T17:43:35.383Z",
+      "last_activity_at": "2026-12-18T17:43:26.333Z",
+      "activity_source": "messages",
+      "sources": [
+        "history-api"
+      ]
+    },
+    {
+      "id": "1a27955f-80f2-8726-8000-0975e765c374",
+      "title": "Revisión fraccionamiento SEPE",
+      "pinned": true,
+      "created_at": "2026-12-15T10:53:27.002Z",
+      "updated_at": "2026-12-18T14:53:56.105Z",
+      "last_activity_at": "2026-12-18T14:52:37.171Z",
+      "activity_source": "messages",
+      "sources": [
+        "history-api",
+        "pin-api"
+      ]
+    },
+    {
+      "id": "1a24b0b3-3982-8311-8000-09759effa475",
+      "title": "Nicho de consultoría suiza",
+      "pinned": true,
+      "created_at": "2026-12-06T11:09:15.384Z",
+      "updated_at": "2026-12-18T09:52:41.120Z",
+      "last_activity_at": "2026-12-18T09:51:19.144Z",
+      "activity_source": "messages",
+      "sources": [
+        "history-api",
+        "pin-api"
+      ]
+    },
+    {
+      "id": "1a27090a-6c62-8511-8000-0975aced007b",
+      "title": "Sub 52+",
+      "pinned": true,
+      "created_at": "2026-12-13T18:00:57.848Z",
+      "updated_at": "2026-12-17T13:21:40.345Z",
+      "last_activity_at": "2026-12-17T13:18:10.824Z",
+      "activity_source": "messages",
+      "sources": [
+        "history-api",
+        "pin-api"
+      ]
+    },
+    {
+      "id": "1a24c722-7d62-8747-8000-09750d58826a",
+      "title": "Prescripción discriminación",
+      "pinned": false,
+      "created_at": "2026-12-06T17:41:19.686Z",
+      "updated_at": "2026-12-16T19:04:29.887Z",
+      "last_activity_at": "2026-12-16T19:04:12.739Z",
+      "activity_source": "messages",
+      "sources": [
+        "history-api"
+      ]
+    },
+    {
+      "id": "1a27b393-34e2-8995-8000-097557b12831",
+      "title": "Compartir a Termux",
+      "pinned": false,
+      "created_at": "2026-12-15T19:41:16.043Z",
+      "updated_at": "2026-12-15T20:02:26.286Z",
+      "last_activity_at": "2026-12-15T19:57:55.648Z",
+      "activity_source": "messages",
+      "sources": [
+        "history-api"
+      ]
+    },
+    {
+      "id": "1a271428-1502-8711-8000-0975e1a05245",
+      "title": "Kimi Exporter Login Issue",
+      "pinned": false,
+      "created_at": "2026-12-13T21:15:13.689Z",
+      "updated_at": "2026-12-13T21:34:22.658Z",
+      "last_activity_at": "2026-12-13T21:23:54.852Z",
+      "activity_source": "messages",
+      "sources": [
+        "history-api"
+      ]
+    },
+    {
+      "id": "1a266149-4612-8d52-8000-097562e0f27a",
+      "title": "Autónomos Madrid: Beneficios y Ayudas",
+      "pinned": false,
+      "created_at": "2026-12-11T17:09:14.692Z",
+      "updated_at": "2026-12-13T14:13:22.864Z",
+      "last_activity_at": "2026-12-13T14:07:59.600Z",
+      "activity_source": "messages",
+      "sources": [
+        "history-api"
+      ]
+    },
+    {
+      "id": "1a269d35-3812-8a26-8000-0975191f130d",
+      "title": "Plan Suiza y SIMAP",
+      "pinned": false,
+      "created_at": "2026-12-12T10:36:27.148Z",
+      "updated_at": "2026-12-12T11:07:08.775Z",
+      "last_activity_at": "2026-12-12T11:05:23.703Z",
+      "activity_source": "messages",
+      "sources": [
+        "history-api"
+      ]
+    },
+    {
+      "id": "1a269cbd-8fc2-8a6c-8000-09756440a4e1",
+      "title": "Termux Multi-IA Automation",
+      "pinned": false,
+      "created_at": "2026-12-12T10:28:16.991Z",
+      "updated_at": "2026-12-12T10:57:13.583Z",
+      "last_activity_at": "2026-12-12T10:41:31.805Z",
+      "activity_source": "messages",
+      "sources": [
+        "history-api"
+      ]
+    },
+    {
+      "id": "1a2660da-7f42-86c0-8000-0975b28bf411",
+      "title": "Swiss B2B IT Niches",
+      "pinned": false,
+      "created_at": "2026-12-11T17:01:40.979Z",
+      "updated_at": "2026-12-11T17:47:07.986Z",
+      "last_activity_at": "2026-12-11T17:01:40.727Z",
+      "activity_source": "messages",
+      "sources": [
+        "history-api"
+      ]
+    },
+    {
+      "id": "1a2502ca-adb2-8d18-8000-0975abf1808f",
+      "title": "Export Kimi data as zip",
+      "pinned": false,
+      "created_at": "2026-12-07T11:03:54.538Z",
+      "updated_at": "2026-12-07T11:15:38.426Z",
+      "last_activity_at": "2026-12-07T11:03:54.332Z",
+      "activity_source": "messages",
+      "sources": [
+        "history-api"
+      ]
+    },
+    {
+      "id": "1a0b3905-a232-8444-8000-0975d43683dd",
+      "title": "AI inversión y Capex",
+      "pinned": false,
+      "created_at": "2026-09-18T08:09:37.430Z",
+      "updated_at": "2026-09-18T08:43:50.087Z",
+      "last_activity_at": "2026-09-18T08:42:42.595Z",
+      "activity_source": "messages",
+      "sources": [
+        "history-api"
+      ]
+    },
+    {
+      "id": "1a01e4e9-d622-8841-8000-097590bfd6c0",
+      "title": "MatePad: aviso batería",
+      "pinned": false,
+      "created_at": "2026-08-20T08:34:24.072Z",
+      "updated_at": "2026-08-20T08:35:51.069Z",
+      "last_activity_at": "2026-08-20T08:34:23.714Z",
+      "activity_source": "messages",
+      "sources": [
+        "history-api"
+      ]
+    },
+    {
+      "id": "19fffdf8-bfa2-8c5f-8000-0975d337fb2e",
+      "title": "Pueblos Ávila: Alquiler",
+      "pinned": false,
+      "created_at": "2026-08-14T10:44:28.401Z",
+      "updated_at": "2026-08-14T11:32:41.623Z",
+      "last_activity_at": "2026-08-14T11:29:47.549Z",
+      "activity_source": "messages",
+      "sources": [
+        "history-api"
+      ]
+    },
+    {
+      "id": "19fae491-fa72-81f1-8000-0975dee16ee4",
+      "title": "COVID persistente y ocupaciones",
+      "pinned": false,
+      "created_at": "2026-07-29T14:30:55.766Z",
+      "updated_at": "2026-07-29T14:40:40.926Z",
+      "last_activity_at": "2026-07-29T14:40:34.798Z",
+      "activity_source": "messages",
+      "sources": [
+        "history-api"
+      ]
+    },
+    {
+      "id": "19fa46de-dfc2-8a64-8000-097574b2f7fa",
+      "title": "Madrid a Asturias IA",
+      "pinned": false,
+      "created_at": "2026-07-27T16:34:55.712Z",
+      "updated_at": "2026-07-27T16:39:31.769Z",
+      "last_activity_at": "2026-07-27T16:37:02.025Z",
+      "activity_source": "messages",
+      "sources": [
+        "history-api"
+      ]
+    }
+  ],
+  "history_pagination": {
+    "end_reason": "empty-object",
+    "variant": "web-camel",
+    "pages": 2
+  },
+  "coverage": {
+    "pin_status": "ok",
+    "history_count": 23,
+    "pin_unknown": 0,
+    "projects_skipped": 0,
+    "sidebar_count": 0,
+    "pinned_count": 3,
+    "total": 23,
+    "pin_http": 200,
+    "pin_shape": "{resources:array(3){chat:object}}",
+    "pinned_in_history": 3,
+    "pinned_outside_history": 0,
+    "pin_api_count": 3,
+    "sidebar_only": 0
+  }
+}

@@ -1,0 +1,1 @@
+python3 buscarai.py --fuentes | grep -i "no existe" | wc -l

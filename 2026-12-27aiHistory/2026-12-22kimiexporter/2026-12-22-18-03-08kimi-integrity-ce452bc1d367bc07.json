@@ -1,0 +1,22 @@
+{
+  "format": "aichat-integrity-v1",
+  "chat_id": "19fa46de-dfc2-8a64-8000-097574b2f7fa",
+  "title": "Madrid a Asturias IA",
+  "captured_at": "2026-12-22T17:03:09.127156+00:00",
+  "integrity": {
+    "api_messages": 5,
+    "normalized_messages": 4,
+    "excluded_messages": 1,
+    "pagination_ended": true,
+    "pagination_end_reason": "no-next-token",
+    "pagination_pages": 1
+  },
+  "raw_snapshot": "2026-12-22-18-03-08kimi-raw-ce452bc1d367bc07-ae8bed96e7a278c1.json",
+  "attachments": [],
+  "warnings": [
+    "Additional block interpretation uncertain; preserved in raw snapshot: multiStage",
+    "Additional block interpretation uncertain; preserved in raw snapshot: stage",
+    "Additional block interpretation uncertain; preserved in raw snapshot: tool"
+  ],
+  "export_complete": false
+}

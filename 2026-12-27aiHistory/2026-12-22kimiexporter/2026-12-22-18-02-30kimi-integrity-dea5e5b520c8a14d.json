@@ -1,0 +1,105 @@
+{
+  "format": "aichat-integrity-v1",
+  "chat_id": "1a27955f-80f2-8726-8000-0975e765c374",
+  "title": "Revisión fraccionamiento SEPE",
+  "captured_at": "2026-12-22T17:02:31.308451+00:00",
+  "integrity": {
+    "api_messages": 39,
+    "normalized_messages": 38,
+    "excluded_messages": 1,
+    "pagination_ended": true,
+    "pagination_end_reason": "no-next-token",
+    "pagination_pages": 1
+  },
+  "raw_snapshot": "2026-12-22-18-02-30kimi-raw-dea5e5b520c8a14d-fc655815bb13e541.json",
+  "attachments": [
+    {
+      "name": "2026-12-16-21-54-58cambioDomicilioNotificacionSepe_justificante.pdf",
+      "id": "1a283b63-85c2-850c-8000-0000373f2295",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-12-17-12-16-16sepecambiodomicilioadjuntos.zip",
+      "id": "1a283ba6-0e92-8b56-8000-000072aacbc8",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-12-15-12-06-31adjuntossepedeudakimi.zip",
+      "id": "1a27962a-e812-8b63-8000-00002992db98",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-12-14sepe_Resolucion_aprobatoria_53990802G_20261118.pdf",
+      "id": "1a27942b-dc02-8770-8000-0000832a2ef6",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-11-06-15-15-00justificanteFraccionamiento.pdf",
+      "id": "1a27942b-25e2-8ba2-8000-0000274570f2",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-11-03-20-28-00ARCHIVO-MAESTRO-subsidio-52-y-jubilacion-2026-11-04.txt",
+      "id": "1a27942b-2c22-8a0b-8000-0000180e9e4b",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-10-25-18-29-09JustificanteReclamacionPrevia.pdf",
+      "id": "1a27942b-5032-8166-8000-00005d40fb8f",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-10-25-18-27-00justificanteReclamacionPrevia.pdf",
+      "id": "1a27942b-55d2-8c53-8000-000064f88508",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-12-07docNotif1_SPEE.BOLETIN.91428411.025629824.2711261795779485263.226.COBR.pdf",
+      "id": "1a27954d-3c02-8478-8000-0000e1375e42",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-12-07docNotif0_SPEE.COMUNICACIONES.91428411.025629824.2711261795779485263.633.COBR.pdf",
+      "id": "1a27954d-4302-8aa9-8000-0000c10a9e6b",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-11-29sepenotificacion_docNotif1_SPEE.BOLETIN.91428411.025629824.1911261795079288461.226.COBR.pdf",
+      "id": "1a27954d-4102-82c2-8000-00001a33ede6",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-11-29sepenotificacion_docNotif0_SPEE.COMUNICACIONES.91428411.025629824.1911261795079288461.631.COBR.pdf",
+      "id": "1a27954d-5702-8461-8000-00000c2fdf49",
+      "status": "unsupported_url"
+    },
+    {
+      "name": "2026-10-25-18-29-09JustificanteReclamacionPrevia(1).pdf",
+      "id": "1a27955e-8282-8215-8000-00005722be48",
+      "status": "unsupported_url"
+    }
+  ],
+  "warnings": [
+    "Alternative message branches detected; ordering/branch coverage uncertain",
+    "Additional block interpretation uncertain; preserved in raw snapshot: multiStage",
+    "Additional block interpretation uncertain; preserved in raw snapshot: stage",
+    "Additional block interpretation uncertain; preserved in raw snapshot: tool",
+    "Additional block interpretation uncertain; preserved in raw snapshot: file",
+    "Message without exportable text",
+    "Attachment unavailable: 2026-12-16-21-54-58cambioDomicilioNotificacionSepe_justificante.pdf",
+    "Attachment unavailable: 2026-12-17-12-16-16sepecambiodomicilioadjuntos.zip",
+    "Attachment unavailable: 2026-12-15-12-06-31adjuntossepedeudakimi.zip",
+    "Attachment unavailable: 2026-12-14sepe_Resolucion_aprobatoria_53990802G_20261118.pdf",
+    "Attachment unavailable: 2026-11-06-15-15-00justificanteFraccionamiento.pdf",
+    "Attachment unavailable: 2026-11-03-20-28-00ARCHIVO-MAESTRO-subsidio-52-y-jubilacion-2026-11-04.txt",
+    "Attachment unavailable: 2026-10-25-18-29-09JustificanteReclamacionPrevia.pdf",
+    "Attachment unavailable: 2026-10-25-18-27-00justificanteReclamacionPrevia.pdf",
+    "Attachment unavailable: 2026-12-07docNotif1_SPEE.BOLETIN.91428411.025629824.2711261795779485263.226.COBR.pdf",
+    "Attachment unavailable: 2026-12-07docNotif0_SPEE.COMUNICACIONES.91428411.025629824.2711261795779485263.633.COBR.pdf",
+    "Attachment unavailable: 2026-11-29sepenotificacion_docNotif1_SPEE.BOLETIN.91428411.025629824.1911261795079288461.226.COBR.pdf",
+    "Attachment unavailable: 2026-11-29sepenotificacion_docNotif0_SPEE.COMUNICACIONES.91428411.025629824.1911261795079288461.631.COBR.pdf",
+    "Attachment unavailable: 2026-10-25-18-29-09JustificanteReclamacionPrevia(1).pdf",
+    "Some binary attachments not downloaded"
+  ],
+  "export_complete": false
+}

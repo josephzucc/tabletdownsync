@@ -1,0 +1,33 @@
+{
+ "consulta": {
+  "descripcion": "busqueda: ES:TSJGAL:2025:159",
+  "filtros": {
+   "ecli": "ES:TSJGAL:2025:159"
+  },
+  "fecha": "13/12/2026 12:42",
+  "aplicados_en_web": {}
+ },
+ "resultados": [
+  {
+   "ref": "11203131",
+   "db": "AN",
+   "fecha": "20250115",
+   "titulo": "STSJ Galicia, a 15 de enero de 2025 - ROJ: STSJ GAL 159/2025",
+   "url": "https://www.poderjudicial.es/search/AN/openDocument/661317a7d1d16538a0a8778d75e36f0d/20250218",
+   "roj": "STSJ GAL 159/2025",
+   "ecli": "ECLI:ES:TSJGAL:2025:159",
+   "sala": "",
+   "datos": {
+    "Nº de Resolución": "155/2025",
+    "Municipio": "Coruña (A)",
+    "Ponente": "JOSE FERNANDO LOUSADA AROCHENA",
+    "Nº Recurso": "5548/2024"
+   },
+   "resumen": "DERECHOS FUNDAMENTALES",
+   "info": []
+  }
+ ],
+ "extra": {
+  "total_web": "1 resultados"
+ }
+}
